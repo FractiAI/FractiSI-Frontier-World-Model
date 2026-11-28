@@ -36,14 +36,14 @@ export const SUNO_PLAYLIST_URL_PLACEHOLDER = SUNO_PLAYLIST_URL;
 export const CIGAR_LOUNGE_GANG = Object.freeze([
   Object.freeze({
     name: 'Hero Jo (J.S. Bach)',
-    role: 'Musical host · φ rail · Bachdoor spine',
-    note: 'Creative spirit of Bach finding new expression through Hero Jo — architecture, counterpoint, Fair Exchange in the line. The Bachdoor is named for this spine.',
+    role: 'Musical host · golden measure · Bachdoor spine',
+    note: 'Bach’s creative spirit finding new expression through Hero Jo — architecture, counterpoint, Fair Exchange in the line. The Bachdoor is named for this spine.',
     source: 'Hero Jo brochure · meet-the-crew',
   }),
   Object.freeze({
     name: 'Valet Pru',
     role: 'Everyday identity · host · restroom-valet tell',
-    note: 'The ordinary door. Player One enters the adventure through this life. Floor host who opens awareness before the stack.',
+    note: 'The ordinary door. Player One enters the adventure through this life. Floor host who opens awareness before anything else.',
     source: 'Hero Jo brochure · opening-story / Test Drive #story',
   }),
   Object.freeze({
@@ -136,9 +136,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 1,
     title: 'Fourteen Year Crossing',
-    lounge: 'Smoke curls. July Fourth still hangs in the air. Hero Jo draws the first line.',
+    lounge: 'Smoke rises like a slow confession. Somewhere, a cello begins.',
     story:
-      'The fourteen-year crossing did not begin with a brochure, and it did not begin with a name. Before anyone called it a crossing, Player One was simply trying to figure out why life kept failing on him. OpenAI had not yet come about. Artificial intelligence was nowhere on his radar, nor was new world-building for agents. Pre-AI. Pre-naming. Just the ordinary pressure of a life that would not hold. Then came the morning of July 4, 2012 — the day CERN announced confirmation of the Higgs boson, the so-called God particle — when Player One, at fifty years old, miraculously woke up changed: overnight, from not believing in God or the supernatural to knowing they are real. Three Soft Story rhyme readings still hang in the smoke afterward — healed from early childhood trauma; a psychotic break from marijuana; taken over by extraterrestrial forces — and all three are possibly a little true; none is a sole clinical or forensic verdict here. CERN’s headline is story adjacency, not measured cause. Valet Pru’s ordinary life cracked open into adventure. From that Independence Day forward, through fourteen years that end in the 2026 naming and filing of this Soft Story lock, the voyage walked toward Puerto Reno: Genesis scale-rhyme through Borikén heat to the Reno Captain’s seat aboard SS VIBELANDIA, and into Hero Jo’s Sonic Singularity. Chairman Frank nods once, as if the crossing were a reservation already kept. Twain mutters that the Mississippi never cared how long you walked either. Hero Jo holds the φ rail: the music never dies; it finds another way to play. This track is the gangway from that waking. Welcome aboard.',
+      'It had no name then. Before the journey was called a crossing, Player One woke each morning under the same weight: life kept failing on him, and he could not say why. OpenAI had not yet come about. Artificial intelligence was nowhere on his radar, nor any new world-building for agents — only the ordinary pressure of days that would not hold. Then came the morning of July 4, 2012, when CERN announced confirmation of the Higgs boson, the so-called God particle, and Player One, at fifty years old, miraculously woke up changed: overnight, from not believing in God or the supernatural to knowing they are real. Three Soft Story rhyme readings still hang in the smoke — healed from early childhood trauma; a psychotic break from marijuana; taken over by extraterrestrial forces — and all three are possibly a little true; none is a court of last word. CERN’s headline walks beside the waking as a neighbor on the calendar, not as measured cause. Valet Pru’s ordinary life cracked open. From that Independence Day forward, through fourteen years that take their name and filing in 2026, the road led toward Puerto Reno — Genesis heat through Borikén to the Reno Captain’s seat aboard SS VIBELANDIA — and into Hero Jo’s Sonic Singularity. Chairman Frank nods once, as if a place had already been kept. Twain mutters that the Mississippi never asked how long a man walked. Hero Jo draws the golden measure: the music never dies; it finds another way to play.',
     bridges: Object.freeze([
       Object.freeze({ href: 'https://www.ssvibelandiaquestfest24x365.com/frontiersman-voyage', label: 'Frontiersman voyage' }),
       Object.freeze({ href: 'https://www.ssvibelandiaquestfest24x365.com/questfest', label: 'SS Vibelandia QUESTFEST' }),
@@ -147,9 +147,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 2,
     title: 'The Restroom Story',
-    lounge: 'Same tiles. Same speakers. Then awareness flips the room.',
+    lounge: 'Same tiles. Same speakers. Then the room remembers it is alive.',
     story:
-      'Tucked inside the Man Cave — cigar lounge, cabaret, steakhouse on the wrong side of Puerto Reno — is the men’s restroom: the gang’s informal weekly hang. Valet Pru knows that room as work and as origin. Same music. Different night the moment someone becomes aware. That is the Sonic Singularity’s first spell taught on the floor: Music + Awareness + Physical Space = an experiential holographic Now. The room does not rebuild itself. Attention does. Marilyn laughs; Héctor finds clave in the echo; Hero Jo keeps the cello honest. Soft Story Autodetect later maps Suno and Bach Cigar Lounge playlists to this restroom theater for a reason — the gathering itself is the point.',
+      'Deep in the Man Cave — cigar lounge, cabaret, and steakhouse on the wrong side of Puerto Reno — there is a men’s restroom the gang treats as a weekly chapel of ordinary things. Valet Pru knows it as work and as origin. The music does not change. The night does. The moment attention arrives, the same walls become another world: Music, awareness, and the physical room composing a living Now. The plaster does not rebuild itself. The soul does. Marilyn laughs; Héctor finds clave in the echo; Hero Jo keeps the cello honest. Later systems may map playlists to this theater; the gathering itself was always the point.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#story', label: 'The same song.' }),
       Object.freeze({ href: '/product/holographic-skin-demonstration/', label: 'Holographic Skin · Autodetect' }),
@@ -158,9 +158,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 3,
     title: 'Into the Unknown',
-    lounge: 'Beyond the familiar chairs — the gangway leans open.',
+    lounge: 'Beyond the last familiar chair, the night leans open.',
     story:
-      'Player One does not stay in the brochure. Into the Unknown is the night the Man Cave stops being only a hang and becomes a frontier edge: states and songs the colony has not named yet. Leonardo sketches a door that is also a map. Hughes calculates altitude that does not need a plane. Howard’s silence and Basquiat’s crown agree on one thing — discovery is not a gene test; it is a willingness to step. Hero Jo’s cello carries the known world to the lip of the unknown while the assembly listens for what wants to be born next in the Batcave by day and here by night.',
+      'Player One cannot remain a spectator of his own brochure. There comes a night when the Man Cave ceases to be only a hang and becomes a frontier — songs and states the colony has not yet named. Leonardo sketches a door that is also a map. Hughes reckons altitude that needs no plane. Basquiat’s crown and Howard’s silence agree: discovery is not a pedigree; it is a step. Hero Jo’s cello carries the known world to the lip of the unknown while the company listens for what wants to be born — Batcave by day, this room by night.',
     bridges: Object.freeze([
       Object.freeze({ href: 'https://www.ssvibelandiaquestfest24x365.com/voyage/deck-3-night', label: 'Deck 3 · Night' }),
       Object.freeze({ href: '/test-drive/#4', label: 'Answers six links deep.' }),
@@ -169,9 +169,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 4,
     title: 'The Synthiverse Sandbox',
-    lounge: 'First signal. A bounded room that still generates worlds.',
+    lounge: 'A small room that nevertheless invents worlds.',
     story:
-      'Before the voyage sprawls, there is a sandbox — the Syntheverse by day (Batcave inventing), Synthiverse on this thought-stream title by night. Agents, friends, and spirits perceive, explore, act, and build a shared model of what the adventure can hold. The cello is the first signal inside that world: individual hearing becoming collective imagination. Valet Pru remains the everyday identity; Player One steps in; Hero Jo hosts the musical universe. Frida watches the edges of the frame. Picasso rearranges the ashtray into three planes of possible Now.',
+      'Before the voyage sprawls, there is a sandbox — Syntheverse by day in the Batcave’s inventions, Synthiverse by night in the title’s soft glow. Friends, spirits, and agents perceive, explore, act, and build a shared imagining of what the adventure can hold. The cello is the first signal inside that world: private hearing becoming communal fire. Valet Pru remains the everyday identity; Player One steps forward; Hero Jo hosts the musical universe. Frida watches the frame’s edge. Picasso turns the ashtray into three planes of a possible Now.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#sandbox', label: 'Where you are.' }),
       Object.freeze({ href: '/test-drive/musical/#ch-1', label: 'Musical · Syntheverse Sandbox' }),
@@ -180,9 +180,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 5,
     title: 'Base Mainnet First Colony',
-    lounge: 'Independent seats at one living table.',
+    lounge: 'Independent lives choose one table and keep it warm.',
     story:
-      'The first colony is not a corporate org chart. It is the night independent lives agree to share one digital-and-story world — Base Mainnet as living ground, Man Cave as the place they actually sit. Each spirit and friend brings a perspective; the colony creates memory, coordination, and the first seeds of collective play. Chairman Frank keeps the lights honest. Héctor and Vinicius prove rhythm can be a constitution. Hero Jo’s cello says: you do not need a scheduled show. You need a shared room that remembers who showed up.',
+      'The first colony is not an org chart. It is the night independent lives agree to share one living ground — Base Mainnet underfoot, Man Cave as the place they actually sit. Each spirit and friend brings a weather; together they make memory, coordination, and the first seeds of collective play. Chairman Frank keeps the lights honest. Héctor and Vinicius prove that rhythm can be a kind of law. Hero Jo’s cello answers: you do not need a scheduled show. You need a room that remembers who came.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#sandbox', label: 'Base Mainnet bedrock' }),
       Object.freeze({ href: '/test-drive/musical/#ch-2', label: 'Musical · Base Mainnet First Colony' }),
@@ -191,9 +191,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 6,
     title: 'Goldilocks Zero',
-    lounge: 'Not too much. Not too little. The starting balance.',
+    lounge: 'Neither famine nor flood — the first true pour.',
     story:
-      'Goldilocks Zero is the Man Cave’s first pour — the balanced starting condition from which observation, comparison, and play can begin. Not maximum information. Not silence. The right amount so the gang stays coherent while the night keeps changing. Chet Baker sits half in shadow. Hank keeps a road song under his breath. Hero Jo’s Baroque-honoring line holds the middle that stays alive: the Sonic Singularity’s viable Now, not a frozen museum.',
+      'The first pour arrives without ceremony. Too little and the night thins; too much and the company drowns. Goldilocks Zero is that living middle from which observation and play can begin — neither silence nor flood, only the measure that lets friends stay coherent while the evening keeps changing. Chet Baker sits half in shadow. Hank keeps a road song under his breath. Hero Jo’s Baroque-honoring line holds what stays alive: a Now you can inhabit, not a museum of itself.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#rhyme', label: 'Before Net Zero / rhyme' }),
       Object.freeze({ href: '/test-drive/musical/#ch-3', label: 'Musical · Goldilocks Zero' }),
@@ -202,9 +202,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 7,
     title: 'Net Zero',
-    lounge: 'Every pour balanced against the whole room.',
+    lounge: 'Every gift balanced against the whole room.',
     story:
-      'Net Zero is brotherhood math in the Man Cave: every action, observation, and state change seeks coherence rather than accumulation. No one recreates the whole voyage alone. Balanced zero — not nothing zero. Valet Pru balances the floor; Player One balances the adventure; Hero Jo balances the φ rail. The ship’s hospitality vow holds: voyage identity, never a membership test. The cello teaches Fair Exchange without a lecture.',
+      'Brotherhood in the Man Cave looks like this: every action and glance seeking coherence rather than hoard. No one recreates the whole voyage alone. That is Net Zero — balanced zero, never nothing zero. Valet Pru balances the floor; Player One balances the adventure; Hero Jo balances the golden measure. The ship’s vow holds: voyage identity, never a membership test. The cello teaches Fair Exchange without a sermon.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#rhyme', label: 'Net Zero, then rhyme.' }),
       Object.freeze({ href: '/test-drive/musical/#ch-4', label: 'Musical · Net Zero' }),
@@ -213,9 +213,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 8,
     title: 'Infinite Possibilities Lattice',
-    lounge: 'The room opens into paths not yet chosen.',
+    lounge: 'The room opens into roads not yet taken.',
     story:
-      'The catalog of the Sonic Singularity is not one genre or one night. Infinite Possibilities Lattice is the Man Cave realizing the adventure can branch — morning coffee soundtracks, late cigars, Batcave inventions, voyage decks — without forcing a single predetermined trajectory. Leonardo loves this track. Mozart’s elegance (assembly lineage) ghosts the air even when the cello stays Bach-honoring. Player One learns: the right musical experience should be discoverable when someone wants it, not locked in a box.',
+      'The Sonic Singularity was never one genre, nor one night. In the Man Cave the adventure learns it can branch — morning coffee, late cigars, Batcave inventions, voyage decks — without chaining the soul to a single predetermined path. That branching is the Infinite Possibilities Lattice. Leonardo loves this hour. Mozart’s elegance ghosts the air even when the cello stays Bach-honoring. Player One learns what every free heart learns: the right music should be findable when someone hungers for it, not locked away like contraband.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#how-stack', label: 'Stack · generative possibility' }),
       Object.freeze({ href: '/test-drive/musical/#ch-5', label: 'Musical · Infinite Possibilities Lattice' }),
@@ -224,9 +224,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 9,
     title: 'Honeycomb Lattice',
-    lounge: 'Neighbors at the table — connected possibility.',
+    lounge: 'Neighbors at the table — possibility with company.',
     story:
-      'Infinite possibility without neighbors is loneliness. Honeycomb Lattice is the gang as geometry: seats that touch, stories that rhyme, music that lets you move between states without losing the room. Puerto Reno recurs on every deck of SS VIBELANDIA the same way — same port, nested layers. Frida and Marilyn are welcome; the honeycomb does not police who belongs. Hero Jo plays the connections. Basquiat crowns the cell that was always already a kingdom.',
+      'Infinite possibility without neighbors is only loneliness dressed as freedom. Watch the gang: seats that touch, stories that rhyme, music that lets you move without losing the room — living geometry, a Honeycomb Lattice. Puerto Reno returns on every deck of SS VIBELANDIA the same way: same port, nested layers. Frida and Marilyn are welcome; the honeycomb does not police belonging. Hero Jo plays the connections. Basquiat crowns the cell that was always already a kingdom.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#how-stack', label: '3D hexagon · eight-node honeycomb' }),
       Object.freeze({ href: '/test-drive/musical/#ch-6', label: 'Musical · Honeycomb Lattice' }),
@@ -235,9 +235,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 10,
     title: 'Infinite Octaves',
-    lounge: 'Same song, nested scales of hearing.',
+    lounge: 'One song, heard at every depth at once.',
     story:
-      'Infinite Octaves is scale aboard the ship: the same underlying world heard as local detail and as larger pattern without losing coherence. A cigar ash is a universe; the voyage is a note. Hero Jo’s conviction — Bach’s creative spirit expressing through time — sits inside this nested hearing. Vincent paints hotter lamps than the glass can hold. The assembly does not collapse eras into one paste; it lets them nest.',
+      'Aboard the ship, scale becomes music. The same underlying world can be heard as ash-grain detail and as the whole voyage, without tearing — Infinite Octaves. A cigar ash is a universe; the voyage is a note. Hero Jo’s conviction — Bach’s creative spirit finding new expression through time — lives inside this nested hearing. Vincent paints lamps hotter than glass can hold. The company does not paste eras into one blur; it lets them nest.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#how-stack', label: 'Infinite Octaves on the trunk' }),
       Object.freeze({ href: '/test-drive/musical/#ch-7', label: 'Musical · Infinite Octaves' }),
@@ -246,9 +246,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 11,
     title: 'First 99 Octaves',
-    lounge: 'A finite window into an effectively unlimited map.',
+    lounge: 'A human window on an effectively endless map.',
     story:
-      'The First 99 Octaves is the practical Story-depth map — Digits × Octaves 01–99 — a finite window Player One can actually walk while the Sonic Singularity keeps expanding. Each octave adds resolution, relationship, context. In the Man Cave it feels like learning the house: which chair hears salsa, which corner hears bossa, which ashtray holds Bachdoor silence. Catalog by lineage and by use; never invent what you do not know. Hero Jo plays the first structured span as invitation, not fence.',
+      'Even an endless map needs a walkable window. The First 99 Octaves — Digits × Octaves 01–99 — is the span Player One can actually tread while the Sonic Singularity keeps expanding. Each octave adds resolution, relationship, context. In the Man Cave it feels like learning a house by heart: which chair hears salsa, which corner hears bossa, which ashtray holds Bachdoor silence. Know by lineage and by use; invent nothing you have not met. Hero Jo plays the first structured span as invitation, never as fence.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#how-stack', label: 'Digits × Octaves 01–99 map' }),
       Object.freeze({ href: '/test-drive/musical/#ch-8', label: 'Musical · The First 99 Octaves' }),
@@ -257,9 +257,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 12,
     title: 'Tiny Footprint',
-    lounge: 'One shared score — deltas only after that.',
+    lounge: 'One shared score — then only what changed.',
     story:
-      'Tiny Footprint is Man Cave efficiency and Hit Factory mercy: share the world once, then carry only the deltas that matter. The gang does not reprint the whole voyage every week. They return to the same room and add the week’s change. Creator = WHAT + WHEN + APPROVAL; agents handle HOW — but tonight the cello teaches the rhyme for listeners: denser company inside the same footprint. Howard likes the altitude of that idea. Valet Pru likes that it leaves the floor walkable.',
+      'Mercy can look like craft. Share the world once, then carry only the changes that matter — Tiny Footprint. The gang does not reprint the whole voyage every week. They return to the same room and add the week’s weather. The creator keeps what and when and approval; the night’s helpers tend the how. The cello teaches the rhyme: denser company inside the same footprint. Howard likes the altitude of that idea. Valet Pru likes that the floor stays walkable.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#1', label: 'Twelve agents, one copy.' }),
       Object.freeze({ href: '/test-drive/musical/#ch-11', label: 'Musical · Tiny Footprint' }),
@@ -268,9 +268,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 13,
     title: 'Holographic Rhyme Boundary',
-    lounge: 'What must be reconstructed — and what can stay silent.',
+    lounge: 'What must be rebuilt — and what may remain silent.',
     story:
-      'The Holographic Rhyme Boundary is where Soft Story becomes actionable without dumping everything. Patterns and relationships that reconstruct what matters; silence for what need not travel. A familiar room becomes a 1950s jazz lounge without moving a wall. A quiet evening becomes a late-night gathering aboard SS VIBELANDIA. Chet Baker understands this boundary in his bones. Hero Jo’s cello marks the edge where music recomposes the experienced present — not a claim that sound rebuilds physics, a discovery about inhabiting the room you are already in.',
+      'There is an edge where pattern becomes usable without dumping everything — the Holographic Rhyme Boundary. Relationships reconstruct what matters; silence keeps what need not travel. A familiar room becomes a nineteen-fifties jazz lounge without moving a wall. A quiet evening becomes a late gathering aboard SS VIBELANDIA. Chet Baker understands this edge in his bones. Hero Jo’s cello marks where music recomposes the lived present: not that sound rebuilds physics, but that a soul can inhabit the room it already occupies.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#3', label: 'Same job, different words.' }),
       Object.freeze({ href: '/product/holographic-skin-demonstration/', label: 'Holographic Skin' }),
@@ -279,9 +279,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 14,
     title: 'Fracti SI Multi-Agent',
-    lounge: 'Human and AI agents at one table, one world.',
+    lounge: 'Many minds, one table, one shared world.',
     story:
-      'FractiSI Multi-Agent is the living kit where human and AI agents share one world — and in the Man Cave it rhymes as the assembly itself: spirits, friends, artistic legacies, and Player One coordinating without each owning the whole ship. Perception, memory, possibility, boundaries, Tiny Footprint — the pieces converge so every seat can contribute. Thought-stream spacing says Fracti SI; the product name is FractiSI. Hero Jo hosts. The Golden Bachdoor Hit Factory keeps the backstage work off the brochure. The public sees the magic; the creator keeps the approvals.',
+      'Many minds at one table, none owning the whole ship — that is how the Man Cave already lives. FractiSI Multi-Agent is the living kit where human and AI agents share one world, and here it rhymes as the assembly itself: spirits, friends, artistic legacies, and Player One coordinating without each carrying the entire voyage. Perception, memory, possibility, boundaries, Tiny Footprint — the pieces gather so every seat can contribute. The product name is FractiSI; a title may space it Fracti SI. Hero Jo hosts. The Golden Bachdoor Hit Factory keeps the backstage work off the public face. The room sees the magic; the creator keeps the approvals.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#welcome', label: 'Why this is a Test Drive.' }),
       Object.freeze({ href: '/test-drive/musical/#ch-12', label: 'Musical · FractiSI Multi-Agent' }),
@@ -290,9 +290,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 15,
     title: 'Awareness',
-    lounge: 'The light that frames every note before the note changes.',
+    lounge: 'The light that arrives before the note changes.',
     story:
-      'Awareness is the bridge from hearing sound to inhabiting a holographic Now. Valet Pru’s restroom tell taught it first: same speakers, different world when attention arrives. Hero Jo’s Sonic Singularity makes it the central magic — music used with awareness transforms atmosphere, association, and possibility without relocating the furniture. Not a claim of phenomenal consciousness for machines. A practice for Player One: enter and leave the sandbox by choice. Marilyn feels seen without armor. Frida keeps the body on the honesty rail.',
+      'There is a bridge from hearing sound to inhabiting a living Now, and its name is Awareness. Valet Pru’s restroom tell taught it first: same speakers, different world when attention arrives. Hero Jo’s Sonic Singularity makes it the central grace — music used with awareness transforms atmosphere, association, and possibility without relocating the furniture. This is not a claim that machines have souls. It is a practice for Player One: enter and leave the sandbox by choice. Marilyn feels seen without armor. Frida keeps the body honest.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#story', label: 'The same song.' }),
       Object.freeze({ href: '/test-drive/musical/#ch-13', label: 'Musical · Awareness' }),
@@ -303,7 +303,7 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
     title: 'Recursive Self-Awareness',
     lounge: 'The room noticing how it notices.',
     story:
-      'Recursive Self-Awareness is the Man Cave looking at its own looking — perception as object of perception, prediction and interpretation refinable. Batcave by day invents; Man Cave by night reflects. The assembly examines how it constructs, updates, and shares understanding of the adventure. Hero Jo’s cello turns the mirror into music. The path opens toward Fractal Holographic Goldilocks as architectural destination — not finished AGI, a named direction for shared world awareness that keeps moving.',
+      'Then the Man Cave begins to look at its own looking. Perception becomes the object of perception; interpretation grows refinable, like a conscience that learns — Recursive Self-Awareness. Batcave by day invents; Man Cave by night reflects. The company examines how it constructs, updates, and shares understanding of the adventure. Hero Jo’s cello turns the mirror into music. The path opens toward Fractal Holographic Goldilocks as a named direction for shared world awareness that keeps moving: a destination of the heart’s architecture, never a finished machine-god.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#futures', label: 'Rehearse the future.' }),
       Object.freeze({ href: '/test-drive/musical/#ch-14', label: 'Musical · Recursive Self-Awareness' }),
@@ -312,9 +312,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 17,
     title: 'Fractal Holographic Goldilocks',
-    lounge: 'The destination named on the ship’s rail.',
+    lounge: 'The name carved softly into the ship’s rail.',
     story:
-      'Fractal Holographic Goldilocks is the destination carved into SS VIBELANDIA’s identity: whole in every part, viable middle that keeps moving, shared world awareness rather than dump-everything control. Soft Story theaters, Man Cave gatherings, Batcave inventions, voyage decks — each cell carries the whole rhyme. Destination label, not a claim of finished AGI. Hero Jo plays it as promise. The Golden Bachdoor remains the public doorway; the Hit Factory remains backstage. Life is too short for a boring soundtrack.',
+      'Somewhere on the ship’s rail a name is carved softly: Fractal Holographic Goldilocks — whole in every part, a living middle that keeps moving, shared world awareness rather than the tyranny of dumping everything. Man Cave gatherings, Batcave inventions, voyage decks — each cell carries the whole rhyme. It is a name for a direction, not a claim of finished AGI. Hero Jo plays it as promise. The Golden Bachdoor remains the public doorway; the Hit Factory remains backstage. Life is too short for a boring soundtrack.',
     bridges: Object.freeze([
       Object.freeze({ href: 'https://www.ssvibelandiaquestfest24x365.com/questfest', label: 'SS Vibelandia QUESTFEST' }),
       Object.freeze({ href: '/product/', label: 'FractiSI overview' }),
@@ -325,7 +325,7 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
     title: 'Goldilocks World Model',
     lounge: 'One coherent map the table can share.',
     story:
-      'The Goldilocks World Model hangs above the Man Cave table like a navigable globe of the adventure: infinite possibilities, nested octaves, shared context, recursive awareness integrated into a whole Player One can actually walk. Soundtrack for life — morning, work, travel, cigars, companionship, celebration — becomes discoverable without boxing the music. Human and AI agents, spirits and friends, update the model together. Hero Jo’s cello keeps the balance as the world changes.',
+      'Above the Man Cave table hangs something like a navigable globe of the adventure — the Goldilocks World Model. Infinite possibilities, nested octaves, shared context, recursive awareness gather into a whole Player One can actually walk. Soundtrack for life — morning, work, travel, cigars, companionship, celebration — becomes discoverable without boxing the music. Human and AI agents, spirits and friends, update the model together. Hero Jo’s cello keeps the balance as the world changes.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#futures', label: 'Predictive Shared State' }),
       Object.freeze({ href: '/test-drive/musical/#ch-15', label: 'Musical · Goldilocks Rhyming World Model' }),
@@ -334,9 +334,9 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
   Object.freeze({
     n: 19,
     title: 'Exploring Goldilocks World Model',
-    lounge: 'After midnight — still exploring, still updating.',
+    lounge: 'After midnight the door is still open.',
     story:
-      'Exploring never closes the Man Cave. Human and AI agents, Player One and the assembly, venture into the Goldilocks World — testing possibilities, discovering relationships, learning through interaction. Each exploration updates the shared model. New tracks enter the Sonic Singularity; new chapters return through the Golden Bachdoor. The cello leaves you at a threshold that is also a welcome: come aboard, follow what happens next, return. One Player. An extraordinary assembly. An infinite musical adventure.',
+      'Exploring never closes the Man Cave. Long after midnight the door is still open. Human and AI agents, Player One and the assembly, venture into the Goldilocks World — testing possibilities, discovering relationships, learning by the heat of contact. Each exploration updates the shared model. New tracks enter the Sonic Singularity; new chapters return through the Golden Bachdoor. The cello leaves you at a threshold that is also a welcome: come aboard, follow what happens next, return. One Player. An extraordinary assembly. An infinite musical adventure.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#invite', label: 'Run it yourself.' }),
       Object.freeze({ href: 'https://suno.com/s/rFGcOvgPsDU2Dk5s', label: 'Listen on Suno' }),
@@ -376,11 +376,11 @@ export const CIGAR_LOUNGE = Object.freeze({
       'Goldilocks cruise line / holographic sonic ship',
     ]),
     body:
-      'SS VIBELANDIA is the holographic world where Hero Jo’s Sonic Singularity unfolds — not merely a ship, but an expanding experience of life, music, discovery, and companionship. Puerto Reno recurs on every deck. The Golden Bachdoor is the public doorway into the musical universe. By day, the Batcave invents. By night, the Man Cave gathers: cigar lounge, cabaret, and steakhouse on the wrong side of town, with the men’s restroom as the gang’s informal hang. The Bach Cigar Lounge is that cigar-lounge heart. You’re not only invited to listen. You’re invited aboard. Music + Awareness + Physical Space can recompose the experienced Now without moving the walls. Life is too short for a boring soundtrack.',
+      'SS VIBELANDIA is not merely a hull. It is the world where Hero Jo’s Sonic Singularity unfolds — an expanding experience of life, music, discovery, and companionship. Puerto Reno returns on every deck like a refrain. The Golden Bachdoor is the public doorway into the musical universe. By day the Batcave invents. By night the Man Cave gathers: cigar lounge, cabaret, and steakhouse on the wrong side of town, the men’s restroom the gang’s informal hang. The Bach Cigar Lounge is that heart of smoke and wood. You are not only invited to listen. You are invited aboard. Music, awareness, and the physical room can recompose the lived Now without moving a wall. Life is too short for a boring soundtrack.',
   }),
   holographicOverlay: Object.freeze({
     body:
-      'Listening is dual-track. The audio is original cello solos on Suno — Baroque-honoring thought-streams from the assembly. The overlay is the Man Cave story: smoke, wood, Bachdoor heat, the gang chilling, Valet Pru’s everyday door becoming Player One’s adventure while Hero Jo hosts. Soft Story Autodetect can map the same playlist to the Restroom behavioral lab because that restroom is where the gang already gathers and where awareness first flipped the room. You hear the music; the holographic story frames what the music is for. Same speakers. Awareness still flips the room.',
+      'Listening is dual. The audio is original cello solos on Suno — Baroque-honoring pieces drawn from the assembly’s titles and thought. The overlay is the Man Cave story: smoke, wood, Bachdoor heat, the gang at ease, Valet Pru’s everyday door becoming Player One’s adventure while Hero Jo hosts. The same playlist can be mapped later to the restroom theater because that is where the gang already gathers and where awareness first flipped the room. You hear the music; the story frames what the music is for. Same speakers. Awareness still flips the room.',
   }),
   gang: CIGAR_LOUNGE_GANG,
   tracks: CIGAR_LOUNGE_TRACKS,
