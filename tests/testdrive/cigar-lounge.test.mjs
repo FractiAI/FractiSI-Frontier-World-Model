@@ -40,11 +40,14 @@ test('Bach Cigar Lounge has 19 tracks and locked Suno URL', () => {
 test('gang roster is locked and excludes Benicio Del Toro', () => {
   const names = CIGAR_LOUNGE_GANG.map((g) => g.name);
   assert.ok(names.includes('Hero Jo (J.S. Bach)'));
+  assert.ok(names.includes('Player One'));
   assert.ok(names.includes('Hank Williams Jr.'));
   assert.ok(names.includes('Chet Baker'));
   assert.ok(names.includes('Héctor Lavoe'));
+  assert.equal(names.some((n) => /Holographic VALETPRU/i.test(n)), false);
   assert.equal(names.some((n) => /Benicio/i.test(n)), false);
   assert.equal(names.some((n) => /Hank Williams Sr/i.test(n)), false);
+  assert.doesNotMatch(page, /Holographic VALETPRU/i);
   for (const n of names) {
     assert.match(page, new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   }

@@ -47,10 +47,10 @@ export const CIGAR_LOUNGE_GANG = Object.freeze([
     source: 'Hero Jo brochure · opening-story / Test Drive #story',
   }),
   Object.freeze({
-    name: 'Holographic VALETPRU (PL Taino)',
-    role: 'Valet layer for the stack',
-    note: 'Greets attention, routes asks, holds Fair Exchange language. Door, not decoration.',
-    source: 'meet-the-crew',
+    name: 'Player One',
+    role: 'Adventurer · explorer · central player',
+    note: 'The adventurer who enters through Valet Pru’s ordinary life into Hero Jo’s Sonic Singularity. Not a second payroll seat — the same voyage, awake.',
+    source: 'Hero Jo brochure · Player One identity',
   }),
   Object.freeze({
     name: 'Chairman Frank (Sinatra)',
@@ -204,7 +204,7 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
     title: 'Net Zero',
     lounge: 'Every pour balanced against the whole room.',
     story:
-      'Net Zero is brotherhood math in the Man Cave: every action, observation, and state change seeks coherence rather than accumulation. No one recreates the whole voyage alone. Balanced zero — not nothing zero. Valet Pru balances the floor; Holographic VALETPRU balances attention; Hero Jo balances the φ rail. The ship’s hospitality vow holds: voyage identity, never a membership test. The cello teaches Fair Exchange without a lecture.',
+      'Net Zero is brotherhood math in the Man Cave: every action, observation, and state change seeks coherence rather than accumulation. No one recreates the whole voyage alone. Balanced zero — not nothing zero. Valet Pru balances the floor; Player One balances the adventure; Hero Jo balances the φ rail. The ship’s hospitality vow holds: voyage identity, never a membership test. The cello teaches Fair Exchange without a lecture.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#rhyme', label: 'Net Zero, then rhyme.' }),
       Object.freeze({ href: '/test-drive/musical/#ch-4', label: 'Musical · Net Zero' }),
