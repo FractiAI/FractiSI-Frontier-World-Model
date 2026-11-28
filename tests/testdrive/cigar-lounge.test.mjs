@@ -32,6 +32,12 @@ test('Bach Cigar Lounge has 19 tracks and locked Suno URL', () => {
   assert.match(CIGAR_LOUNGE_TRACKS[0].story, /2026/);
   assert.equal(CIGAR_LOUNGE_TRACKS[1].title, 'The Restroom Story');
   assert.equal(CIGAR_LOUNGE_TRACKS.at(-1).title, 'Exploring Goldilocks World Model');
+  const goldilocksWorld = CIGAR_LOUNGE_TRACKS.find((t) => t.title === 'Goldilocks World Model');
+  assert.ok(goldilocksWorld);
+  assert.match(goldilocksWorld.story, /companionship/);
+  assert.doesNotMatch(goldilocksWorld.story, /romance/);
+  assert.match(page, /cigars, companionship, celebration/);
+  assert.doesNotMatch(page, /cigars, romance, celebration/);
   assert.equal(SUNO_PLAYLIST_URL, 'https://suno.com/s/rFGcOvgPsDU2Dk5s');
   assert.equal(CIGAR_LOUNGE.sunoPending, false);
   assert.match(page, /https:\/\/suno\.com\/s\/rFGcOvgPsDU2Dk5s/);
