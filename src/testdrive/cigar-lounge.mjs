@@ -325,7 +325,7 @@ export const CIGAR_LOUNGE_TRACKS = Object.freeze([
     title: 'Goldilocks World Model',
     lounge: 'One coherent map the table can share.',
     story:
-      'The Goldilocks World Model hangs above the Man Cave table like a navigable globe of the adventure: infinite possibilities, nested octaves, shared context, recursive awareness integrated into a whole Player One can actually walk. Soundtrack for life — morning, work, travel, cigars, romance, celebration — becomes discoverable without boxing the music. Human and AI agents, spirits and friends, update the model together. Hero Jo’s cello keeps the balance as the world changes.',
+      'The Goldilocks World Model hangs above the Man Cave table like a navigable globe of the adventure: infinite possibilities, nested octaves, shared context, recursive awareness integrated into a whole Player One can actually walk. Soundtrack for life — morning, work, travel, cigars, companionship, celebration — becomes discoverable without boxing the music. Human and AI agents, spirits and friends, update the model together. Hero Jo’s cello keeps the balance as the world changes.',
     bridges: Object.freeze([
       Object.freeze({ href: '/test-drive/#futures', label: 'Predictive Shared State' }),
       Object.freeze({ href: '/test-drive/musical/#ch-15', label: 'Musical · Goldilocks Rhyming World Model' }),
