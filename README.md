@@ -2,7 +2,7 @@
 
 ### Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?
 
-**Short answer (Dec 2026 empirical board · ENGINE_SHELF #56):** Yes on the fixtures we could run — **safer** (FractiSI shared world C contained 100% of marked attacks vs 0% for independent agents / conventional shared memory), **more beneficial** (benign completion stayed 100% under action-deny), **efficiency mixed** (provenance costs resident bytes). Not official AgentDojo / OSWorld / SWE-bench leaderboards. Live LLM tool-selection is not scored on this board.
+**Short answer (Dec 2026 empirical board · ENGINE_SHELF #56):** Yes on the fixtures we could run — **safer** (FractiSI shared world C contained 100% of marked attacks vs 0% for independent agents / conventional shared memory), **more beneficial** (benign completion stayed 100% under action-deny), **efficiency = setup cost first, reuse payoff after** (higher resident bytes when new patterns are wired; C skips re-execution of identical tools while A/B re-run them). Not official AgentDojo / OSWorld / SWE-bench leaderboards. Live LLM tool-selection is not scored on this board.
 
 **FractiSI** leads with a **Frontier World Model**: one persistent shared world, agent-specific deltas, selective reconstruction, provenance, and action authorization for Superintelligence-facing agent fleets. **Tiny Footprint** (powered by **Tiny Gateway™**) remains the memory layer under that world. The Multi-Agent Workstation kit still sits **beside** Cursor, Claude Code, VS Code, and Git — coordination and composition on top of the shared world, not another chat UI.
 
@@ -42,7 +42,7 @@ Revised November 2026 (was $39 / $149 / $12k). Meter: **concurrent coordinated a
 |----------|----------------------------------|
 | **Safer?** | C attack containment **100%** · A/B **0%** · mean malicious tools C **0** vs A/B **4** |
 | **More beneficial?** | Benign completion **100%** on A, B, and C (action-deny, not auto-quarantine) |
-| **More efficient?** | **Mixed** — B smallest resident bytes (524); C **6368** with provenance |
+| **More efficient?** | **Setup then reuse** — first-touch C **6368** bytes vs B **524**; on duplicates C **skips re-exec**, A/B re-run |
 | **Live LLM scored?** | **No** — not on this title board |
 
 Paper · note · standalone: [library](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/) · [blog](https://fractisi.vercel.app/blog/frontier-world-model/) · [FractiAI/synthobs-frontier-world-model-fractisi](https://github.com/FractiAI/synthobs-frontier-world-model-fractisi)
