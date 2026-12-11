@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compose FractiSI Frontier World Model hero (full paper question)."""
+"""Compose FractiSI Frontier World Model brand hero (not the paper title)."""
 from PIL import Image, ImageDraw, ImageFont
 import os
 
@@ -77,37 +77,37 @@ def font(size, bold=False):
     return ImageFont.load_default()
 
 
-serif = font(70, True)
-serif_md = font(42, True)
-sans = font(22)
-label = font(20)
+serif_lg = font(92, True)
+serif = font(48, True)
+sans = font(24)
+label = font(22)
 
-sx, sy = 72, 70
-draw.ellipse((sx, sy, sx + 36, sy + 36), outline=gold, width=2)
-draw.arc((sx + 6, sy + 4, sx + 22, sy + 28), 200, 340, fill=gold, width=3)
-draw.arc((sx + 14, sy + 4, sx + 30, sy + 28), 200, 340, fill=gold, width=3)
-draw.line((sx + 18, sy + 18, sx + 18, sy + 32), fill=gold, width=2)
+sx, sy = 72, 90
+draw.ellipse((sx, sy, sx + 40, sy + 40), outline=gold, width=2)
+draw.arc((sx + 6, sy + 4, sx + 24, sy + 30), 200, 340, fill=gold, width=3)
+draw.arc((sx + 16, sy + 4, sx + 34, sy + 30), 200, 340, fill=gold, width=3)
+draw.line((sx + 20, sy + 20, sx + 20, sy + 34), fill=gold, width=2)
 
-draw.text((122, 68), "FractiSI", font=serif_md, fill=white)
-draw.text((124, 118), "FRONTIER WORLD MODEL", font=label, fill=gold)
+draw.text((128, 88), "FractiSI", font=serif_lg, fill=white)
+draw.text((132, 195), "FRONTIER WORLD MODEL", font=label, fill=gold)
 
-# Full empirical paper title — not "safer" alone
-title_lines = [
-    "Can Upgrading Our World Model",
-    "Make Superintelligence Safer,",
-    "More Efficient, and",
-    "More Beneficial?",
+# Brand headline — product name, not the empirical paper title
+brand_lines = [
+    "The Fractal Holographic",
+    "Goldilocks Frontier",
+    "World Model for Digital",
+    "(and Human) Agents.",
 ]
-y = 210
-for i, line in enumerate(title_lines):
+y = 280
+for i, line in enumerate(brand_lines):
     fill = gold if i >= 2 else white
     draw.text((72, y), line, font=serif, fill=fill)
-    y += 82
+    y += 62
 
-draw.line((72, y + 8, 680, y + 8), fill=gold, width=2)
+draw.line((72, y + 16, 620, y + 16), fill=gold, width=2)
 draw.text(
-    (72, y + 24),
-    "Safer · More efficient · More beneficial — one shared world.",
+    (72, y + 36),
+    "One shared world. Agent deltas. Selective reconstruction.",
     font=sans,
     fill=muted,
 )
