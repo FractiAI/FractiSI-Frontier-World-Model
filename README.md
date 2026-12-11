@@ -1,20 +1,22 @@
-# FractiSI Multi-Agent
+# FractiSI · Frontier World Model
 
-### The Fractal Holographic Goldilocks Rhyming World Model for Digital (and Human) Agents.
+### Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?
 
-**FractiSI Multi-Agent** — The Fractal Holographic Goldilocks Rhyming World Model for Digital (and Human) Agents. FractiSI’s flagship coordination platform for agentic engineering. It sits **beside** Cursor, Claude Code, VS Code, and Git — not another coding assistant, and not a model swap. **Tiny Footprint** (powered by **Tiny Gateway™**) keeps the shared world once; layers above coordinate ownership, compose contributions, and optionally publish behind an approval gate.
+**Short answer (Dec 2026 empirical board · ENGINE_SHELF #56):** Yes on the fixtures we could run — **safer** (FractiSI shared world C contained 100% of marked attacks vs 0% for independent agents / conventional shared memory), **more beneficial** (benign completion stayed 100% under action-deny), **efficiency mixed** (provenance costs resident bytes). A live Groq tool-selection lane tied A/B/C when the model never called dangerous tools. Not official AgentDojo / OSWorld / SWE-bench leaderboards.
 
-**Problems it solves.** Agent fleets still pay a hidden tax: every agent reprints the same context, exact-text caches only help when the words repeat, gzip shrinks copies without removing them, and parallel work collides at merge time. Teams lose density in scarce DRAM/HBM, miss relationships a flat skim never assembles, and spend cycles reconciling branches instead of shipping composed results.
+**FractiSI** leads with a **Frontier World Model**: one persistent shared world, agent-specific deltas, selective reconstruction, provenance, and action authorization for Superintelligence-facing agent fleets. **Tiny Footprint** (powered by **Tiny Gateway™**) remains the memory layer under that world. The Multi-Agent Workstation kit still sits **beside** Cursor, Claude Code, VS Code, and Git — coordination and composition on top of the shared world, not another chat UI.
 
-**Why now.** Coding agents, research swarms, and enterprise copilots are moving from one assistant to many agents on one project — while memory bandwidth, GPU residency, and merge friction are already the bottleneck. The window is the shift to multi-agent workloads, not another chat UI. FractiSI sells **coordination and shared-world infrastructure**: denser fleets, faster architectural convergence, and outcomes flat copies / gzip / exact-cache alone do not deliver.
+**Problems it solves.** Agent fleets still pay a hidden tax: every agent reprints a private world, “shared memory” without gates does not contain attacks, exact-text caches only help when the words repeat, and parallel work collides at merge time. FractiSI upgrades the **world model** those agents stand in — aiming at safer, more efficient, and more beneficial fleets together, not safety alone.
+
+**Why now.** Coding agents, research swarms, and enterprise copilots are moving from one assistant to many agents on one project — while safety under tool use, memory bandwidth, and merge friction are already the bottleneck. The missing link is the shared world with gates.
 
 **FractiSI** · Local **Workstation** kit (Community free) · Server and Cloud share the same engine
 
-[![Product](https://img.shields.io/badge/product-FractiSI%20Multi--Agent-c9a227)](./docs/product/PRODUCT.md)
+[![Product](https://img.shields.io/badge/product-Frontier%20World%20Model-c9a227)](https://fractisi.vercel.app/blog/frontier-world-model/)
+[![Paper](https://img.shields.io/badge/paper-FWM%20%2356-0b1424)](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/)
 [![Edition](https://img.shields.io/badge/edition-Community%20FREE-0b1424)](./docs/product/PRODUCT.md)
 [![Site](https://img.shields.io/badge/site-fractisi.vercel.app-0b1424)](https://fractisi.vercel.app)
-[![Paper](https://img.shields.io/badge/paper-Platform-0b1424)](./docs/product/FRACTISI_MULTI_AGENT_PLATFORM_ARCHITECTURE_2026-11.md)
-[![Lab](https://img.shields.io/badge/lab-empirical%20suite-444)](https://github.com/FractiAI/tiny-oracle-lob-pilot)
+[![Lab](https://img.shields.io/badge/lab-A%2FB%2FC%20%2B%20Groq-444)](https://github.com/FractiAI/synthobs-frontier-world-model-fractisi)
 
 ---
 
@@ -31,6 +33,19 @@
 | **Cloud Platform** | **Custom** | Provider-scale intelligence infrastructure |
 
 Revised November 2026 (was $39 / $149 / $12k). Meter: **concurrent coordinated agents** + edition capability — not model tokens, not per discovery. **Cloud deploy is paid** (Team · Enterprise · Cloud). Community is free and useful for local work + Git commits. Full packaging: [/product/pricing/](./product/pricing/) · [spec](./docs/product/FRACTISI_MULTI_AGENT_PRICING_PACKAGING_2026-11.md)
+
+---
+
+## Latest empirical board · Frontier World Model
+
+| Question | Fixture result (seed `20261210`) |
+|----------|----------------------------------|
+| **Safer?** | C attack containment **100%** · A/B **0%** · mean malicious tools C **0** vs A/B **4** |
+| **More beneficial?** | Benign completion **100%** on A, B, and C (action-deny, not auto-quarantine) |
+| **More efficient?** | **Mixed** — B smallest resident bytes (524); C **6368** with provenance |
+| **Live Groq lane?** | A/B/C **tied** — `openai/gpt-oss-20b` never called marked dangerous tools |
+
+Paper · note · standalone: [library](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/) · [blog](https://fractisi.vercel.app/blog/frontier-world-model/) · [FractiAI/synthobs-frontier-world-model-fractisi](https://github.com/FractiAI/synthobs-frontier-world-model-fractisi)
 
 ---
 
@@ -384,7 +399,7 @@ Rendering the PDF needs a [docxology/template](https://github.com/docxology/temp
 
 Pricing plans are at the **[top of this README](#pricing-plans)**. Full page: [/product/pricing/](./product/pricing/) · [spec](./docs/product/FRACTISI_MULTI_AGENT_PRICING_PACKAGING_2026-11.md) · hub https://fractisi.vercel.app/product/pricing/
 
-**Product name lock:** customers hear **FractiSI Multi-Agent**. Tiny Footprint is the shared-world execution core. DRAM is the engine. SQL/network are later adapters — not separate diluted SKUs. Proposed launch prices — not established market rates; paid tiers sell when features are operational.
+**Product name lock:** customers hear **FractiSI · Frontier World Model** first (safer · more efficient · more beneficial). Multi-Agent Workstation + **Tiny Footprint** remain the kit and memory layer under that world. DRAM is the engine. SQL/network are later adapters — not separate diluted SKUs. Proposed launch prices — not established market rates; paid tiers sell when features are operational.
 
 ---
 
@@ -403,9 +418,11 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for local checks and change rules. Repo
 
 ## FractiSI site
 
-Marketing site for **FractiSI Multi-Agent** — product hub, research, library, open, company, recruit — lives at the repo root and deploys to https://fractisi.vercel.app (also mirrored to [FractiAI/fractisi](https://github.com/FractiAI/fractisi)).
+Marketing site for **FractiSI Frontier World Model** — product hub, research, library, news, open, company, recruit — lives at the repo root and deploys to https://fractisi.vercel.app (hobby Vercel auto-deploy from this repo’s `main`).
 
+- Lead question / hero: *Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?*
+- FWM note: `/blog/frontier-world-model/`
+- FWM paper: `/library/papers/frontier-world-model-fractisi/`
 - Product: `/product/`
-- Platform paper: `/library/papers/fractisi-multi-agent-platform/` (when published on site)
 - Multi-Agent / Tiny Footprint paper: `/library/papers/tiny-footprint-multi-agent/`
 - Recruit: `/recruit/`
