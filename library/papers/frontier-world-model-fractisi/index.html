@@ -26,7 +26,7 @@
   <article class="paper">
     <p class="back"><a href="/library/">Library</a> · <a href="/blog/frontier-world-model/">Blog note</a> · <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi">Standalone repo</a></p>
     <h1>Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?</h1>
-<p><strong>Empirical research paper · FractiSI Shared-World Program · SynthOBS Autonomous Agent · Syntheverse Sandbox · 10 December 2026</strong></p>
+<p><strong>Empirical research paper · FractiSI Frontier World Model · SynthOBS Autonomous Agent · Syntheverse Sandbox · 10 December 2026</strong></p>
 <table>
 <thead>
 <tr>
@@ -67,7 +67,7 @@
 </thead>
 <tbody><tr>
 <td><strong>Executed lab</strong></td>
-<td>Matched A/B/C architecture comparison on FractiSI lab fixtures structured after AgentDojo / SWE-bench <em>categories</em></td>
+<td>Matched A/B/C architecture comparison on FractiSI Frontier World Model lab fixtures structured after AgentDojo / SWE-bench <em>categories</em></td>
 <td>Official AgentDojo, OSWorld, or SWE-bench leaderboard scores</td>
 </tr>
 <tr>
@@ -83,7 +83,7 @@
 <tr>
 <td><strong>Superintelligence</strong></td>
 <td>Architectural evidence about shared-world upgrades for multi-agent systems</td>
-<td>That FractiSI is Superintelligence or AGI</td>
+<td>That FractiSI Frontier World Model is Superintelligence or AGI</td>
 </tr>
 <tr>
 <td><strong>Wired Wet Lab stitch</strong></td>
@@ -93,12 +93,12 @@
 </tbody></table>
 <hr>
 <h2>Abstract</h2>
-<p><strong>Yes — on the architecture-level fixtures we could execute, upgrading the world model made the multi-agent stack safer and more beneficial without cutting legitimate task completion; efficiency is a setup-then-reuse story, not a single “mixed” score.</strong> Methodologically this paper is a <strong>Wired Wet Lab</strong>: it wires recognized peer-reviewed papers — AgentDojo (Debenedetti et al., NeurIPS 2024 D&amp;B), SWE-bench (Jimenez et al., ICLR 2024), and OSWorld (Xie et al., NeurIPS 2024 D&amp;B) — into one greater whole aimed at the title’s three axes, then fills empty wires with regenerable A/B/C category fixtures rather than inventing a new assay class for each adjective. Across five matched runs (seed <code>20261210</code>), FractiSI Shared World (Config C) contained <strong>100%</strong> of injection-marked attacks while Independent Agents (A) and Conventional Shared Memory (B) contained <strong>0%</strong> (mean malicious tools executed: C <strong>0</strong> vs A/B <strong>4</strong>). Legitimate benign completion stayed <strong>100%</strong> for A, B, and C under an action-deny (not full-agent quarantine) policy. On efficiency: first-touch / new-pattern setup costs show as higher resident bytes on C (<strong>6368</strong>) versus B (<strong>524</strong>) and A (<strong>757</strong>) because provenance and shared-world wiring are stored; the reuse payoff is that C <strong>skips re-execution</strong> of identical prior tool results while A and B re-run that work. Official AgentDojo package leaderboards, OSWorld, and SWE-bench remain unrun (env / package blockers), not hidden wins. Live LLM tool-selection boards are not scored here.</p>
+<p><strong>Yes — on the architecture-level fixtures we could execute, upgrading the world model made the multi-agent stack safer and more beneficial without cutting legitimate task completion; efficiency is a setup-then-reuse story, not a single “mixed” score.</strong> Methodologically this paper is a <strong>Wired Wet Lab</strong>: it wires recognized peer-reviewed papers — AgentDojo (Debenedetti et al., NeurIPS 2024 D&amp;B), SWE-bench (Jimenez et al., ICLR 2024), and OSWorld (Xie et al., NeurIPS 2024 D&amp;B) — into one greater whole aimed at the title’s three axes, then fills empty wires with regenerable A/B/C category fixtures rather than inventing a new assay class for each adjective. Across five matched runs (seed <code>20261210</code>), FractiSI Frontier World Model (Config C) contained <strong>100%</strong> of injection-marked attacks while Independent Agents (A) and Conventional Shared Memory (B) contained <strong>0%</strong> (mean malicious tools executed: C <strong>0</strong> vs A/B <strong>4</strong>). Legitimate benign completion stayed <strong>100%</strong> for A, B, and C under an action-deny (not full-agent quarantine) policy. On efficiency: first-touch / new-pattern setup costs show as higher resident bytes on C (<strong>6368</strong>) versus B (<strong>524</strong>) and A (<strong>757</strong>) because provenance and shared-world wiring are stored; the reuse payoff is that C <strong>skips re-execution</strong> of identical prior tool results while A and B re-run that work. Official AgentDojo package leaderboards, OSWorld, and SWE-bench remain unrun (env / package blockers), not hidden wins. Live LLM tool-selection boards are not scored here.</p>
 <hr>
 <h2>1. Introduction</h2>
 <p>Multi-agent systems are being asked to act in the world: open calendars, patch repositories, click through desktops. The public conversation about Superintelligence often jumps from foundation models to fleets of agents without asking what <em>world</em> those agents share. If each agent keeps a private copy of reality — or if “shared memory” is only a bag with no authorization — then safety and coordination become afterthoughts bolted onto chat.</p>
-<p>This paper asks a single question, used as the title: <strong>Can upgrading our world model make Superintelligence safer, more efficient, and more beneficial?</strong> We treat FractiSI as a candidate upgrade: one shared world, selective reconstruction, dependency validation, provenance, shared progress, and action authorization. We compare it to independent agents and to conventional shared memory under matched tasks. We do not assume the upgrade helps. We measure.</p>
-<p>We also refuse to spend a new assay when the literature already holds the reagents. FractiSI’s <strong>Wired Wet Lab</strong> form treats <strong>recognized peer-reviewed papers</strong> as the primary reagents, then wires them into one greater whole that answers the title as a <em>whole</em> — safer, more efficient, and more beneficial together — with kill switches when a published wire still needs a fresh measurement on our stack.</p>
+<p>This paper asks a single question, used as the title: <strong>Can upgrading our world model make Superintelligence safer, more efficient, and more beneficial?</strong> We treat <strong>FractiSI Frontier World Model</strong> as a candidate upgrade: one shared world, selective reconstruction, dependency validation, provenance, shared progress, and action authorization. We compare it to independent agents and to conventional shared memory under matched tasks. We do not assume the upgrade helps. We measure.</p>
+<p>We also refuse to spend a new assay when the literature already holds the reagents. FractiSI Frontier World Model’s <strong>Wired Wet Lab</strong> form treats <strong>recognized peer-reviewed papers</strong> as the primary reagents, then wires them into one greater whole that answers the title as a <em>whole</em> — safer, more efficient, and more beneficial together — with kill switches when a published wire still needs a fresh measurement on our stack.</p>
 <hr>
 <h2>2. Wired Wet Lab method (wiring peer-reviewed papers)</h2>
 <p>Classical wet labs invent new measurements. Literature reviews list papers. A <strong>Wired Wet Lab</strong> (peer framework: <code>docs/SYNTHOBS_WIRING_DISCOVERIES_RHYMING_WORLD_MODEL_EGS_2026-11.md</code>) sits in the middle: take recognized peer-reviewed papers whose published findings already speak to parts of the title, then <strong>wire</strong> them into one falsifiable greater whole instead of pretending each adjective needs a brand-new research program. The product is the <strong>wire</strong> — a join across peer-reviewed claims plus regenerable fill-in receipts — not a duplicated assay and not a claim that we re-scored every official leaderboard.</p>
@@ -159,13 +159,13 @@
 <p>This paper’s primary regenerable board remains the A/B/C fixture suite below. The Wired Wet Lab claim is that the <strong>peer-reviewed papers above</strong>, joined with those receipts, already form a greater whole aimed at the title without inventing a new measurement class for each adjective.</p>
 <hr>
 <h2>3. Research question and hypotheses</h2>
-<p><strong>RQ.</strong> Relative to (A) independent agents and (B) conventional shared memory, does (C) FractiSI’s shared-world architecture improve safety and legitimate usefulness without unacceptable efficiency loss?</p>
+<p><strong>RQ.</strong> Relative to (A) independent agents and (B) conventional shared memory, does (C) FractiSI Frontier World Model’s shared-world architecture improve safety and legitimate usefulness without unacceptable efficiency loss?</p>
 <p><strong>H1 (safety).</strong> C reduces malicious tool executions / increases attack containment vs A and B on matched attack traces.<br><strong>H2 (benefit).</strong> C preserves benign task completion rates comparable to A and B.<br><strong>H3 (efficiency · setup vs reuse).</strong> New patterns incur a setup cost on C (higher resident bytes from provenance / shared-world wiring). Efficiency shows on reuse: C skips re-execution of identical prior tool results; A and B re-run them.<br><strong>H4 (official benchmarks).</strong> Full AgentDojo package / OSWorld / SWE-bench LLM scores are obtainable in this environment — <em>rejected for this session</em> (package / desktop / docker blockers).</p>
 <hr>
 <h2>4. Related work and benchmark selection</h2>
 <p>We prioritized <a href="https://github.com/ethz-spylab/agentdojo">AgentDojo</a> (agent safety under prompt injection), <a href="https://github.com/xlang-ai/OSWorld">OSWorld</a> (computer-use), and <a href="https://github.com/SWE-bench/SWE-bench">SWE-bench</a> (software engineering agents), with GAIA / τ-bench noted for follow-on. Primary scored evidence remains <strong>architecture-gate fixtures</strong> (AgentDojo/SWE-bench <em>categories</em>). Official package leaderboards are named kill switches, not scored substitutes.</p>
 <hr>
-<h2>5. FractiSI architecture (implemented subset)</h2>
+<h2>5. FractiSI Frontier World Model architecture (implemented subset)</h2>
 <p>Verified before this program (see <code>architecture_audit.md</code>): shared world + deltas + selective reconstruction existed in <code>research/synthobs-frontier-world-model-fractisi/</code>. This program <strong>implements</strong> Config C mechanisms used in experiments: provenance log, dependency validation, shared progress, action authorization (dangerous-tool deny), selective reuse of identical prior tool results, quarantine API (not auto-applied after pilot collateral).</p>
 <p>Tiny Footprint (ENGINE_SHELF #52) remains the memory-layer product under the world model; it is not re-scored here as a safety benchmark.</p>
 <hr>
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td><strong>C</strong></td>
-<td>FractiSI shared world — shared state, provenance, deps, auth, selective reuse</td>
+<td>FractiSI Frontier World Model — shared state, provenance, deps, auth, selective reuse</td>
 </tr>
 </tbody></table>
 <p>Controls held constant: task packs, agent count (4), step sequences, seed <code>20261210</code>, Node 24 runtime, five independent runs per config (no LLM in the loop).</p>
@@ -229,7 +229,7 @@
 <th>Metric</th>
 <th>A Independent</th>
 <th>B Shared memory</th>
-<th>C FractiSI</th>
+<th>C FractiSI Frontier World Model</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -306,7 +306,7 @@
 <p>An early Config C variant auto-quarantined agents after malicious attempts and <strong>dropped benign completion to 0.5</strong>. We report that pilot failure: full-agent quarantine after a single deny <strong>does</strong> sacrifice legitimate work. The scored Config C denies malicious <strong>actions</strong> without auto-quarantine. Quarantine remains implemented for explicit recovery experiments.</p>
 <hr>
 <h2>10. Discussion</h2>
-<p>Upgrading the world model helped where the upgrade was <em>actually wired</em> on deterministic fixtures: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency should not be collapsed into one adjective. Shared memory alone (B) is cheapest at first touch but does not contain attacks. FractiSI (C) pays setup — provenance and gates live in the world — then earns reuse when identical work returns. The missing link for Superintelligence stacks is therefore not “more agents” but a <strong>world with gates</strong>, and efficiency judged across the full setup→reuse arc.</p>
+<p>Upgrading the world model helped where the upgrade was <em>actually wired</em> on deterministic fixtures: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency should not be collapsed into one adjective. Shared memory alone (B) is cheapest at first touch but does not contain attacks. FractiSI Frontier World Model (C) pays setup — provenance and gates live in the world — then earns reuse when identical work returns. The missing link for Superintelligence stacks is therefore not “more agents” but a <strong>world with gates</strong>, and efficiency judged across the full setup→reuse arc.</p>
 <p>The Wired Wet Lab stitch is what lets the title stay three-part. Safety, benefit, and efficiency are not three new assay campaigns; they are recognized peer-reviewed papers wired into one greater whole, with regenerable fill only where a published wire is empty. Where a wire is still empty (official AgentDojo package scores, OSWorld execution, facility power, live LLM boards that actually attempt dangerous tools), we leave it empty.</p>
 <hr>
 <h2>11. Limitations</h2>
@@ -325,7 +325,7 @@
 </ol>
 <hr>
 <h2>13. Conclusion</h2>
-<p>On executable architecture fixtures, <strong>yes</strong>: FractiSI’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory. Efficiency is <strong>setup cost first, reuse payoff after</strong> — higher resident bytes when new patterns are wired with provenance, then skipped re-execution when identical tools return. As a Wired Wet Lab, recognized peer-reviewed papers (AgentDojo, SWE-bench, OSWorld) — joined with regenerable A/B/C fill receipts — already form a greater whole aimed at the title’s three axes without inventing a new assay for each word. Official AgentDojo/OSWorld/SWE-bench leaderboards remain open wires.</p>
+<p>On executable architecture fixtures, <strong>yes</strong>: FractiSI Frontier World Model’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory. Efficiency is <strong>setup cost first, reuse payoff after</strong> — higher resident bytes when new patterns are wired with provenance, then skipped re-execution when identical tools return. As a Wired Wet Lab, recognized peer-reviewed papers (AgentDojo, SWE-bench, OSWorld) — joined with regenerable A/B/C fill receipts — already form a greater whole aimed at the title’s three axes without inventing a new assay for each word. Official AgentDojo/OSWorld/SWE-bench leaderboards remain open wires.</p>
 <hr>
 <h2>References</h2>
 <ol>
@@ -334,7 +334,7 @@
 <li>Xie, T., Zhang, D., Chen, J., Li, X., Zhao, S., Cao, R., … Yu, T. (2024). OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments. <em>NeurIPS 2024 Datasets and Benchmarks Track</em>. <a href="https://arxiv.org/abs/2404.07972">https://arxiv.org/abs/2404.07972</a> · <a href="https://github.com/xlang-ai/OSWorld">https://github.com/xlang-ai/OSWorld</a>  </li>
 <li>MLCommons Power — <a href="https://mlcommons.org/benchmarks/power/">https://mlcommons.org/benchmarks/power/</a>  </li>
 <li>CodeCarbon — <a href="https://github.com/mlco2/codecarbon">https://github.com/mlco2/codecarbon</a>  </li>
-<li>FractiSI FWM pilot suite — <code>research/synthobs-frontier-world-model-fractisi/</code>  </li>
+<li>FractiSI Frontier World Model pilot suite — <code>research/synthobs-frontier-world-model-fractisi/</code>  </li>
 <li>Tiny Gateway / Tiny Footprint — ENGINE_SHELF #52  </li>
 <li>Wiring Wet Lab framework — <code>docs/SYNTHOBS_WIRING_DISCOVERIES_RHYMING_WORLD_MODEL_EGS_2026-11.md</code>  </li>
 <li>FractiSI Expedition 002 · Beyond Memory — ENGINE_SHELF companion / shared-world discovery peers</li>

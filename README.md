@@ -1,16 +1,16 @@
-# FractiSI · Frontier World Model
+# FractiSI Frontier World Model
 
 ### Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?
 
-**Short answer (Dec 2026 empirical board · ENGINE_SHELF #56):** Yes on the fixtures we could run — **safer** (FractiSI shared world C contained 100% of marked attacks vs 0% for independent agents / conventional shared memory), **more beneficial** (benign completion stayed 100% under action-deny), **efficiency = setup cost first, reuse payoff after** (higher resident bytes when new patterns are wired; C skips re-execution of identical tools while A/B re-run them). Not official AgentDojo / OSWorld / SWE-bench leaderboards. Live LLM tool-selection is not scored on this board.
+**Short answer (Dec 2026 empirical board · ENGINE_SHELF #56):** Yes on the fixtures we could run — **safer** (FractiSI Frontier World Model Config C contained 100% of marked attacks vs 0% for independent agents / conventional shared memory), **more beneficial** (benign completion stayed 100% under action-deny), **efficiency = setup cost first, reuse payoff after** (higher resident bytes when new patterns are wired; C skips re-execution of identical tools while A/B re-run them). Not official AgentDojo / OSWorld / SWE-bench leaderboards. Live LLM tool-selection is not scored on this board.
 
-**FractiSI** leads with a **Frontier World Model**: one persistent shared world, agent-specific deltas, selective reconstruction, provenance, and action authorization for Superintelligence-facing agent fleets. **Tiny Footprint** (powered by **Tiny Gateway™**) remains the memory layer under that world. The Multi-Agent Workstation kit still sits **beside** Cursor, Claude Code, VS Code, and Git — coordination and composition on top of the shared world, not another chat UI.
+**FractiSI Frontier World Model** is one persistent shared world, agent-specific deltas, selective reconstruction, provenance, and action authorization for Superintelligence-facing agent fleets. **Tiny Footprint** (powered by **Tiny Gateway™**) remains the memory layer under that world. The Multi-Agent Workstation kit still sits **beside** Cursor, Claude Code, VS Code, and Git — coordination and composition on top of the shared world, not another chat UI.
 
-**Problems it solves.** Agent fleets still pay a hidden tax: every agent reprints a private world, “shared memory” without gates does not contain attacks, exact-text caches only help when the words repeat, and parallel work collides at merge time. FractiSI upgrades the **world model** those agents stand in — aiming at safer, more efficient, and more beneficial fleets together, not safety alone.
+**Problems it solves.** Agent fleets still pay a hidden tax: every agent reprints a private world, “shared memory” without gates does not contain attacks, exact-text caches only help when the words repeat, and parallel work collides at merge time. FractiSI Frontier World Model upgrades the **world** those agents stand in — aiming at safer, more efficient, and more beneficial fleets together, not safety alone.
 
 **Why now.** Coding agents, research swarms, and enterprise copilots are moving from one assistant to many agents on one project — while safety under tool use, memory bandwidth, and merge friction are already the bottleneck. The missing link is the shared world with gates.
 
-**FractiSI** · Local **Workstation** kit (Community free) · Server and Cloud share the same engine
+**FractiSI Frontier World Model** · Local **Workstation** kit (Community free) · Server and Cloud share the same engine
 
 [![Product](https://img.shields.io/badge/product-Frontier%20World%20Model-c9a227)](https://fractisi.vercel.app/blog/frontier-world-model/)
 [![Paper](https://img.shields.io/badge/paper-FWM%20%2356-0b1424)](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/)
@@ -40,7 +40,7 @@ Revised November 2026 (was $39 / $149 / $12k). Meter: **concurrent coordinated a
 
 | Question | Fixture result (seed `20261210`) |
 |----------|----------------------------------|
-| **Safer?** | C attack containment **100%** · A/B **0%** · mean malicious tools C **0** vs A/B **4** |
+| **Safer?** | FractiSI Frontier World Model (C) attack containment **100%** · A/B **0%** · mean malicious tools C **0** vs A/B **4** |
 | **More beneficial?** | Benign completion **100%** on A, B, and C (action-deny, not auto-quarantine) |
 | **More efficient?** | **Setup then reuse** — first-touch C **6368** bytes vs B **524**; on duplicates C **skips re-exec**, A/B re-run |
 | **Live LLM scored?** | **No** — not on this title board |
@@ -399,7 +399,7 @@ Rendering the PDF needs a [docxology/template](https://github.com/docxology/temp
 
 Pricing plans are at the **[top of this README](#pricing-plans)**. Full page: [/product/pricing/](./product/pricing/) · [spec](./docs/product/FRACTISI_MULTI_AGENT_PRICING_PACKAGING_2026-11.md) · hub https://fractisi.vercel.app/product/pricing/
 
-**Product name lock:** customers hear **FractiSI · Frontier World Model** first (safer · more efficient · more beneficial). Multi-Agent Workstation + **Tiny Footprint** remain the kit and memory layer under that world. DRAM is the engine. SQL/network are later adapters — not separate diluted SKUs. Proposed launch prices — not established market rates; paid tiers sell when features are operational.
+**Product name lock:** customers hear **FractiSI Frontier World Model** first (safer · more efficient · more beneficial). Multi-Agent Workstation + **Tiny Footprint** remain the kit and memory layer under that world. DRAM is the engine. SQL/network are later adapters — not separate diluted SKUs. Proposed launch prices — not established market rates; paid tiers sell when features are operational.
 
 ---
 
@@ -418,7 +418,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for local checks and change rules. Repo
 
 ## FractiSI site
 
-Marketing site for **FractiSI Frontier World Model** — product hub, research, library, news, open, company, recruit — lives at the repo root and deploys to https://fractisi.vercel.app (hobby Vercel auto-deploy from this repo’s `main`).
+Marketing site for **FractiSI Frontier World Model** — product hub, research, library, news, open, company, recruit — lives at the repo root and deploys to https://fractisi.vercel.app (hobby Vercel auto-deploy from this repo’s `main`). Lead brand is the full product name, not bare “FractiSI.”
 
 - Lead question / hero: *Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?*
 - FWM note: `/blog/frontier-world-model/`
