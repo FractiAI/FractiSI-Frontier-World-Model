@@ -41,6 +41,8 @@ Tiny Footprint → Coordination · Shared state · Composition · Git awareness 
 
 See [architecture assessment](../architecture/FRACTISI_MULTI_AGENT_PLATFORM_ASSESSMENT_2026-11.md) · platform paper [/library/papers/fractisi-multi-agent-platform/](/library/papers/fractisi-multi-agent-platform/).
 
+**Frontier World Model OS · L4 Gateway MVP (engineering spec):** [/library/papers/l4-superintelligence-gateway-mvp/](/library/papers/l4-superintelligence-gateway-mvp/) · empirical FWM peer [/library/papers/frontier-world-model-fractisi/](/library/papers/frontier-world-model-fractisi/).
+
 ## One engine · three editions
 
 | Edition | Customer | Installed on |

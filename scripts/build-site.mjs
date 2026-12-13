@@ -530,10 +530,37 @@ ${bulletin}
 
 const GROUP_ORDER = ['Multi-agent research', 'Wiring wet lab', 'Product papers', 'Tiny Gateway labs', 'Architecture'];
 
+/** Lead shelf cards (hand-curated; not only manifest groups). */
+const LIBRARY_LEAD = [
+  {
+    href: '/library/papers/frontier-world-model-fractisi/',
+    title: 'Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?',
+    dek: 'December 2026. Engine shelf #56. A/B/C architecture fixtures; setup→reuse efficiency; quarantine and process-energy peers.',
+    links: '<a href="/library/papers/frontier-world-model-fractisi/">Paper</a> · <a href="/blog/frontier-world-model/">FGC story</a>',
+  },
+  {
+    href: '/library/papers/l4-superintelligence-gateway-mvp/',
+    title: 'Can FractiSI Ship an L4 Superintelligence Gateway MVP That Proves Fractal, Holographic, Rhyming, and Recombinant World Operations in One Controlled Customer Workflow?',
+    dek: 'December 2026. Product/engineering build specification: Gateway · World Models · Intelligence Launcher · Execution Guard · three footprints.',
+    links: '<a href="/library/papers/l4-superintelligence-gateway-mvp/">Paper</a>',
+  },
+];
+
 function buildLibraryIndex() {
   const groups = {};
   for (const p of manifest.papers) (groups[p.group] ||= []).push(p);
   const names = [...GROUP_ORDER.filter((g) => groups[g]), ...Object.keys(groups).filter((g) => !GROUP_ORDER.includes(g))];
+  const leadCards = LIBRARY_LEAD.map((c) => `        <article class="paper-card">
+          <h3><a href="${c.href}">${esc(c.title)}</a></h3>
+          <p>${esc(c.dek)}</p>
+          <p class="paper-card-links">${c.links}</p>
+        </article>`).join('\n');
+  const leadSection = `      <section class="index-group">
+        <h2>Lead · Frontier World Model</h2>
+        <div class="paper-grid">
+${leadCards}
+        </div>
+      </section>`;
   const sections = names.map((g) => {
     const items = groups[g].sort(byDateDesc);
     const cards = items.map((p) => {
@@ -557,6 +584,7 @@ ${cards}
         <h1>Papers</h1>
         <p class="dek">The public papers behind FractiSI Multi-Agent. Every paper states its honesty boundary first and ships the code that regenerates its numbers.</p>
       </header>
+${leadSection}
 ${sections}
     </section>`;
   write('library/index.html', page({ path: '/library/', title: 'Library', description: 'Papers behind FractiSI Multi-Agent: shared-world research, wiring wet lab, Tiny Gateway labs, and architecture.', body }));

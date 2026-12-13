@@ -563,6 +563,16 @@
   ],
   "papers": [
     {
+      "slug": "l4-superintelligence-gateway-mvp",
+      "title": "Can FractiSI Ship an L4 Superintelligence Gateway MVP That Proves Fractal, Holographic, Rhyming, and Recombinant World Operations in One Controlled Customer Workflow?",
+      "group": "Product papers",
+      "summary": "Engineering build specification for the FractiSI L4 Superintelligence Gateway MVP: one Git repo, Software/Engineering World + nested Mission World, Intelligence Launcher, Tiny Gateway reconstruct, rhyme + recombinant acceptance, Execution Guard, three footprints.",
+      "dek": "YES — as a product/engineering build specification grounded in the FractiSI Frontier World Model kit. Not as a claim that L4 risk is eliminated or that the customer Gateway is already shipped.",
+      "docId": "WP-FRACTISI-L4-GATEWAY-MVP-2026-12-12",
+      "source": "md",
+      "date": "2026-12-12"
+    },
+    {
       "slug": "golden-night-goldilocks-path",
       "title": "Is This the Goldilocks Path to a New World Operating System?",
       "group": "Frontier Soft Story",
