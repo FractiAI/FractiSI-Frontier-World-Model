@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "lewm-fractisi-shared-world",
+      "title": "Does shared-world infrastructure make predictive agents better teammates?",
+      "dek": "YES — on reuse and safety gates. Task success tied at 0.667. Not ENGINE_SHELF.",
+      "date": "2026-12-13",
+      "label": "LeWM × FractiSI",
+      "actions": [
+        {
+          "href": "/library/papers/lewm-fractisi-shared-world/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world",
+          "text": "Standalone suite"
+        },
+        {
+          "href": "https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc",
+          "text": "LeCun talk"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/lewm-fractisi-shared-world/\">LeWM × FractiSI</a> · <a href=\"https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world\">Suite</a>",
+      "answerHead": "Short answer: Yes.",
+      "answerBody": " On reusable prediction and safety-deny axes of the regenerable fixture board. Task-success means tied at 0.667. Not an engine shelf pin."
+    },
+    {
       "slug": "cigar-lounge-program",
       "format": "announcement",
       "title": "On SS Vibelandia, the Bach Cigar Lounge keeps the night",
@@ -562,6 +586,16 @@
     }
   ],
   "papers": [
+    {
+      "slug": "lewm-fractisi-shared-world",
+      "title": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?",
+      "group": "Product papers",
+      "summary": "LeWM-shaped predictor × FractiSI Gateway A/B/C board: C cuts predict ops (13.33 vs 20), reuses predictions, denies malicious probe; task success tied 0.667. Application companion · not ENGINE_SHELF.",
+      "dek": "YES — on reuse and safety gates. Task success tied. Not AMI internal / not official LeWM leaderboard / not engine shelf.",
+      "docId": "WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13",
+      "source": "md",
+      "date": "2026-12-13"
+    },
     {
       "slug": "lecun-jepa-fractisi-complement",
       "title": "Do FractiSI and Yann LeCun’s JEPA World-Model Program Address the Same Superintelligence Gap From Complementary Directions?",

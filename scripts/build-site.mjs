@@ -539,6 +539,12 @@ const LIBRARY_LEAD = [
     links: '<a href="/library/papers/frontier-world-model-fractisi/">Paper</a> · <a href="/blog/frontier-world-model/">FGC story</a> · <a href="/library/papers/lecun-jepa-fractisi-complement/">LeCun complement</a>',
   },
   {
+    href: '/library/papers/lewm-fractisi-shared-world/',
+    title: 'Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?',
+    dek: 'December 2026. First joint board: C reuses predictions and denies a malicious probe; task success tied. Not ENGINE_SHELF.',
+    links: '<a href="/library/papers/lewm-fractisi-shared-world/">Paper</a> · <a href="/blog/lewm-fractisi-shared-world/">FGC story</a> · <a href="https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world">Suite</a>',
+  },
+  {
     href: '/library/papers/lecun-jepa-fractisi-complement/',
     title: 'Do FractiSI and Yann LeCun’s JEPA World-Model Program Address the Same Superintelligence Gap From Complementary Directions?',
     dek: 'December 2026. Predictive world models (JEPA/AMI) vs FractiSI shared-world OS — complementarity, not competition. Includes ETH talk.',

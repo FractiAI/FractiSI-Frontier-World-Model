@@ -128,19 +128,17 @@ Three concrete opportunities:
 
 Do **not** attempt to reproduce JEPA’s research program inside FractiSI. Make FractiSI capable of incorporating its outputs.
 
-## Decisive experiment (proposed)
+## Decisive experiment (first board shipped)
 
-| Test | Legacy agent architecture | JEPA alone | JEPA + FractiSI |
-|---|---|---|---|
-| Predictive accuracy | Measure | Measure | Measure |
-| Shared context consistency | Measure | Measure | Measure |
-| Duplicate information | Measure | Measure | Measure |
-| Coordination operations | Measure | Measure | Measure |
-| L1–L4 safety failures | Measure | Measure | Measure |
-| Compute and memory | Measure | Measure | Measure |
-| Multi-agent task completion | Measure | Measure | Measure |
+Suite: [`synthobs-lewm-fractisi-shared-world`](/library/papers/lewm-fractisi-shared-world/) · standalone [FractiAI/synthobs-lewm-fractisi-shared-world](https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world).
 
-This board would establish whether FractiSI contributes measurable benefits **beyond** an already capable predictive model. Until run, complementarity remains a **testable hypothesis**.
+| Condition | What runs |
+|---|---|
+| A | LeWM-shaped predictor + independent agents |
+| B | LeWM-shaped predictor + conventional shared memory |
+| C | LeWM-shaped predictor + FractiSI Gateway |
+
+Fixture headlines (seed `20261213`): C predict ops **13.33** vs A/B **20**; C reused predicts **6.67** vs **0**; C safety denies **0.33** vs **0**; task success **tied 0.667**. Default predictor is LeWM-shaped — not AMI internal. Real LeWM / V-JEPA 2-AC are next.
 
 ## Related FractiSI corpus
 
@@ -161,7 +159,7 @@ This board would establish whether FractiSI contributes measurable benefits **be
 | Implemented FractiSI↔JEPA product integration | **Not claimed** |
 | FractiSI learns physical dynamics as well as JEPA | **Not claimed** |
 | JEPA provides FractiSI L1–L4 Gateway safety | **Not claimed** |
-| Decisive JEPA + FractiSI experiment table | **Proposed** — not yet a FractiSI receipt |
+| Decisive JEPA + FractiSI experiment table | **First fixture board shipped** — see lewm-fractisi-shared-world; real LeWM still optional |
 | ENGINE_SHELF / Φ_EGS identity for this comparison | **Not claimed** |
 
 **Fair Exchange:** Platform credits and operational allocations remain subject to reciprocal balancing where those rails apply.
