@@ -10,6 +10,8 @@
 
 **Why now.** Coding agents, research swarms, and enterprise copilots are moving from one assistant to many agents on one project — while safety under tool use, memory bandwidth, and merge friction are already the bottleneck. The missing link is the shared world with gates.
 
+**External alignment.** Yann LeCun’s [World Models talk (ETH Zürich)](https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc) argues that the next leap beyond language prediction is an internal world model for understanding, anticipation, and planning. FractiSI takes that same problem recognition into a **shared-world operating system** for multi-agent fleets — complementary to JEPA/AMI predictive research, not a competing JEPA. Comparison paper: [library/lecun-jepa-fractisi-complement](https://fractisi.vercel.app/library/papers/lecun-jepa-fractisi-complement/).
+
 **FractiSI Frontier World Model** · Local **Workstation** kit (Community free) · Server and Cloud share the same engine
 
 [![Product](https://img.shields.io/badge/product-Frontier%20World%20Model-c9a227)](https://fractisi.vercel.app/blog/frontier-world-model/)

@@ -23,10 +23,15 @@ This document converts a customer-facing MVP brief into a FractiSI-library engin
 3. Preserves the four foundational capabilities as **acceptance-tested product behaviors**, not decorative terminology.
 4. Keeps honesty rails explicit: measured lab results stay labeled; unbuilt Gateway UX stays unbuilt.
 
+### World-model strategic alignment (external)
+
+Putting a persistent World Model — not a chat transcript — at the center of this Gateway is the same strategic leap Yann LeCun argues for in [World Models: Enabling the next AI revolution](https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc) (ETH Zürich · Frontiers of Embodied AI): grounded intelligence needs an internal model that understands situations, anticipates consequences, and plans beyond language prediction alone. FractiSI’s product answer is a **shared-world operating model** (coordination, reconstruction, provenance, L1–L4 guards) that can host predictive models such as JEPA — complementary to LeCun’s predictive research program, not a JEPA clone. Full comparison: [Do FractiSI and Yann LeCun’s JEPA program address the same gap from complementary directions?](/library/papers/lecun-jepa-fractisi-complement/).
+
 **Related corpus (read with this paper):**
 
 | Surface | Role |
 |---|---|
+| [LeCun / JEPA ↔ FractiSI complement](/library/papers/lecun-jepa-fractisi-complement/) | Predictive vs shared-world operating models · interoperability posture · ETH talk |
 | [Frontier World Model A/B/C](/library/papers/frontier-world-model-fractisi/) | Empirical peer: shared world vs flat vs forced-gate; setup→reuse efficiency; quarantine; CodeCarbon process proxy |
 | [Expedition 002 · Beyond Memory](/library/papers/fractisi-expedition-002-beyond-memory/) | Relationship-guided discovery (100/100 vs flat 0/100) — holographic / fractal demo peer |
 | [Tiny Gateway · Rhyming Templates](/library/papers/tiny-gateway-rhyming-templates/) | Engine shelf #52 — shared state, deltas, selective reconstruction (lab, in-process) |

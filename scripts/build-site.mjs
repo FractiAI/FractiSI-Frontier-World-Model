@@ -535,8 +535,14 @@ const LIBRARY_LEAD = [
   {
     href: '/library/papers/frontier-world-model-fractisi/',
     title: 'Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?',
-    dek: 'December 2026. Engine shelf #56. A/B/C architecture fixtures; setup→reuse efficiency; quarantine and process-energy peers.',
-    links: '<a href="/library/papers/frontier-world-model-fractisi/">Paper</a> · <a href="/blog/frontier-world-model/">FGC story</a>',
+    dek: 'December 2026. Engine shelf #56. A/B/C architecture fixtures; setup→reuse efficiency; quarantine and process-energy peers. World-model leap also framed by LeCun’s JEPA program.',
+    links: '<a href="/library/papers/frontier-world-model-fractisi/">Paper</a> · <a href="/blog/frontier-world-model/">FGC story</a> · <a href="/library/papers/lecun-jepa-fractisi-complement/">LeCun complement</a>',
+  },
+  {
+    href: '/library/papers/lecun-jepa-fractisi-complement/',
+    title: 'Do FractiSI and Yann LeCun’s JEPA World-Model Program Address the Same Superintelligence Gap From Complementary Directions?',
+    dek: 'December 2026. Predictive world models (JEPA/AMI) vs FractiSI shared-world OS — complementarity, not competition. Includes ETH talk.',
+    links: '<a href="/library/papers/lecun-jepa-fractisi-complement/">Paper</a> · <a href="https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc">LeCun talk</a>',
   },
   {
     href: '/library/papers/l4-superintelligence-gateway-mvp/',

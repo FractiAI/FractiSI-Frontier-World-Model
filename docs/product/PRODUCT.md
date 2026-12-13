@@ -43,6 +43,8 @@ See [architecture assessment](../architecture/FRACTISI_MULTI_AGENT_PLATFORM_ASSE
 
 **Frontier World Model OS · L4 Gateway MVP (engineering spec):** [/library/papers/l4-superintelligence-gateway-mvp/](/library/papers/l4-superintelligence-gateway-mvp/) · empirical FWM peer [/library/papers/frontier-world-model-fractisi/](/library/papers/frontier-world-model-fractisi/).
 
+**World-model external alignment:** Yann LeCun — [World Models: Enabling the next AI revolution](https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc) · FractiSI↔JEPA comparison [/library/papers/lecun-jepa-fractisi-complement/](/library/papers/lecun-jepa-fractisi-complement/).
+
 ## One engine · three editions
 
 | Edition | Customer | Installed on |

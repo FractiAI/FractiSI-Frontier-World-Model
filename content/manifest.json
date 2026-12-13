@@ -563,6 +563,16 @@
   ],
   "papers": [
     {
+      "slug": "lecun-jepa-fractisi-complement",
+      "title": "Do FractiSI and Yann LeCun’s JEPA World-Model Program Address the Same Superintelligence Gap From Complementary Directions?",
+      "group": "Product papers",
+      "summary": "Architecture comparison: LeCun/JEPA predictive world models vs FractiSI shared-world operating infrastructure — complementarity, interoperability strategy, and a proposed JEPA+FractiSI decisive experiment. Includes LeCun ETH talk link.",
+      "dek": "YES — same gap (beyond language prediction), complementary architectures. Not the same product; not a claim that either inherits the other's results.",
+      "docId": "WP-FRACTISI-LECUN-JEPA-COMPLEMENT-2026-12-13",
+      "source": "md",
+      "date": "2026-12-13"
+    },
+    {
       "slug": "l4-superintelligence-gateway-mvp",
       "title": "Can FractiSI Ship an L4 Superintelligence Gateway MVP That Proves Fractal, Holographic, Rhyming, and Recombinant World Operations in One Controlled Customer Workflow?",
       "group": "Product papers",
