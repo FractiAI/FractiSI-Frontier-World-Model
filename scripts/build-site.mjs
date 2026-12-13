@@ -111,11 +111,11 @@ const FOOTER = `<footer class="site-footer">
         <h2>Company</h2>
         <a href="/company/">About</a>
         <a href="/recruit/">Founding CEO role</a>
-        <a href="https://github.com/FractiAI/FractiSI-Multi-Agent">GitHub</a>
+        <a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model">GitHub</a>
         <a href="mailto:valetpru@gmail.com">valetpru@gmail.com</a>
       </nav>
     </div>
-    <p class="foot-base">FractiSI Multi-Agent · Lab results, not production benchmarks · Open source</p>
+    <p class="foot-base">FractiSI Frontier World Model Gateway · Lab results, not production benchmarks · Open source</p>
   </footer>`;
 
 function page({ path, title, description, ogType = 'website', body }) {
@@ -588,12 +588,12 @@ ${cards}
       <header class="index-head">
         <p class="kicker">Library</p>
         <h1>Papers</h1>
-        <p class="dek">The public papers behind FractiSI Multi-Agent. Every paper states its honesty boundary first and ships the code that regenerates its numbers.</p>
+        <p class="dek">The public papers behind FractiSI Frontier World Model Gateway. Every paper states its honesty boundary first and ships the code that regenerates its numbers.</p>
       </header>
 ${leadSection}
 ${sections}
     </section>`;
-  write('library/index.html', page({ path: '/library/', title: 'Library', description: 'Papers behind FractiSI Multi-Agent: shared-world research, wiring wet lab, Tiny Gateway labs, and architecture.', body }));
+  write('library/index.html', page({ path: '/library/', title: 'Library', description: 'Papers behind FractiSI Frontier World Model Gateway: shared-world research, wiring wet lab, Tiny Gateway labs, and architecture.', body }));
 }
 
 /* ——— Apply chrome to hand-written pages ——— */

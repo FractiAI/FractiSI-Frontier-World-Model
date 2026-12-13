@@ -1,12 +1,12 @@
-# FractiSI Multi-Agent · Product
+# FractiSI Frontier World Model Gateway · Product
 
-**Product name lock:** customers hear **FractiSI Multi-Agent**. **Tiny Footprint** is the shared-world execution core (powered by **Tiny Gateway™**). DRAM concurrency is the engine. SQL/network adapters are later — not separate diluted SKUs.
+**Product name lock:** customers hear **FractiSI Frontier World Model Gateway**. **Tiny Footprint** is the shared-world execution core (powered by **Tiny Gateway™**). DRAM concurrency is the engine. SQL/network adapters are later — not separate diluted SKUs.
 
 ## Positioning
 
 One shared world. Many perspectives. New discoveries. Faster convergence. Better decisions.
 
-FractiSI Multi-Agent is shared-world **intelligence and coordination** infrastructure for agent fleets — beside the IDE/runtime you already run. It is not a low-cost Cursor/Claude substitute.
+**FractiSI Frontier World Model Gateway** is shared-world **intelligence and coordination** infrastructure for agent fleets — beside the IDE/runtime you already run. It is not a low-cost Cursor/Claude substitute.
 
 ## Freemium pricing
 
@@ -25,8 +25,8 @@ See [FRACTISI_MULTI_AGENT_PRICING_PACKAGING_2026-11.md](./FRACTISI_MULTI_AGENT_P
 **Real workload (recommended):** Git + Node 18+. **Optional cloud preview:** add `VERCEL_TOKEN` / `FRACTISI_CLOUD_TOKEN`.
 
 ```bash
-git clone https://github.com/FractiAI/FractiSI-Multi-Agent.git
-cd FractiSI-Multi-Agent
+git clone https://github.com/FractiAI/FractiSI-Frontier-World-Model.git
+cd FractiSI-Frontier-World-Model
 node scripts/tiny.mjs try --workload --repo "$PWD"
 # Optional preview: add --deploy and VERCEL_TOKEN
 ```
@@ -55,7 +55,7 @@ See [architecture assessment](../architecture/FRACTISI_MULTI_AGENT_PLATFORM_ASSE
 
 ## Central idea
 
-Without FractiSI Multi-Agent, each agent often retains a full copy of the shared world, then collides at merge. With it, the world is registered once (Tiny Footprint); each agent keeps compact differences; selective reconstruction builds the working set; coordination and composition produce one shippable result.
+Without FractiSI Frontier World Model Gateway, each agent often retains a full copy of the shared world, then collides at merge. With it, the world is registered once (Tiny Footprint); each agent keeps compact differences; selective reconstruction builds the working set; coordination and composition produce one shippable result.
 
 Shared-world / gzip / density companion paper: [/library/papers/tiny-footprint-multi-agent/](/library/papers/tiny-footprint-multi-agent/) · Empirical suite: [FractiAI/tiny-oracle-lob-pilot](https://github.com/FractiAI/tiny-oracle-lob-pilot)
 
