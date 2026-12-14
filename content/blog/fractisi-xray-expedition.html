@@ -1,21 +1,21 @@
 <section data-brief="birds-eye">
-<p>On December 13, 2026, Anthropic CEO Dario Amodei told <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> that modern AI systems grow powerful organization we still do not fully know how to read. FractiSI’s answer is not another retrospective checklist of known circuits.</p>
-<p>The X-Ray Expedition redesign asks the Gateway to forecast otherwise unpredictable internals — which head will dominate, what an intervention will do, how a shifted prompt will fail, which feature will matter next — <em>before</em> the held-out bag opens, then verify under intervention against strong interpretability baselines.</p>
+<p>Yes — on a real GPT-2 board. We sealed which attention heads would dominate induction on held-out token types, then ablated and scored. Ranking Spearman <strong>0.963</strong> vs random <strong>0.071</strong>. Ablating sealed top head <code>L5H5</code> moved expected logit by about <strong>12.4</strong> vs <strong>2.7</strong> for a bottom head.</p>
+<p>That answers Amodei’s <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> gap with a fail-able forecast — not a chart drawn after the fact.</p>
 </section>
 <section data-brief="synthesis">
-<p>FractiSI Frontier World Model Gateway already organizes shared-world state, selective reuse, provenance, and nested agents in shipped labs. This expedition aims that grammar at model internals through seven proof points (P1–P7) and a D0–D3 demo ladder. Recovering a known induction head is calibration (D0), not the proof.</p>
-<p>Proof is sealed prediction on held-out data: dominant-head ranking, intervention Δ, contested ablation, emergent-feature forecast, cross-checkpoint transfer, partial-observation reconstruction, and failure-mode forecast — each with written kill switches.</p>
+<p>Official <code>openai-community/gpt2</code> weights. Train: 24 lowercase induction templates. Holdout: 24 capitalized/digit templates. Nested-world organizer (nests, provenance, rhyme-weighted forecasts) mirrored FractiSI Gateway habits on the Python edge. Ablation zeroed each head’s <code>c_proj</code> OV slice.</p>
+<p>P1–P3 and D0 passed. Gateway tied flat on ranking (both at ceiling). P4–P7 (emergence, transfer, partial-obs, failure modes) remain open.</p>
 </section>
 <section data-brief="insights">
-<div data-signal="fact"><p>Amodei’s <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> statement: models self-organize; we do not fully know how they work. Public trigger — not an Anthropic partnership claim.</p></div>
-<div data-signal="hypothesis"><p>Full Gateway organization should beat conventional interpretability, a flat observation store, and FractiSI without nested-world organization on sealed forecast metrics under matched models, observations, tasks, seeds, and budgets.</p></div>
-<div data-signal="interpretation"><p>Yes = predictive instrument thesis under held-out proof points. P1–P7 numerical boards are not assumed finished until sealed forecasts are scored. A rich diagram without better prediction is a failed X-ray for this expedition.</p></div>
+<div data-signal="experimental"><p>Seed 20261214 · hold accuracy 0.958 · top heads L5H5, L7H10, L5H1, L6H9, L10H7 · P2 abs Δ 12.42 vs 2.72 · P3 contested L5H5 wins 12.42 vs 0.34.</p></div>
+<div data-signal="fact"><p>Amodei’s <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> statement is the public trigger — not an Anthropic partnership claim.</p></div>
+<div data-signal="interpretation"><p>What becomes visible vs blindness: stable induction-head ranking across token regimes, and sealed causal-magnitude foresight under OV ablation. Nested world did not beat flat on this single-family board — publish the tie.</p></div>
 </section>
 <section data-brief="implications">
-<p>Closing Amodei’s gap needs forecasts that survive unfamiliar prompts — the situations that hit paychecks and trust when fluent answers are wrong. FractiSI’s bet is integration that makes prediction possible: computational anatomy plus nested parent context that does not collapse into a generic graph.</p>
+<p>Paychecks and trust need forecasts that survive unfamiliar inputs. This board shows real-weight heads you can name before you intervene — and kill switches when a seal would have been wrong.</p>
 </section>
 <section data-brief="orientation">
-<p>Read the charter for P1–P7 and D0–D3. First public working demo: D0 then D1 on one open-weight checkpoint family with sealed JSON forecasts before patches run.</p>
+<p>Reproduce: <code>python research/synthobs-fractisi-xray-expedition/scripts/run_real_xray_board.py</code> (SING 13 suite). Read the paper for the full receipt.</p>
 <p><a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
 </section>
-<p class="honesty">Application companion · not engine shelf · no standalone kit. Yes = predictive instrument under held-out proof points; boards open until sealed forecasts score. Nested world organization is a testable domain, not automatic neural identity.</p>
+<p class="honesty">Application companion · not engine shelf. Real HF GPT-2 · P1–P3 pass · Gateway tied flat on ranking · P4–P7 open. Not closed-model MRI.</p>

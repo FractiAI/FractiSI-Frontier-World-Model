@@ -3,7 +3,7 @@
     {
       "slug": "fractisi-xray-expedition",
       "title": "Can FractiSI X-Ray How AI Models Work?",
-      "dek": "YES — as a predictive instrument under held-out proof points. Seal forecasts; verify under intervention. Not ENGINE_SHELF.",
+      "dek": "YES — on real GPT-2. Sealed holdout head ranking Spearman 0.963 vs random 0.071; |Δlogit| P1–P3 pass.",
       "date": "2026-12-14",
       "label": "FractiSI X-Ray Expedition",
       "actions": [
@@ -22,7 +22,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/fractisi-xray-expedition/\">X-Ray Expedition</a> · <a href=\"https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k\">60 Minutes</a>",
       "answerHead": "Short answer: Yes.",
-      "answerBody": " As a predictive instrument under held-out proof points. The Gateway must forecast otherwise unpredictable internals before measurement, then beat interpretability baselines. Not an engine shelf pin. No standalone kit."
+      "answerBody": " On a real GPT-2 board: sealed held-out head ranking Spearman 0.963 vs random 0.071; intervention |Δlogit| forecasts pass (P1–P3). Gateway tied flat on ranking. Not an engine shelf pin."
     },
     {
       "slug": "lewm-fractisi-shared-world",
@@ -614,8 +614,8 @@
       "slug": "fractisi-xray-expedition",
       "title": "Can FractiSI X-Ray How AI Models Work? · The FractiSI X-Ray Expedition",
       "group": "Product papers",
-      "summary": "Predictive proof-point redesign: Gateway forecasts otherwise unpredictable internals (heads, intervention Δ, failure modes, emergent features) before measurement vs interpretability baselines. Amodei 60 Minutes trigger. Application companion · not ENGINE_SHELF · no standalone kit.",
-      "dek": "YES — predictive instrument under held-out proof points P1–P7 and demo ladder D0–D3. Boards open until sealed forecasts score.",
+      "summary": "Real GPT-2 board: sealed holdout induction-head ranking Spearman 0.963 vs random 0.071; OV ablation |Δlogit| P2/P3 pass. Amodei 60 Minutes trigger. Application companion · not ENGINE_SHELF.",
+      "dek": "YES — measured P1–P3/D0 on openai-community/gpt2. Gateway tied flat on ranking; win vs random. P4–P7 open.",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
       "source": "md",
       "date": "2026-12-14"

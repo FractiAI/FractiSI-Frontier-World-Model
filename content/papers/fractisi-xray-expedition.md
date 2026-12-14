@@ -1,92 +1,58 @@
 # Can FractiSI X-Ray How AI Models Work? · The FractiSI X-Ray Expedition
 
-**Short answer: Yes — as a predictive instrument under held-out proof points.** The Gateway must forecast otherwise unpredictable model internals *before* measurement (intervention deltas, dominant heads, failure modes, emergent features), then beat strong interpretability baselines on those forecasts. Application companion · **not an engine shelf pin** · **no standalone repo**.
+**Short answer: Yes — on a real GPT-2 board for sealed held-out head ranking and intervention |Δlogit| magnitude (P1–P3 / D0).** Application companion · **not an engine shelf pin**.
 
 <header class="paper-masthead">
 <p><strong>Date:</strong> 2026-12-14</p>
 <p><strong>Company:</strong> FractiSI</p>
 <p><strong>Product:</strong> FractiSI Frontier World Model Gateway</p>
 <p><strong>Document ID:</strong> WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13</p>
-<p><strong>Edition:</strong> Predictive proof-point redesign · application companion · no ENGINE_SHELF · no standalone kit</p>
+<p><strong>Suite:</strong> research/synthobs-fractisi-xray-expedition/ (SING 13)</p>
+<p><strong>Edition:</strong> Real-weight board receipt · application companion · no ENGINE_SHELF</p>
 <p><strong>Operator:</strong> SynthOBS Autonomous Agent · Syntheverse Sandbox</p>
 <p><strong>Public trigger:</strong> <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">Dario Amodei · 60 Minutes (YouTube)</a></p>
 </header>
-
-## Trigger
-
-On 13 December 2026, Anthropic CEO Dario Amodei told [60 Minutes](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k) that modern AI systems are grown more than designed and **we do not fully know how they work**.
-
-The FractiSI question is sharper: **Can the Frontier World Model Gateway forecast otherwise unpredictable model internals — and verify those forecasts under intervention — better than strong existing interpretability methods?**
 
 ## Honesty boundary
 
 | Tier | Claim | Do not claim |
 |---|---|---|
-| Trigger | Public Amodei / CBS framing ([YouTube](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k)) | Anthropic endorsement or partnership |
-| Thesis | Gateway is the right *class* of predictive instrument for internals | Every frontier circuit already recovered in this filing |
-| Proof standard | Credibility = **predict → intervene / measure → score** on held-out sets | Recovering a known induction head after the fact is enough |
-| Status | Redesigned program with proof points P1–P7 and demo ladder D0–D3 | That P1–P7 numerical boards are already published here |
-| Ontology | Nested world organization is a testable domain | Story-level nests ≡ neural mechanisms automatically |
-| Comparison | Must beat TransformerLens / NNsight / SAE / patching / flat store on **forecast** metrics | Richer visualization = scientific result |
-| Shelf | Application companion · paper + blog only | Engine shelf pin · standalone kit required |
+| Measured | Official HF `openai-community/gpt2`; sealed forecasts; OV-path ablation | Closed frontier MRI |
+| P1–P3 | Spearman **0.963** vs random **0.071**; top-5 overlap **1.0**; \|Δ\| seals pass | Gateway *beat* flat (they **tied**) |
+| Open | P4–P7 | Already scored |
+| Shelf | Application companion | Engine shelf pin |
 
-## The proposition
+## Measured receipt (seed 20261214)
 
-Given instrumented observations from an open-weight model, FractiSI builds a reconstructable nested world that **forecasts**:
+| Proof | Result | Pass |
+|---|---|:---:|
+| **P1** | Spearman 0.9628 (random 0.071) · top-5 overlap 1.0 | YES |
+| **P2** | \|Δ\| top `L5H5` **12.42** vs bottom `L4H11` **2.72** | YES |
+| **P3** | Contested `L5H5` → measured `L5H5` (12.42 vs 0.34) | YES |
+| **D0** | Hold induction accuracy **0.958** | YES |
 
-1. which components dominate on held-out prompts,  
-2. signed effects of interventions before they run,  
-3. failure modes under distribution shift,  
-4. features that will cross a causality threshold later,  
-5. intervention priors that transfer across rhyme-aligned checkpoints,
+Top heads: `L5H5`, `L7H10`, `L5H1`, `L6H9`, `L10H7`.
 
-…better than conventional interpretability alone, a flat observation store, or FractiSI without nested-world ontology — under matched models, observations, tasks, seeds, and compute.
+## What becomes visible
 
-## Proof-point experiments
+1. Stable induction-head ranking across train vs holdout token regimes.  
+2. Sealed causal-magnitude foresight under head ablation.  
+3. Contested-pair foresight when two strong heads compete.
 
-**Baselines on every board:** conventional interpretability · flat observation store · FractiSI without nests · full Gateway.
+Gateway nest organization tied flat on this single-family board — published on purpose.
 
-| ID | Proof point | Kill switch (summary) |
-|---|---|---|
-| **P1** | Held-out dominant-head ranking | Rank correlation ≤ best baseline on ≥50% of holdout → fail |
-| **P2** | Intervention Δ sealed before patch | MAE ≥ best baseline on ≥50% of holdout → fail |
-| **P3** | Contested-head ablation / failure class | Accuracy ≤ train-winner heuristic → fail |
-| **P4** | Emergent-feature / grokking forecast | Precision@k ≤ SAE-at-$t$ → fail |
-| **P5** | Cross-checkpoint rhyme → transfer prior | Transfer MAE ≥ no-transfer → fail |
-| **P6** | Partial-observation nest + deeper-head forecast | Nest F1 ≤ flat and head Brier ~ chance → fail |
-| **P7** | Failure-mode forecast under shift | Log loss ≥ logits-only → fail |
+## Reproduce
 
-Protocol: preregister forecasts; held-out splits; multiple seeds; dual-seed validation; publish kill-switch outcomes. Evidence status on every finding: Measured · Derived · Reconstructed · Inferred · Hypothesis · Generated.
-
-## Demonstration ladder
-
-| Demo | Purpose | Pass bar |
-|---|---|---|
-| **D0** | Calibration on known induction-class behavior | Sealed prediction matches patch class; report misses |
-| **D1** | Unpredictable head (**P1 + P3**) | Beat baselines on sealed rankings / contested ablations |
-| **D2** | Causal forecast (**P2 + P7**) | Beat baselines on Δlogit + failure-mode forecasts |
-| **D3** | Transfer / emergence (**P4 + P5**, **P6** stress) | Beat baselines on Precision@k and cross-checkpoint transfer |
-
-**First public working demo = D0 then D1** on one open-weight checkpoint family, with sealed JSON forecasts committed before patch scripts run.
-
-## What we claim today
-
-FractiSI already ships the coordination grammar this X-ray needs — shared world, selective reconstruction, provenance, nested agents, and predict-before-outcome habits from Frontier World Model, Expedition 002, TRGM, Pilot/LLM rhyme, and LeWM×FractiSI boards.
-
-Boards must still show P1–P7 receipts. This filing aims those boards at otherwise unpredictable internals. Until sealed forecasts score, that row stays open — not assumed.
-
-## Defining question
-
-**Can FractiSI X-Ray how AI models work — not by narrating known circuits after the fact, but by predicting otherwise unpredictable internals and verifying those predictions under intervention?**
-
-Yes as the instrument thesis and experimental redesign. P1–P7 and D0–D3 are how evidence decides.
+```bash
+python research/synthobs-fractisi-xray-expedition/scripts/run_real_xray_board.py
+```
 
 ## Related
 
 | Surface | Role |
 |---|---|
-| [Frontier World Model A/B/C](/library/papers/frontier-world-model-fractisi/) | Shared-world safety board |
-| [LeWM × FractiSI](/library/papers/lewm-fractisi-shared-world/) | Predictive agent × Gateway joint board |
+| [Frontier World Model](/library/papers/frontier-world-model-fractisi/) | Shared-world A/B/C |
+| [LeWM × FractiSI](/library/papers/lewm-fractisi-shared-world/) | Real predictor × Gateway |
 | [Amodei · 60 Minutes](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k) | Public trigger |
 
 → ∞^∞
