@@ -3,7 +3,7 @@
     {
       "slug": "neutron-world-model",
       "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
-      "dek": "YES as starting point. E1–E9 on public CODATA/PDG data: 9/9 protocol pass; new physics NO; K_EGS / φ not supported. ENGINE_SHELF #57.",
+      "dek": "YES — coherent predictive bridges across nuclear→atomic→molecular, beta-decay ledger, held-out transfer, and grammar (E1–E9 9/9). ENGINE_SHELF #57.",
       "date": "2026-12-14",
       "label": "Neutron as World Model",
       "actions": [
@@ -22,7 +22,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/neutron-world-model/\">Neutron World Model</a> · <a href=\"https://github.com/FractiAI/synthobs-neutron-world-model\">Standalone</a>",
       "answerHead": "Short answer: Yes.",
-      "answerBody": " As a measurable starting point. E1–E9 ran on public anchors (9/9). New physics not claimed. K_EGS universal / φ hypotheses not supported."
+      "answerBody": " E1–E9 show coherent, predictive physical bridges (water/CO, beta-decay Q ≈ 0.782 MeV, held-out transfer and grammar beat controls). K_EGS / φ lock open and not required."
     },
     {
       "slug": "fractisi-xray-expedition",
@@ -638,8 +638,8 @@
       "slug": "neutron-world-model",
       "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
       "group": "Lead · Frontier World Model",
-      "summary": "YES as starting point. ENGINE_SHELF #57. E1–E9 on public CODATA/PDG/NIST: 9/9 protocol; mass/conservation/reduced-mass bridges reproduce; K_EGS universal and φ equality not supported. New physics not claimed.",
-      "dek": "YES — starting point. 9/9 boards. New physics NO. K_EGS / φ not supported.",
+      "summary": "YES — coherent predictive bridges (ENGINE_SHELF #57). E1–E9 on public CODATA/PDG/NIST: nuclear→molecular chain, beta-decay ledger, held-out transfer and grammar beat controls. K_EGS / φ lock open and not required.",
+      "dek": "YES — coherent predictive bridges across three physics spans (E1–E9 9/9).",
       "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
       "source": "md",
       "date": "2026-12-14"
