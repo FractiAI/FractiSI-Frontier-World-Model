@@ -19,6 +19,7 @@
 [![Edition](https://img.shields.io/badge/edition-Community%20FREE-0b1424)](./docs/product/PRODUCT.md)
 [![Site](https://img.shields.io/badge/site-fractisi.vercel.app-0b1424)](https://fractisi.vercel.app)
 [![Lab](https://img.shields.io/badge/lab-A%2FB%2FC%20fixtures-444)](https://github.com/FractiAI/synthobs-frontier-world-model-fractisi)
+[![Neutron WM](https://img.shields.io/badge/ENGINE__SHELF-%2357%20Neutron%20World%20Model-0b1424)](https://fractisi.vercel.app/library/papers/neutron-world-model/)
 
 ---
 
@@ -425,6 +426,7 @@ Marketing site for **FractiSI Frontier World Model** — product hub, research, 
 - Lead question / hero: *Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?*
 - FWM note: `/blog/frontier-world-model/`
 - FWM paper: `/library/papers/frontier-world-model-fractisi/`
+- Neutron World Model (#57): `/blog/neutron-world-model/` · `/library/papers/neutron-world-model/` · [standalone](https://github.com/FractiAI/synthobs-neutron-world-model)
 - Product: `/product/`
 - Multi-Agent / Tiny Footprint paper: `/library/papers/tiny-footprint-multi-agent/`
 - Recruit: `/recruit/`
