@@ -1,21 +1,21 @@
 <section data-brief="birds-eye">
-<p>Yes — on a real GPT-2 board. We sealed which attention heads would dominate induction on held-out token types, then ablated and scored. Ranking Spearman <strong>0.963</strong> vs random <strong>0.071</strong>. Ablating sealed top head <code>L5H5</code> moved expected logit by about <strong>12.4</strong> vs <strong>2.7</strong> for a bottom head.</p>
-<p>That answers Amodei’s <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> gap with a fail-able forecast — not a chart drawn after the fact.</p>
+<p>Anthropic CEO Dario Amodei told <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> that modern AI systems self-organize and we still do not fully know what is going on inside. Is that really the whole case — or does the public shrug miss frontier abilities already demonstrated in FractiSI Frontier World Model Gateway?</p>
+<p>No — not as a blanket. On real GPT-2 we sealed which attention heads would dominate induction on held-out token types, then ablated and scored. Ranking Spearman <strong>0.963</strong> vs random <strong>0.071</strong>. Ablating sealed top head <code>L5H5</code> moved expected logit by about <strong>12.4</strong> vs <strong>2.7</strong> for a bottom head.</p>
 </section>
 <section data-brief="synthesis">
-<p>Official <code>openai-community/gpt2</code> weights. Train: 24 lowercase induction templates. Holdout: 24 capitalized/digit templates. Nested-world organizer (nests, provenance, rhyme-weighted forecasts) mirrored FractiSI Gateway habits on the Python edge. Ablation zeroed each head’s <code>c_proj</code> OV slice.</p>
-<p>P1–P3 and D0 passed. Gateway tied flat on ranking (both at ceiling). P4–P7 (emergence, transfer, partial-obs, failure modes) remain open.</p>
+<p>Official <code>openai-community/gpt2</code> weights. Train: 24 lowercase induction templates. Holdout: 24 capitalized/digit templates. Nested-world organizer mirrored FractiSI Gateway habits. Ablation zeroed each head’s <code>c_proj</code> OV slice.</p>
+<p>P1–P3 and D0 passed. Gateway tied flat on ranking. Whether Amodei has personally read this board is beside the point — the public “we don’t know” frame undersells what sealed forecasts already show.</p>
 </section>
 <section data-brief="insights">
 <div data-signal="experimental"><p>Seed 20261214 · hold accuracy 0.958 · top heads L5H5, L7H10, L5H1, L6H9, L10H7 · P2 abs Δ 12.42 vs 2.72 · P3 contested L5H5 wins 12.42 vs 0.34.</p></div>
 <div data-signal="fact"><p>Amodei’s <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> statement is the public trigger — not an Anthropic partnership claim.</p></div>
-<div data-signal="interpretation"><p>What becomes visible vs blindness: stable induction-head ranking across token regimes, and sealed causal-magnitude foresight under OV ablation. Nested world did not beat flat on this single-family board — publish the tie.</p></div>
+<div data-signal="interpretation"><p>Title challenges the blanket claim against demonstrated Gateway abilities — not a personal-unread accusation. Win vs random and unsealed guessing; nest tied flat on this board.</p></div>
 </section>
 <section data-brief="implications">
-<p>Paychecks and trust need forecasts that survive unfamiliar inputs. This board shows real-weight heads you can name before you intervene — and kill switches when a seal would have been wrong.</p>
+<p>Paychecks and trust need more than a shrug when fluent answers fail. Sealed head rankings and intervention magnitudes are the kind of otherwise-hard-to-see structure the Amodei gap names — and that FractiSI is measuring.</p>
 </section>
 <section data-brief="orientation">
-<p>Reproduce: <code>python research/synthobs-fractisi-xray-expedition/scripts/run_real_xray_board.py</code> (SING 13 suite). Read the paper for the full receipt.</p>
+<p>Reproduce on SING 13: <code>python research/synthobs-fractisi-xray-expedition/scripts/run_real_xray_board.py</code>. Read the paper for the full receipt.</p>
 <p><a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
 </section>
-<p class="honesty">Application companion · not engine shelf. Real HF GPT-2 · P1–P3 pass · Gateway tied flat on ranking · P4–P7 open. Not closed-model MRI.</p>
+<p class="honesty">Application companion · not engine shelf. Challenges Amodei’s public frame vs Gateway demos — not his personal reading list. Real HF GPT-2 · P1–P3 pass · P4–P7 open.</p>

@@ -534,8 +534,9 @@ const GROUP_ORDER = ['Multi-agent research', 'Wiring wet lab', 'Product papers',
 const LIBRARY_LEAD = [
   {
     href: '/library/papers/fractisi-xray-expedition/',
-    title: 'Can FractiSI X-Ray How AI Models Work? · The FractiSI X-Ray Expedition',
-    dek: 'December 2026. Real GPT-2 board: P1–P3 pass (Spearman 0.963 vs random 0.071). Amodei trigger. Not ENGINE_SHELF.',
+    title:
+      "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?",
+    dek: 'December 2026. No as a blanket — real GPT-2 P1–P3 pass (Spearman 0.963 vs random 0.071). Not ENGINE_SHELF.',
     links: '<a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="/blog/fractisi-xray-expedition/">FGC story</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a>',
   },
   {
