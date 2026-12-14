@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Octopus den entrance marked by gathered shells">
+  <defs>
+    <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#061820"/>
+      <stop offset="55%" stop-color="#0a2e38"/>
+      <stop offset="100%" stop-color="#071018"/>
+    </linearGradient>
+    <radialGradient id="mouth" cx="50%" cy="48%" r="28%">
+      <stop offset="0%" stop-color="#020608" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#0c3040" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0c3040" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#deep)"/>
+  <ellipse cx="800" cy="470" rx="260" ry="190" fill="url(#mouth)"/>
+  <path d="M520 520 C560 360 740 300 800 310 C860 300 1040 360 1080 520 C1020 640 900 700 800 700 C700 700 580 640 520 520 Z"
+        fill="#0a222c" stroke="#2a8f78" stroke-width="3" opacity="0.9"/>
+  <ellipse cx="800" cy="480" rx="90" ry="110" fill="#03080c"/>
+  <g fill="#f0d78c" opacity="0.85">
+    <ellipse cx="560" cy="640" rx="34" ry="22" transform="rotate(-18 560 640)"/>
+    <ellipse cx="620" cy="680" rx="28" ry="18" transform="rotate(12 620 680)"/>
+    <ellipse cx="700" cy="700" rx="36" ry="20" transform="rotate(-8 700 700)"/>
+    <ellipse cx="800" cy="715" rx="30" ry="18"/>
+    <ellipse cx="900" cy="700" rx="34" ry="20" transform="rotate(10 900 700)"/>
+    <ellipse cx="980" cy="670" rx="28" ry="18" transform="rotate(-14 980 670)"/>
+    <ellipse cx="1040" cy="630" rx="32" ry="20" transform="rotate(16 1040 630)"/>
+    <ellipse cx="640" cy="620" rx="22" ry="14" transform="rotate(22 640 620)"/>
+    <ellipse cx="960" cy="620" rx="24" ry="15" transform="rotate(-20 960 620)"/>
+  </g>
+  <g stroke="#2a8f78" stroke-width="2.5" fill="none" opacity="0.55">
+    <path d="M760 500 C720 560 690 610 670 660"/>
+    <path d="M840 500 C880 560 910 610 930 660"/>
+    <path d="M800 520 C800 580 805 630 810 680"/>
+  </g>
+  <circle cx="780" cy="450" r="8" fill="#f0d78c" opacity="0.7"/>
+  <circle cx="820" cy="450" r="8" fill="#f0d78c" opacity="0.7"/>
+  <text x="800" y="840" text-anchor="middle" fill="#f0d78c" font-family="Georgia, serif" font-size="26" letter-spacing="5" opacity="0.72">OCTOPUS DEN · SIGNAL FOR PLAYER THREE</text>
+</svg>

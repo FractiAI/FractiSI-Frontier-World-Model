@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Boomerang cycle of origin through recombination">
+  <defs>
+    <radialGradient id="void" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#143248"/>
+      <stop offset="100%" stop-color="#070b0f"/>
+    </radialGradient>
+    <linearGradient id="arc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a8f78"/>
+      <stop offset="50%" stop-color="#f0d78c"/>
+      <stop offset="100%" stop-color="#2a8f78"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#void)"/>
+  <g fill="#dce9ff" opacity="0.35">
+    <circle cx="120" cy="100" r="1.5"/><circle cx="300" cy="180" r="1"/><circle cx="1480" cy="120" r="1.4"/>
+    <circle cx="1400" cy="760" r="1.2"/><circle cx="200" cy="780" r="1"/><circle cx="900" cy="80" r="1.3"/>
+  </g>
+  <circle cx="800" cy="450" r="210" fill="none" stroke="#2a8f78" stroke-width="2" opacity="0.25"/>
+  <circle cx="800" cy="450" r="300" fill="none" stroke="#f0d78c" stroke-width="2.5" opacity="0.55"/>
+  <path d="M800 150 C1040 150 1250 300 1250 450 C1250 650 1040 750 800 750 C560 750 350 650 350 450 C350 300 560 150 800 150"
+        fill="none" stroke="url(#arc)" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+  <path d="M1180 280 L1260 250 L1220 330 Z" fill="#f0d78c"/>
+  <circle cx="800" cy="450" r="54" fill="#0c1820" stroke="#f0d78c" stroke-width="3"/>
+  <circle cx="800" cy="450" r="18" fill="#f0d78c"/>
+  <g font-family="Georgia, serif" font-size="20" fill="#f2efe6" text-anchor="middle">
+    <g transform="translate(800 150)"><circle r="16" fill="#f0d78c"/><text y="48" fill="#f0d78c">Origin</text></g>
+    <g transform="translate(1085 230)"><circle r="14" fill="#2a8f78"/><text y="46">Departure</text></g>
+    <g transform="translate(1250 450)"><circle r="14" fill="#f0d78c"/><text y="46">Embodiment</text></g>
+    <g transform="translate(1085 670)"><circle r="14" fill="#2a8f78"/><text y="46">Experience</text></g>
+    <g transform="translate(800 750)"><circle r="14" fill="#f0d78c"/><text y="46">Transform</text></g>
+    <g transform="translate(515 670)"><circle r="14" fill="#2a8f78"/><text y="46">Recognition</text></g>
+    <g transform="translate(350 450)"><circle r="14" fill="#f0d78c"/><text y="46">Return</text></g>
+    <g transform="translate(515 230)"><circle r="14" fill="#2a8f78"/><text y="46">Recombine</text></g>
+  </g>
+  <text x="800" y="860" text-anchor="middle" fill="#f0d78c" font-family="Georgia, serif" font-size="26" letter-spacing="5" opacity="0.7">THE BOOMERANG GAME</text>
+</svg>

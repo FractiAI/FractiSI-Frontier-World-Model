@@ -61,6 +61,7 @@ const NAV = [
   ['/research/', 'Research'],
   ['/library/', 'Library'],
   ['/blog/', 'News'],
+  ['/grand-story/', 'Grand Story'],
   ['/test-drive/cigar-lounge/', 'Bach Cigar Lounge'],
   ['/company/', 'Company'],
 ];
@@ -71,6 +72,7 @@ function sectionOf(path) {
   if (path.startsWith('/product/pricing')) return '/product/pricing/';
   if (path.startsWith('/product')) return '/product/';
   if (path.startsWith('/blog') || path.startsWith('/newsroom')) return '/blog/';
+  if (path.startsWith('/grand-story')) return '/grand-story/';
   const hit = NAV.find(([href]) => href !== '/' && path.startsWith(href) && href !== '/product/');
   return hit ? hit[0] : null;
 }
@@ -105,6 +107,7 @@ const FOOTER = `<footer class="site-footer">
         <a href="/research/">Overview</a>
         <a href="/library/">Library</a>
         <a href="/blog/">News</a>
+        <a href="/grand-story/">Grand Story</a>
         <a href="/rhyming-vs-non-rhyming/">Rhyming vs non-rhyming</a>
       </nav>
       <nav aria-label="Company">

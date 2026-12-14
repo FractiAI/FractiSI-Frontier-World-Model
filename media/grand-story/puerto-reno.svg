@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Puerto Reno captain seat overlooking mountain night">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="55%" stop-color="#12263a"/>
+      <stop offset="100%" stop-color="#1b3340"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a2218"/>
+      <stop offset="100%" stop-color="#120e0a"/>
+    </linearGradient>
+    <radialGradient id="cabin" cx="50%" cy="40%" r="40%">
+      <stop offset="0%" stop-color="#f0d78c" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f0d78c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#night)"/>
+  <g fill="#e8f0ff" opacity="0.7">
+    <circle cx="140" cy="80" r="1.4"/><circle cx="280" cy="140" r="1"/><circle cx="480" cy="60" r="1.3"/>
+    <circle cx="700" cy="110" r="1"/><circle cx="980" cy="50" r="1.5"/><circle cx="1200" cy="130" r="1.1"/>
+    <circle cx="1420" cy="70" r="1.2"/><circle cx="860" cy="180" r="1"/>
+  </g>
+  <path d="M0 420 L220 360 L420 430 L640 300 L860 400 L1100 280 L1320 390 L1600 320 L1600 560 L0 560 Z" fill="#0d1c24"/>
+  <path d="M0 480 L260 420 L500 490 L760 380 L1040 470 L1300 390 L1600 450 L1600 620 L0 620 Z" fill="#132830"/>
+  <rect x="0" y="560" width="1600" height="340" fill="url(#deck)"/>
+  <path d="M0 560 L1600 560" stroke="#f0d78c" stroke-width="2" opacity="0.35"/>
+  <g transform="translate(620 470)">
+    <ellipse cx="180" cy="120" rx="220" ry="90" fill="url(#cabin)"/>
+    <path d="M40 140 L80 40 L280 40 L320 140 Z" fill="#1a1410" stroke="#f0d78c" stroke-width="2.5"/>
+    <rect x="120" y="70" width="50" height="40" rx="4" fill="#f0d78c" opacity="0.85"/>
+    <rect x="190" y="70" width="50" height="40" rx="4" fill="#f0d78c" opacity="0.7"/>
+    <circle cx="180" cy="160" r="28" fill="#0b0c0b" stroke="#d4b45a" stroke-width="3"/>
+    <circle cx="180" cy="160" r="8" fill="#f0d78c"/>
+    <path d="M180 132 L180 100" stroke="#f0d78c" stroke-width="3"/>
+  </g>
+  <text x="800" y="840" text-anchor="middle" fill="#f0d78c" font-family="Georgia, serif" font-size="28" letter-spacing="6" opacity="0.72">PUERTO RENO · CAPTAIN'S SEAT</text>
+</svg>
