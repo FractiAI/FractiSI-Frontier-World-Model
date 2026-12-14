@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "fractisi-xray-expedition",
+      "title": "Can We See How AI Models Work?",
+      "dek": "NO — not yet as a finished instrument. Preregistered X-Ray Expedition vs interpretability baselines. Not ENGINE_SHELF.",
+      "date": "2026-12-14",
+      "label": "FractiSI X-Ray Expedition",
+      "actions": [
+        {
+          "href": "/library/papers/fractisi-xray-expedition/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k",
+          "text": "60 Minutes · Amodei"
+        },
+        {
+          "href": "/blog/frontier-world-model/",
+          "text": "Frontier World Model"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fractisi-xray-expedition/\">X-Ray Expedition</a> · <a href=\"https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k\">60 Minutes</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " Not yet as a finished instrument. This expedition preregisters how FractiSI Frontier World Model Gateway will be tested as an X-ray for model internals against strong interpretability baselines. Not an engine shelf pin. No standalone kit."
+    },
+    {
       "slug": "lewm-fractisi-shared-world",
       "title": "Does shared-world infrastructure make predictive agents better teammates?",
       "dek": "YES — on reuse and safety gates. Task success tied at 0.667. Not ENGINE_SHELF.",
@@ -586,6 +610,16 @@
     }
   ],
   "papers": [
+    {
+      "slug": "fractisi-xray-expedition",
+      "title": "Can We See How AI Models Work? · The FractiSI X-Ray Expedition",
+      "group": "Product papers",
+      "summary": "Preregistered X-Ray Expedition: FractiSI Gateway as organizing instrument for model internals vs interpretability baselines. Triggered by Amodei 60 Minutes. Application companion · not ENGINE_SHELF · no standalone kit.",
+      "dek": "NO — not yet as a finished instrument. Charter + GPT-2 Small induction-head first demo. Not completed circuit recovery.",
+      "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
+      "source": "md",
+      "date": "2026-12-14"
+    },
     {
       "slug": "lewm-fractisi-shared-world",
       "title": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?",

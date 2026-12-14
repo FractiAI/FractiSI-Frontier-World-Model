@@ -533,6 +533,12 @@ const GROUP_ORDER = ['Multi-agent research', 'Wiring wet lab', 'Product papers',
 /** Lead shelf cards (hand-curated; not only manifest groups). */
 const LIBRARY_LEAD = [
   {
+    href: '/library/papers/fractisi-xray-expedition/',
+    title: 'Can We See How AI Models Work? · The FractiSI X-Ray Expedition',
+    dek: 'December 2026. Preregistered X-Ray Expedition vs interpretability baselines. Amodei 60 Minutes trigger. Not ENGINE_SHELF · no standalone kit.',
+    links: '<a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="/blog/fractisi-xray-expedition/">FGC story</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a>',
+  },
+  {
     href: '/library/papers/frontier-world-model-fractisi/',
     title: 'Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?',
     dek: 'December 2026. Engine shelf #56. A/B/C architecture fixtures; setup→reuse efficiency; quarantine and process-energy peers. World-model leap also framed by LeCun’s JEPA program.',
