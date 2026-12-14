@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "neutron-world-model",
+      "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
+      "dek": "YES as starting point. E1–E9 on public CODATA/PDG data: 9/9 protocol pass; new physics NO; K_EGS / φ not supported. ENGINE_SHELF #57.",
+      "date": "2026-12-14",
+      "label": "Neutron as World Model",
+      "actions": [
+        {
+          "href": "/library/papers/neutron-world-model/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "https://github.com/FractiAI/synthobs-neutron-world-model",
+          "text": "Standalone repo"
+        },
+        {
+          "href": "/blog/frontier-world-model/",
+          "text": "Frontier World Model"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/neutron-world-model/\">Neutron World Model</a> · <a href=\"https://github.com/FractiAI/synthobs-neutron-world-model\">Standalone</a>",
+      "answerHead": "Short answer: Yes.",
+      "answerBody": " As a measurable starting point. E1–E9 ran on public anchors (9/9). New physics not claimed. K_EGS universal / φ hypotheses not supported."
+    },
+    {
       "slug": "fractisi-xray-expedition",
       "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of FractiSI Frontier World Model Gateway Abilities?",
       "dek": "NO — not as a blanket. Real GPT-2 board: sealed head ranking 0.963 vs random 0.071; |Δlogit| P1–P3 pass.",
@@ -610,6 +634,16 @@
     }
   ],
   "papers": [
+    {
+      "slug": "neutron-world-model",
+      "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
+      "group": "Lead · Frontier World Model",
+      "summary": "YES as starting point. ENGINE_SHELF #57. E1–E9 on public CODATA/PDG/NIST: 9/9 protocol; mass/conservation/reduced-mass bridges reproduce; K_EGS universal and φ equality not supported. New physics not claimed.",
+      "dek": "YES — starting point. 9/9 boards. New physics NO. K_EGS / φ not supported.",
+      "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
+      "source": "md",
+      "date": "2026-12-14"
+    },
     {
       "slug": "fractisi-xray-expedition",
       "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?",
