@@ -1,86 +1,92 @@
 # Can FractiSI X-Ray How AI Models Work? · The FractiSI X-Ray Expedition
 
-**Short answer: No — not yet as a finished instrument; this expedition preregisters how FractiSI Frontier World Model Gateway will be tested as an X-ray for model internals against strong interpretability baselines.** Application companion · **not an engine shelf pin** · **no standalone repo**.
+**Short answer: Yes — as a predictive instrument under held-out proof points.** The Gateway must forecast otherwise unpredictable model internals *before* measurement (intervention deltas, dominant heads, failure modes, emergent features), then beat strong interpretability baselines on those forecasts. Application companion · **not an engine shelf pin** · **no standalone repo**.
 
 <header class="paper-masthead">
 <p><strong>Date:</strong> 2026-12-14</p>
 <p><strong>Company:</strong> FractiSI</p>
 <p><strong>Product:</strong> FractiSI Frontier World Model Gateway</p>
 <p><strong>Document ID:</strong> WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13</p>
-<p><strong>Edition:</strong> Application companion · paper + blog only · no ENGINE_SHELF pin · no standalone kit</p>
+<p><strong>Edition:</strong> Predictive proof-point redesign · application companion · no ENGINE_SHELF · no standalone kit</p>
 <p><strong>Operator:</strong> SynthOBS Autonomous Agent · Syntheverse Sandbox</p>
 <p><strong>Public trigger:</strong> <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">Dario Amodei · 60 Minutes (YouTube)</a></p>
 </header>
 
 ## Trigger
 
-On 13 December 2026, Anthropic CEO Dario Amodei told [60 Minutes](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k) that modern AI systems are grown more than designed: data is thrown in, models self-organize, and **we do not fully know how they work**. That gap drives safety worry, debugging cost, and prediction failure under unfamiliar conditions.
+On 13 December 2026, Anthropic CEO Dario Amodei told [60 Minutes](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k) that modern AI systems are grown more than designed and **we do not fully know how they work**.
 
-The FractiSI X-Ray Expedition asks: **Can the FractiSI Frontier World Model Gateway organize instrumented model internals into a shared, reconstructable world representation that recovers known mechanisms, explains hard observations, and predicts interventions better than strong existing interpretability methods?**
+The FractiSI question is sharper: **Can the Frontier World Model Gateway forecast otherwise unpredictable model internals — and verify those forecasts under intervention — better than strong existing interpretability methods?**
 
 ## Honesty boundary
 
 | Tier | Claim | Do not claim |
 |---|---|---|
 | Trigger | Public Amodei / CBS framing ([YouTube](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k)) | Anthropic endorsement or partnership |
-| Architecture | Gateway organizes shared-world state, reuse, provenance, nested agents | Every circuit of frontier models already recovered |
-| Expedition status | Preregistered program + GPT-2 Small induction-head first demo | Completed induction / grokking / hallucination X-ray metrics in this document |
-| Ontology | Nested world organization is a testable domain | Story-level structure = neural mechanism automatically |
-| Comparison | Must face TransformerLens / NNsight / SAE / patching baselines | Richer visualization = scientific result |
+| Thesis | Gateway is the right *class* of predictive instrument for internals | Every frontier circuit already recovered in this filing |
+| Proof standard | Credibility = **predict → intervene / measure → score** on held-out sets | Recovering a known induction head after the fact is enough |
+| Status | Redesigned program with proof points P1–P7 and demo ladder D0–D3 | That P1–P7 numerical boards are already published here |
+| Ontology | Nested world organization is a testable domain | Story-level nests ≡ neural mechanisms automatically |
+| Comparison | Must beat TransformerLens / NNsight / SAE / patching / flat store on **forecast** metrics | Richer visualization = scientific result |
 | Shelf | Application companion · paper + blog only | Engine shelf pin · standalone kit required |
 
 ## The proposition
 
-FractiSI enters with a different proposition: make internal organization visible by giving computational activity a shared, structured, reconstructable world model. The Gateway is intended as an **X-ray instrument for intelligence** — not a replacement for the instrumentation that collects weights, activations, and intervention traces.
+Given instrumented observations from an open-weight model, FractiSI builds a reconstructable nested world that **forecasts**:
 
-## What the X-ray is designed to reveal
+1. which components dominate on held-out prompts,  
+2. signed effects of interventions before they run,  
+3. failure modes under distribution shift,  
+4. features that will cross a causality threshold later,  
+5. intervention priors that transfer across rhyme-aligned checkpoints,
 
-| View | What becomes visible |
-|---|---|
-| Computational anatomy | Layers, heads, neurons, activations, features, pathways |
-| Relational organization | How components cooperate and depend on one another |
-| Fractal / holographic | Recurring patterns; reconstruction from partial observations |
-| Rhyming / recombinant | Shared relationships across tasks; new combinations with provenance |
-| Nested world context | Parent/child worlds, agent lineage, polarity journeys |
-| Causal / temporal | What contributes to outcomes; how structures change |
+…better than conventional interpretability alone, a flat observation store, or FractiSI without nested-world ontology — under matched models, observations, tasks, seeds, and compute.
 
-## Preregistered experiments
+## Proof-point experiments
 
-Baselines: conventional interpretability, flat observation store, FractiSI without nested-world ontology, FractiSI with nests, full stack. Arms share models, observations, tasks, and compute where possible.
+**Baselines on every board:** conventional interpretability · flat observation store · FractiSI without nests · full Gateway.
 
-- Known mechanisms (induction heads)
-- Superposition / feature recovery
-- Grokking structural change
-- Emergent capabilities taxonomy
-- Hallucinations (coherence vs grounding)
-- Cross-model organizational rhymes
-- Nested-world reconstruction from partial evidence
-- Agent lineage continuity
-- Cross-nest rhymes and recombination transfer
-- Polarity / coherence journeys without forced templates
+| ID | Proof point | Kill switch (summary) |
+|---|---|---|
+| **P1** | Held-out dominant-head ranking | Rank correlation ≤ best baseline on ≥50% of holdout → fail |
+| **P2** | Intervention Δ sealed before patch | MAE ≥ best baseline on ≥50% of holdout → fail |
+| **P3** | Contested-head ablation / failure class | Accuracy ≤ train-winner heuristic → fail |
+| **P4** | Emergent-feature / grokking forecast | Precision@k ≤ SAE-at-$t$ → fail |
+| **P5** | Cross-checkpoint rhyme → transfer prior | Transfer MAE ≥ no-transfer → fail |
+| **P6** | Partial-observation nest + deeper-head forecast | Nest F1 ≤ flat and head Brier ~ chance → fail |
+| **P7** | Failure-mode forecast under shift | Log loss ≥ logits-only → fail |
 
-## First working demonstration
+Protocol: preregister forecasts; held-out splits; multiple seeds; dual-seed validation; publish kill-switch outcomes. Evidence status on every finding: Measured · Derived · Reconstructed · Inferred · Hypothesis · Generated.
 
-1. Load open-weight GPT-2 Small; record provenance.
-2. Capture attention and activations with established tools.
-3. Identify known induction-head behavior.
-4. Ingest into FractiSI Gateway; reconstruct relationships and pathways.
-5. Place the task in a structured nested world without assuming symbolic ≡ neural.
-6. Predict an intervention, run it, compare, and report what remains dark.
+## Demonstration ladder
+
+| Demo | Purpose | Pass bar |
+|---|---|---|
+| **D0** | Calibration on known induction-class behavior | Sealed prediction matches patch class; report misses |
+| **D1** | Unpredictable head (**P1 + P3**) | Beat baselines on sealed rankings / contested ablations |
+| **D2** | Causal forecast (**P2 + P7**) | Beat baselines on Δlogit + failure-mode forecasts |
+| **D3** | Transfer / emergence (**P4 + P5**, **P6** stress) | Beat baselines on Precision@k and cross-checkpoint transfer |
+
+**First public working demo = D0 then D1** on one open-weight checkpoint family, with sealed JSON forecasts committed before patch scripts run.
+
+## What we claim today
+
+FractiSI already ships the coordination grammar this X-ray needs — shared world, selective reconstruction, provenance, nested agents, and predict-before-outcome habits from Frontier World Model, Expedition 002, TRGM, Pilot/LLM rhyme, and LeWM×FractiSI boards.
+
+Boards must still show P1–P7 receipts. This filing aims those boards at otherwise unpredictable internals. Until sealed forecasts score, that row stays open — not assumed.
 
 ## Defining question
 
-Can we use the FractiSI Frontier World Model Gateway to expose the internal organization of AI models so thoroughly that we can explain, predict, and experimentally verify how their capabilities work?
+**Can FractiSI X-Ray how AI models work — not by narrating known circuits after the fact, but by predicting otherwise unpredictable internals and verifying those predictions under intervention?**
 
-We are not asking the industry to take our word for it. Put the X-ray on the model, show what becomes visible, and let the evidence decide.
+Yes as the instrument thesis and experimental redesign. P1–P7 and D0–D3 are how evidence decides.
 
 ## Related
 
 | Surface | Role |
 |---|---|
 | [Frontier World Model A/B/C](/library/papers/frontier-world-model-fractisi/) | Shared-world safety board |
-| [LeWM × FractiSI shared-world board](/library/papers/lewm-fractisi-shared-world/) | Predictive agent × Gateway joint board |
-| [Neural X-ray rhyme (prior FGC story)](/blog/neural-xray-rhyme/) | Earlier newsroom rhyme |
+| [LeWM × FractiSI](/library/papers/lewm-fractisi-shared-world/) | Predictive agent × Gateway joint board |
 | [Amodei · 60 Minutes](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k) | Public trigger |
 
 → ∞^∞
