@@ -1,4 +1,4 @@
-# Can We See How AI Models Work? · The FractiSI X-Ray Expedition
+# Can FractiSI X-Ray How AI Models Work? · The FractiSI X-Ray Expedition
 
 **Short answer: No — not yet as a finished instrument; this expedition preregisters how FractiSI Frontier World Model Gateway will be tested as an X-ray for model internals against strong interpretability baselines.** Application companion · **not an engine shelf pin** · **no standalone repo**.
 

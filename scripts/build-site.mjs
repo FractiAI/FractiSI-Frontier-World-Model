@@ -534,7 +534,7 @@ const GROUP_ORDER = ['Multi-agent research', 'Wiring wet lab', 'Product papers',
 const LIBRARY_LEAD = [
   {
     href: '/library/papers/fractisi-xray-expedition/',
-    title: 'Can We See How AI Models Work? · The FractiSI X-Ray Expedition',
+    title: 'Can FractiSI X-Ray How AI Models Work? · The FractiSI X-Ray Expedition',
     dek: 'December 2026. Preregistered X-Ray Expedition vs interpretability baselines. Amodei 60 Minutes trigger. Not ENGINE_SHELF · no standalone kit.',
     links: '<a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="/blog/fractisi-xray-expedition/">FGC story</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a>',
   },

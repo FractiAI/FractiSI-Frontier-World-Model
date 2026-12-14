@@ -2,7 +2,7 @@
   "blog": [
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Can We See How AI Models Work?",
+      "title": "Can FractiSI X-Ray How AI Models Work?",
       "dek": "NO — not yet as a finished instrument. Preregistered X-Ray Expedition vs interpretability baselines. Not ENGINE_SHELF.",
       "date": "2026-12-14",
       "label": "FractiSI X-Ray Expedition",
@@ -612,7 +612,7 @@
   "papers": [
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Can We See How AI Models Work? · The FractiSI X-Ray Expedition",
+      "title": "Can FractiSI X-Ray How AI Models Work? · The FractiSI X-Ray Expedition",
       "group": "Product papers",
       "summary": "Preregistered X-Ray Expedition: FractiSI Gateway as organizing instrument for model internals vs interpretability baselines. Triggered by Amodei 60 Minutes. Application companion · not ENGINE_SHELF · no standalone kit.",
       "dek": "NO — not yet as a finished instrument. Charter + GPT-2 Small induction-head first demo. Not completed circuit recovery.",
