@@ -81,6 +81,7 @@
 .gs-toc {
   display: flex; flex-wrap: wrap; gap: 0.55rem;
   margin: 0 0 2.5rem; padding: 0; list-style: none;
+  scroll-margin-top: 5.5rem;
 }
 .gs-toc a {
   display: inline-block; padding: 0.35rem 0.7rem; border: 1px solid var(--gs-line);
@@ -88,7 +89,7 @@
 }
 .gs-toc a:hover { color: var(--gs-gold-2); border-color: var(--gs-gold); }
 
-.gs-section { margin: 0 0 4.5rem; }
+.gs-section { margin: 0 0 4.5rem; scroll-margin-top: 5.5rem; }
 .gs-section h2 {
   font-family: var(--gs-serif); font-size: clamp(1.7rem, 3.2vw, 2.35rem);
   margin: 0 0 0.85rem; line-height: 1.15; font-weight: 600;
@@ -158,6 +159,26 @@
 .gs-close p { color: var(--gs-muted); max-width: 34rem; margin: 0.4rem auto; }
 .gs-close .brand {
   font-family: var(--gs-serif); font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--gs-gold-2); margin: 0 0 0.5rem;
+}
+
+.gs-portraits {
+  display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin: 1.25rem 0 0;
+}
+.gs-portraits figure { margin: 0; }
+.gs-portraits img, .gs-plate img {
+  width: 100%; display: block; border-radius: 16px; border: 1px solid var(--gs-line);
+  background: #0c1218;
+}
+.gs-portraits figcaption { color: var(--gs-muted); font-size: 0.82rem; margin-top: 0.4rem; }
+.gs-plate { margin: 0 0 1.25rem; }
+.gs-story p { max-width: 42rem; }
+.gs-morse {
+  letter-spacing: 0.28em; color: var(--gs-gold-2); font-size: 1.15rem; margin: 0 0 1rem;
+}
+.gs-honesty {
+  max-width: 42rem; margin: 2.5rem 0 0; padding-top: 1.25rem;
+  border-top: 1px solid var(--gs-line); color: var(--gs-muted); font-size: 0.92rem;
 }
 
 @keyframes gs-rise {
