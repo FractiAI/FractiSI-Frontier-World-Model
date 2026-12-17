@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "infinite-octaves-rhyming-architecture",
+      "title": "Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?",
+      "dek": "YES — advance A; retain C; control B. 100% transfer tie; shared-rep footprint lead. Completeness experimental. ENGINE_SHELF #58.",
+      "date": "2026-12-17",
+      "label": "Infinite Octaves Rhyming Architecture",
+      "actions": [
+        {
+          "href": "/library/papers/infinite-octaves-rhyming-architecture/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "https://github.com/FractiAI/synthobs-infinite-octaves-rhyming-architecture",
+          "text": "Standalone repo"
+        },
+        {
+          "href": "/blog/frontier-world-model/",
+          "text": "Frontier World Model"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/infinite-octaves-rhyming-architecture/\">Infinite Octaves Rhyming Architecture</a> · <a href=\"https://github.com/FractiAI/synthobs-infinite-octaves-rhyming-architecture\">Standalone</a>",
+      "answerHead": "Short answer: Yes.",
+      "answerBody": " Advance Architecture A as the primary candidate; retain C; keep B as control. Matched transfer accuracy tied at 100%. Completeness of a rhyme-only World Model remains experimental."
+    },
+    {
       "slug": "model7-xray-expedition",
       "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
       "dek": "YES as public-ledger geometry: nine tracks → four (F,V,D,R) basins. No weight access. No ENGINE_SHELF / agent-sync pin.",
@@ -682,6 +706,16 @@
     }
   ],
   "papers": [
+    {
+      "slug": "infinite-octaves-rhyming-architecture",
+      "title": "Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model?",
+      "group": "Lead · Frontier World Model",
+      "summary": "ENGINE_SHELF #58 · A/B/C matched pilot · advance A retain C control B · compositional completeness charter · skins/stories as first-class rhymes.",
+      "dek": "YES — advance A; retain C; control B. No accuracy winner; shared-rep footprint lead.",
+      "docId": "WP-SYNTHOBS-INFINITE-OCTAVES-RHYMING-ARCHITECTURE-EGS-2026-12-17",
+      "source": "md",
+      "date": "2026-12-17"
+    },
     {
       "slug": "model7-xray-expedition",
       "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
