@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "model7-xray-expedition",
+      "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
+      "dek": "YES as public-ledger geometry: nine tracks → four (F,V,D,R) basins. No weight access. No ENGINE_SHELF / agent-sync pin.",
+      "date": "2026-12-17",
+      "label": "Model 7 X-Ray Expedition",
+      "actions": [
+        {
+          "href": "/library/papers/model7-xray-expedition/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "https://github.com/FractiAI/synthobs-model7-xray-expedition",
+          "text": "Standalone repo"
+        },
+        {
+          "href": "/blog/fractisi-xray-expedition/",
+          "text": "X-Ray Expedition"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/model7-xray-expedition/\">Model 7 X-Ray</a> · <a href=\"https://github.com/FractiAI/synthobs-model7-xray-expedition\">Standalone</a>",
+      "answerHead": "Short answer: Yes.",
+      "answerBody": " As an organizational (F,V,D,R) hypothesis on Anthropic’s Dec 10 2026 public Model 7 disclosures — nine tracks cluster into four basins. Not weight access; not an ENGINE_SHELF pin."
+    },
+    {
       "slug": "outsider-friction-expedition",
       "title": "Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?",
       "dek": "YES social signals can steer attention; NO Anthropic filtering of FractiSI is unproven. Friction Rhyme pin · A–D pending. Not ENGINE_SHELF.",
@@ -658,6 +682,16 @@
     }
   ],
   "papers": [
+    {
+      "slug": "model7-xray-expedition",
+      "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
+      "group": "Lead · Frontier World Model",
+      "summary": "Model 7 X-Ray · nine public Dec 10 2026 tracks → four (F,V,D,R) basins · organizational causality without weight access. Application companion · no ENGINE_SHELF pin · no agent-sync pin.",
+      "dek": "YES as public-ledger geometry. Nine tracks → four basins. Not private-circuit proof.",
+      "docId": "WP-SYNTHOBS-MODEL7-XRAY-EGS-2026-12-17",
+      "source": "md",
+      "date": "2026-12-17"
+    },
     {
       "slug": "outsider-friction-expedition",
       "title": "DOES OUTSIDER FRICTION FILTER OUT A NEW WORLD MODEL BEFORE ITS EVIDENCE IS EXAMINED?",
