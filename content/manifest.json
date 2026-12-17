@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "fractisi-lean-rhyming",
+      "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
+      "dek": "YES as initial Lean 4 formalization. lake build passes. Composition safety lemmas check; Gateway proofs open.",
+      "date": "2026-12-17",
+      "label": "FRAC-TISI-LEAN-001",
+      "actions": [
+        {
+          "href": "/library/papers/fractisi-lean-rhyming/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "https://github.com/FractiAI/synthobs-fractisi-lean-rhyming",
+          "text": "Standalone repo"
+        },
+        {
+          "href": "/library/papers/infinite-octaves-rhyming-architecture/",
+          "text": "ENGINE_SHELF #58"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fractisi-lean-rhyming/\">FRAC-TISI-LEAN-001</a> · <a href=\"https://github.com/FractiAI/synthobs-fractisi-lean-rhyming\">Standalone</a>",
+      "answerHead": "Short answer: Yes.",
+      "answerBody": " As an initial Lean 4 formalization. lake build succeeds; composition/recombination safety lemmas typecheck. Registry and Gateway proofs remain open."
+    },
+    {
       "slug": "infinite-octaves-rhyming-architecture",
       "title": "Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?",
       "dek": "YES — advance A; retain C; control B. 100% transfer tie; shared-rep footprint lead. Completeness experimental. ENGINE_SHELF #58.",
@@ -706,6 +730,16 @@
     }
   ],
   "papers": [
+    {
+      "slug": "fractisi-lean-rhyming",
+      "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
+      "group": "Lead · Frontier World Model",
+      "summary": "FRAC-TISI-LEAN-001 · Lean 4.14 formalization companion to ENGINE_SHELF #58 · composition/recombination safety · not a new ENGINE_SHELF number.",
+      "dek": "YES as initial Lean 4 formalization. lake build passes; deeper proofs open.",
+      "docId": "WP-SYNTHOBS-FRACTISI-LEAN-RHYMING-ENGINE-EGS-2026-12-17",
+      "source": "md",
+      "date": "2026-12-17"
+    },
     {
       "slug": "infinite-octaves-rhyming-architecture",
       "title": "Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model?",

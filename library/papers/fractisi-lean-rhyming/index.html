@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety? · FractiSI</title>
+  <meta name="description" content="YES as initial Lean 4 formalization. lake build passes; deeper proofs open.">
+  <meta property="og:title" content="Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?">
+  <meta property="og:description" content="YES as initial Lean 4 formalization. lake build passes; deeper proofs open.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://fractisi.vercel.app/library/papers/fractisi-lean-rhyming/">
+  <link rel="canonical" href="https://fractisi.vercel.app/library/papers/fractisi-lean-rhyming/">
+  <link rel="stylesheet" href="/css/site.css?v=56">
+</head>
+<body>
+  <header class="nav">
+    <a class="wordmark" href="/">FractiSI</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/product/">Product</a>
+      <a href="/product/pricing/">Pricing</a>
+      <a href="/research/">Research</a>
+      <a href="/library/" aria-current="page">Library</a>
+      <a href="/blog/">News</a>
+      <a href="/grand-story/">Grand Story</a>
+      <a href="/test-drive/cigar-lounge/">Bach Cigar Lounge</a>
+      <a href="/company/">Company</a>
+      <a class="button" href="/test-drive/">Start Test Drive</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="doc-layout">
+      <article class="doc doc-paper">
+        <header class="doc-head">
+          <p class="kicker">Paper · Lead · Frontier World Model</p>
+          <h1>Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?</h1>
+          <p class="answer"><strong>Short answer: YES</strong> as an initial Lean 4 formalization. <code>lake build</code> succeeds on FRAC-TISI-LEAN-001; composition and recombination safety lemmas typecheck. Registry uniqueness and Gateway preservation remain open. Application companion · <strong>not engine shelf</strong>.</p>
+          <dl class="doc-meta">
+            <div><dt>Published</dt><dd>December 17, 2026</dd></div>
+            <div><dt>Type</dt><dd>Research paper</dd></div>
+            <div><dt>Document ID</dt><dd><code>WP-SYNTHOBS-FRACTISI-LEAN-RHYMING-ENGINE-EGS-2026-12-17</code></dd></div>
+            <div><dt>Reading time</dt><dd>3 min</dd></div>
+          </dl>
+          <div class="doc-actions">
+          <a class="btn-primary" href="/blog/fractisi-lean-rhyming/">Read the story</a>
+          <a class="btn-ghost" href="/library/">All papers</a>
+          </div>
+        </header>
+        <div class="prose">
+<section class="callout" aria-label="Honesty boundary"><h2 id="honesty-boundary">Honesty boundary</h2>
+<div class="table-wrap"><table><thead><tr><th>Tier</th><th>Claim</th><th>Do not claim</th></tr></thead><tbody><tr><td>Build</td><td><code>lake build</code> succeeds on Lean 4.14 without Mathlib</td><td>That every architectural claim in #58 is formally proved</td></tr><tr><td>Theorems</td><td>Local composition / recombination / resolution lemmas typecheck</td><td>Registry-wide uniqueness or Gateway selective-reconstruction preservation</td></tr><tr><td>Ontology</td><td>Skins, stories, agents are first-class types in the formal model</td><td>That Lean types alone certify physical or historical truth</td></tr><tr><td>Evidence</td><td>Validation promotion requires accepted record + non-empty evidence list</td><td>Complete epistemic calculus for SI safety</td></tr><tr><td>Scope</td><td>Initial formalization draft</td><td>Finished verified compiler for production FractiSI</td></tr></tbody></table></div>
+</section>
+<h2 id="abstract">Abstract</h2>
+<p>This expedition answers whether the FractiSI Rhyming Engine can be expressed as a real Lean 4 project rather than pseudocode.</p>
+<p><strong>FRAC-TISI-LEAN-001</strong> implements:</p>
+<ol>
+<li>Foundational identities (<code>RhymeId</code>, <code>OccurrenceId</code>, <code>AgentId</code>, <code>Version</code>, unbounded <code>Octave</code>).</li>
+<li>Universal rhyme grammar (<code>RhymeFamily</code>, <code>EpistemicState</code>, <code>OrganizingRelation</code>, <code>Difference</code>).</li>
+<li>Recursive <code>RhymeExpr</code> with composition and decomposition.</li>
+<li>Canonical <code>RhymeRecord</code> vs <code>RhymeOccurrence</code>.</li>
+<li>Typed <code>RhymeCorrespondence</code> and <code>Compatibility</code>.</li>
+<li><code>EvidenceRecord</code> / <code>ValidationRecord</code> with guarded promotion.</li>
+<li>First-class <code>SkinRhyme</code>, <code>StoryRhyme</code>, <code>AgentRhyme</code>.</li>
+<li><code>RecombinationLineage</code>, <code>SharedWorld</code>, selective reconstruction structures.</li>
+<li>Engine operations <code>recognize</code>, <code>differentiate</code>, <code>decompose</code>, <code>recombine</code>.</li>
+<li>Machine-checked theorems for decomposition recovery and recombination safety.</li>
+</ol>
+<p>Reproduce:</p>
+<pre><code class="language-bash">cd lean/FractiSIRhyming &amp;&amp; lake build
+npm run research:synthobs-fractisi-lean-rhyming
+</code></pre>
+<h2 id="1-research-question">1. Research question</h2>
+<p>Can the FractiSI Infinite Octaves Rhyming Engine be formalized in Lean 4 with machine-checked composition safety sufficient to reject incompatible recombinations and recover constituents under compatible composition?</p>
+<p>This is the first genuinely meaningful mathematical milestone named in the #58 architecture paper: make composition rigorous enough that invalid compositions cannot silently enter the validated shared world.</p>
+<h2 id="2-method">2. Method</h2>
+<ol>
+<li>Create a self-contained Lake package at <code>lean/FractiSIRhyming</code> (Lean 4.14, no Mathlib).</li>
+<li>Encode the FRAC-TISI-LEAN-001 specification as <code>FractiSI/Basic.lean</code>.</li>
+<li>Adapt recursive <code>constituentIds</code> with <code>List.attach</code> for structural termination; drop non-derivable <code>DecidableEq</code> on recursive expressions.</li>
+<li>Prove local lemmas by <code>rfl</code> / <code>cases … decide</code>.</li>
+<li>Run <code>lake build</code> and a regenerable Node receipt suite (E1–E8).</li>
+</ol>
+<h2 id="3-implemented-definitions-compiler-checked">3. Implemented definitions (compiler-checked)</h2>
+<h3 id="3-1-recursive-expression">3.1 Recursive expression</h3>
+<pre><code class="language-lean">inductive RhymeExpr where
+  | primitive (id : RhymeId) (family : RhymeFamily)
+  | compound (id : RhymeId) (constituents : List RhymeExpr)
+      (relations : List OrganizingRelation)
+</code></pre>
+<h3 id="3-2-recombination-gate">3.2 Recombination gate</h3>
+<p><code>recombine</code> returns <code>none</code> for <code>.unresolved</code> and <code>.incompatible</code>; returns <code>some (.compound …)</code> for <code>.compatible</code> and <code>.conditionallyCompatible</code>.</p>
+<h3 id="3-3-first-class-skins-and-stories">3.3 First-class skins and stories</h3>
+<p><code>SkinRhyme</code> and <code>StoryRhyme</code> are structures in the same namespace — not external attachment types.</p>
+<h3 id="3-4-shared-world">3.4 Shared world</h3>
+<p><code>SharedWorld</code> holds <code>CanonicalSharedState</code>, <code>AgentDelta</code>s, and <code>SessionState</code>s — the formal skeleton for FractiSI Gateway selective reconstruction.</p>
+<h2 id="4-machine-checked-theorems">4. Machine-checked theorems</h2>
+<div class="table-wrap"><table><thead><tr><th>Theorem</th><th>Meaning</th></tr></thead><tbody><tr><td><code>decompose_compound</code></td><td>Compound decomposition returns its constituents</td></tr><tr><td><code>primitive_has_no_constituents</code></td><td>Primitives have empty direct constituents</td></tr><tr><td><code>compound_preserves_direct_constituents</code></td><td>Direct constituents equal the stored list</td></tr><tr><td><code>resolution_levels_ordered</code></td><td>Resolution ranks are ≤ 5</td></tr><tr><td><code>incompatible_composition_rejected</code></td><td>Incompatible recombine → <code>none</code></td></tr><tr><td><code>unresolved_composition_rejected</code></td><td>Unresolved recombine → <code>none</code></td></tr><tr><td><code>compatible_composition_constructed</code></td><td>Compatible recombine builds the compound</td></tr><tr><td><code>decompose_recovers_constituents</code></td><td>Decompose ∧ directConstituents agree</td></tr><tr><td><code>compound_root_id</code></td><td>Compound root id is preserved</td></tr><tr><td><code>compatible_recombine_decomposes</code></td><td>Compatible recombine then decompose recovers parents</td></tr></tbody></table></div>
+<h2 id="5-suite-results-e1-e8">5. Suite results (E1–E8)</h2>
+<p>Regenerate with <code>npm run research:synthobs-fractisi-lean-rhyming</code>. The suite asserts project presence, theorem declaration coverage, successful <code>lake build</code>, recombination safety theorem presence, no Mathlib dependency, and honesty documentation of open obligations.</p>
+<p><strong>Pass bar:</strong> 8/8 including compiler success.</p>
+<h2 id="6-what-remains-open">6. What remains open</h2>
+<p>The draft explicitly does <strong>not</strong> yet enforce:</p>
+<ul>
+<li>Registry-wide uniqueness of <code>RhymeId</code> / <code>OccurrenceId</code>.</li>
+<li>Consistency between <code>RhymeRecord.id</code> and <code>expression.rootId</code>.</li>
+<li>Stronger evidence requirements than “accepted ∧ non-empty list”.</li>
+<li>Preservation properties across actual Gateway selective-reconstruction transforms.</li>
+<li>Proofs that shared constituents remain shared rather than silently duplicated in storage models.</li>
+<li>End-to-end proof that validated shared state cannot admit incompatible compositions under concurrent agents.</li>
+</ul>
+<p>Those are the next formal milestones.</p>
+<h2 id="7-relationship-to-engine-shelf-58">7. Relationship to engine shelf #58</h2>
+<p>Paper #58 advanced Architecture A (rhyming-first) on a generated-graph pilot and stated the compositional completeness charter. FRAC-TISI-LEAN-001 supplies the first machine-checked compositional kernel for that charter. It does not replace the empirical A/B/C board and does not by itself prove SI superiority.</p>
+<h2 id="8-mvp-engineering-use">8. MVP engineering use</h2>
+<p>Teams can:</p>
+<ol>
+<li>Build <code>lean/FractiSIRhyming</code> in CI.</li>
+<li>Extend theorems before expanding the 26-section narrative catalog.</li>
+<li>Treat Lean types as the authoritative semantic grammar for Gateway implementations — with honesty that runtime stores must still be audited for ontology leakage.</li>
+</ol>
+<h2 id="9-final-verdict">9. Final verdict</h2>
+<p><strong>YES</strong> — pursue FRAC-TISI-LEAN-001 as the formal foundation of the FractiSI Infinite Octaves Rhyming Engine. The package compiles; composition and recombination safety lemmas check. Completeness of Gateway-scale proofs remains the next expedition.</p>
+<h2 id="research-integrity-declaration">Research integrity declaration</h2>
+<p>Results distinguish executed Lean compilation from unproved obligations. The physical Wiring Wet Lab is unrelated and not claimed. Φ_EGS appears only as catalog nesting context.</p>
+<h2 id="references">References</h2>
+<ol>
+<li><code>docs/SYNTHOBS_INFINITE_OCTAVES_RHYMING_ARCHITECTURE_EGS_2026-12.md</code> — engine shelf #58</li>
+<li><code>lean/FractiSIRhyming/FractiSI/Basic.lean</code> — FRAC-TISI-LEAN-001 source</li>
+<li>Lean 4.14 — <a href="https://lean-lang.org/">https://lean-lang.org/</a></li>
+</ol>
+
+        </div>
+        <section class="related" aria-label="Related">
+      <h2>Continue reading</h2>
+      <div class="related-grid">
+        <a class="related-card" href="/blog/fractisi-lean-rhyming/"><span class="related-kind">FGC story</span><span class="related-title">Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?</span></a>
+        <a class="related-card" href="/library/papers/infinite-octaves-rhyming-architecture/"><span class="related-kind">Paper</span><span class="related-title">Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model?</span></a>
+        <a class="related-card" href="/library/papers/model7-xray-expedition/"><span class="related-kind">Paper</span><span class="related-title">Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?</span></a>
+      </div>
+    </section>
+      </article>
+      <nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><a href="#honesty-boundary">Honesty boundary</a><a href="#abstract">Abstract</a><a href="#1-research-question">1. Research question</a><a href="#2-method">2. Method</a><a href="#3-implemented-definitions-compiler-checked">3. Implemented definitions (compiler-checked)</a><a href="#4-machine-checked-theorems">4. Machine-checked theorems</a><a href="#5-suite-results-e1-e8">5. Suite results (E1–E8)</a><a href="#6-what-remains-open">6. What remains open</a><a href="#7-relationship-to-engine-shelf-58">7. Relationship to engine shelf #58</a><a href="#8-mvp-engineering-use">8. MVP engineering use</a><a href="#9-final-verdict">9. Final verdict</a><a href="#research-integrity-declaration">Research integrity declaration</a><a href="#references">References</a></nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="wordmark" href="/">FractiSI</a>
+        <p>The Fractal Holographic Goldilocks Rhyming World Model for digital and human agents.</p>
+      </div>
+      <nav aria-label="Product">
+        <h2>Product</h2>
+        <a href="/product/">Overview</a>
+        <a href="/product/pricing/">Pricing</a>
+        <a href="/test-drive/">Test Drive</a>
+        <a href="/open/">Open source</a>
+      </nav>
+      <nav aria-label="Research">
+        <h2>Research</h2>
+        <a href="/research/">Overview</a>
+        <a href="/library/">Library</a>
+        <a href="/blog/">News</a>
+        <a href="/grand-story/">Grand Story</a>
+        <a href="/rhyming-vs-non-rhyming/">Rhyming vs non-rhyming</a>
+      </nav>
+      <nav aria-label="Company">
+        <h2>Company</h2>
+        <a href="/company/">About</a>
+        <a href="/recruit/">Founding CEO role</a>
+        <a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model">GitHub</a>
+        <a href="mailto:valetpru@gmail.com">valetpru@gmail.com</a>
+      </nav>
+    </div>
+    <p class="foot-base">FractiSI Frontier World Model Gateway · Lab results, not production benchmarks · Open source</p>
+  </footer>
+  <aside class="news-ticker" role="region" aria-label="Fractal Goldilocks Channel Newsroom live headlines">
+  <a class="news-ticker-brand" href="/blog/" title="Fractal Goldilocks Channel Newsroom">
+    <span class="news-ticker-brand-mark">FGC</span>
+    <span class="news-ticker-brand-room">Newsroom</span>
+  </a>
+  <span class="news-ticker-live" aria-hidden="true">Live</span>
+  <div class="news-ticker-viewport">
+    <div class="news-ticker-track">
+      <div class="news-ticker-group"><a class="news-ticker-item" href="/blog/outsider-friction-expedition/" title="Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?">Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/model7-xray-expedition/" title="Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?">Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/infinite-octaves-rhyming-architecture/" title="Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?">Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fractisi-lean-rhyming/" title="Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?">Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?</a></div>
+      <div class="news-ticker-group" aria-hidden="true"><a class="news-ticker-item" href="/blog/outsider-friction-expedition/" title="Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?">Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/model7-xray-expedition/" title="Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?">Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/infinite-octaves-rhyming-architecture/" title="Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?">Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fractisi-lean-rhyming/" title="Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?">Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?</a></div>
+    </div>
+  </div>
+  <script>
+(function () {
+  try {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var KEY = "fgc-ticker-t0";
+    var PERIOD_MS = 55000;
+    var t0 = sessionStorage.getItem(KEY);
+    if (t0 === null) {
+      t0 = String(Date.now());
+      sessionStorage.setItem(KEY, t0);
+    }
+    var elapsed = (Date.now() - Number(t0)) % PERIOD_MS;
+    if (elapsed < 0) elapsed += PERIOD_MS;
+    var track = document.querySelector('.news-ticker-track');
+    if (track) track.style.animationDelay = (-elapsed / 1000) + 's';
+  } catch (e) { /* private mode or missing sessionStorage — restart is fine */ }
+})();
+</script>
+</aside>
+</body>
+</html>
