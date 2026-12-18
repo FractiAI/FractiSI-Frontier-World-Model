@@ -44,6 +44,7 @@
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
   filter: saturate(1.05) contrast(1.05);
 }
+.gs-hero-media--player-two { object-position: 82% 18%; }
 .gs-hero-veil {
   position: absolute; inset: 0;
   background:
