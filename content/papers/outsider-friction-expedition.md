@@ -248,7 +248,7 @@ That is the Outsider Friction Expedition.
 - Anthropic, Open-Sourcing Circuit-Tracing Tools, 2025 — https://www.anthropic.com/research/open-source-circuit-tracing
 - Kim et al., Analog Quantum Simulation of Paraparticle Statistics, 2026 — https://arxiv.org/abs/2611.03908
 - Wang & Hazzard, Particle Exchange Statistics Beyond Fermions and Bosons, *Nature*, 2025 — https://www.nature.com/articles/s41586-024-08262-7
-- FractiSI Multi-Agent — https://github.com/FractiAI/FractiSI-Multi-Agent
+- FractiSI Multi-Agent — https://github.com/FractiAI/FractiSI-Frontier-World-Model
 - FractiSI Frontier World Model — https://github.com/FractiAI/FractiSI-Frontier-World-Model
 
 ## Appendix B — Required experimental receipts

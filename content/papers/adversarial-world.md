@@ -161,7 +161,7 @@ Seed `20261120`. Outputs: `data/summary.json`, `data/EMPIRICAL_REPORT.md`, `data
 5. Cancer Rhyme — `docs/SYNTHOBS_CANCER_RHYME_EGS_2026-11.md`
 6. Tiny Gateway · Rhyming Templates — `docs/SYNTHOBS_TINY_GATEWAY_RHYMING_TEMPLATES_EGS_2026-11.md`
 7. Suite — `research/adversarial-world/README.md`
-8. FractiSI Multi-Agent kit — https://github.com/FractiAI/FractiSI-Multi-Agent
+8. FractiSI Multi-Agent kit — https://github.com/FractiAI/FractiSI-Frontier-World-Model
 
 ## Document control
 

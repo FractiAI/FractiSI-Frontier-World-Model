@@ -180,7 +180,7 @@ test('each live test links whitepapers for details, proofs, and receipts', () =>
     const end = page.indexOf('teach:', start);
     const chunk = page.slice(start, end);
     assert.match(chunk, /papers:\s*\[/, id + ' papers');
-    assert.match(chunk, /\/library\/papers\/|github\.com\/FractiAI\/FractiSI-Multi-Agent/, id + ' href');
+    assert.match(chunk, /\/library\/papers\/|github\.com\/FractiAI\/FractiSI-Frontier-World-Model/, id + ' href');
   }
   assert.match(page, /Whitepapers · proofs · receipts/);
   assert.match(page, /Whitepapers, proofs, and receipts/);

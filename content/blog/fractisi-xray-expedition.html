@@ -1,21 +1,22 @@
 <section data-brief="birds-eye">
-<p>Anthropic CEO Dario Amodei told <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> that modern AI systems self-organize and we still do not fully know what is going on inside. Is that really the whole case — or does the public shrug miss frontier abilities already demonstrated in FractiSI Frontier World Model Gateway?</p>
-<p>No — not as a blanket. On real GPT-2 we sealed which attention heads would dominate induction on held-out token types, then ablated and scored. Ranking Spearman <strong>0.963</strong> vs random <strong>0.071</strong>. Ablating sealed top head <code>L5H5</code> moved expected logit by about <strong>12.4</strong> vs <strong>2.7</strong> for a bottom head.</p>
+<p>FractiSI predicted which parts of GPT-2 would matter most on a small pattern-completion test. So did a simpler method. That tie matters to anyone deciding whether to add a new layer of software to an existing research system.</p>
+<p>The question grew out of a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. We asked a narrower question: could we predict the effect of an intervention before we made it?</p>
 </section>
 <section data-brief="synthesis">
-<p>Official <code>openai-community/gpt2</code> weights. Train: 24 lowercase induction templates. Holdout: 24 capitalized/digit templates. Nested-world organizer mirrored FractiSI Gateway habits. Ablation zeroed each head’s <code>c_proj</code> OV slice.</p>
-<p>P1–P3 and D0 passed. Gateway tied flat on ranking. Whether Amodei has personally read this board is beside the point — the public “we don’t know” frame undersells what sealed forecasts already show.</p>
+<p>An attention head is one of the components a language model uses to draw information from earlier tokens. We used the public GPT-2 weights and 24 lowercase examples to rank the heads. We set aside 24 examples with capital letters or digits to see how well the ranking carried over.</p>
+<p>We fixed the predictions before the test, then suppressed the contribution of each head in turn. We measured how far the model’s score for the expected token moved. A large change means the head mattered to that prediction. It does not tell us everything the head does.</p>
 </section>
 <section data-brief="insights">
-<div data-signal="experimental"><p>Seed 20261214 · hold accuracy 0.958 · top heads L5H5, L7H10, L5H1, L6H9, L10H7 · P2 abs Δ 12.42 vs 2.72 · P3 contested L5H5 wins 12.42 vs 0.34.</p></div>
-<div data-signal="fact"><p>Amodei’s <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> statement is the public trigger — not an Anthropic partnership claim.</p></div>
-<div data-signal="interpretation"><p>Title challenges the blanket claim against demonstrated Gateway abilities — not a personal-unread accusation. Win vs random and unsealed guessing; nest tied flat on this board.</p></div>
+<div data-signal="experimental"><p>The predicted order and observed effects had a Spearman rank correlation of 0.963, compared with 0.071 for a random ranking. Removing the contribution of a top-ranked head, L5H5, moved the expected token’s score by 12.42 in absolute terms. For a low-ranked head, L4H11, the change was 2.72.</p></div>
+<div data-signal="fact"><p>The FractiSI approach organized the observations in a nested world. Its flat comparison did without that organization. Both produced the same ranking performance. No private model or Anthropic system was tested.</p></div>
+<div data-signal="interpretation"><p>For this task the predictions carried useful information, but we cannot credit the extra structure with making them better. The same comparison against random guesses alone would have made a much more dramatic headline.</p></div>
 </section>
 <section data-brief="implications">
-<p>Paychecks and trust need more than a shrug when fluent answers fail. Sealed head rankings and intervention magnitudes are the kind of otherwise-hard-to-see structure the Amodei gap names — and that FractiSI is measuring.</p>
+<p>A lab choosing between the two methods now has a practical starting point. Keep the flat comparison in the next test. Measure what it costs to produce each ranking, as well as how closely each predicts the observed effects.</p>
+<p>For teams studying much larger models, there is a further question. Would the ranking hold on another model or another behavior? Changing the capitalization of a pattern is a smaller test than either of those changes.</p>
 </section>
 <section data-brief="orientation">
-<p>Reproduce on SING 13: <code>python research/synthobs-fractisi-xray-expedition/scripts/run_real_xray_board.py</code>. Read the paper for the full receipt.</p>
+<p>The paper lists the predictions and individual interventions. Start with those records before drawing a conclusion about what a shared world adds to model interpretation.</p>
 <p><a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
 </section>
-<p class="honesty">Application companion · not engine shelf. Challenges Amodei’s public frame vs Gateway demos — not his personal reading list. Real HF GPT-2 · P1–P3 pass · P4–P7 open.</p>
+<p class="honesty">GPT-2 only. The first three predictions passed; the remaining four are open. The interview is background, not an endorsement or partnership.</p>

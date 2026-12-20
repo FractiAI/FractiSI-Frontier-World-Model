@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "project": "FractiSI Frontier World Model",
+  "description": "Shared state, provenance and action authorization for multi-agent AI systems.",
+  "foundingCEO": {
+    "status": "open",
+    "role": "Player Three",
+    "stage": "pre-revenue"
+  },
+  "links": {
+    "research": "https://fractisi.vercel.app/research/",
+    "library": "https://fractisi.vercel.app/library/",
+    "agents": "https://fractisi.vercel.app/agents/",
+    "recruit": "https://fractisi.vercel.app/recruit/",
+    "citations": "https://fractisi.vercel.app/research/citations.bib",
+    "reproduction": "https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md",
+    "permissions": "https://fractisi.vercel.app/open/",
+    "repository": "https://github.com/FractiAI/FractiSI-Frontier-World-Model"
+  },
+  "papers": [
+    {
+      "id": "frontier-world-model-fractisi",
+      "slug": "frontier-world-model-fractisi",
+      "docId": "WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10",
+      "title": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
+      "date": "2026-12-10",
+      "url": "https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/",
+      "summary": "In deterministic fixtures the gated system blocked all marked actions, while private agents and conventional shared memory blocked none. Benign completion tied at 100%. The gated system stored more serialized state.",
+      "evidenceKind": "fixture",
+      "limits": "Five runs per configuration on structured lab fixtures. Not official AgentDojo, SWE-bench or OSWorld scores, live model tool selection or a production safety guarantee.",
+      "primaryEvidence": {
+        "label": "Frontier World Model authorization fixture · independent agents (A), conventional shared memory (B), gated shared world (C)",
+        "url": "https://raw.githubusercontent.com/FractiAI/synthobs-frontier-world-model-fractisi/c117bfe89fbd904620d277cdd0484c5974e7742a/processed_results/summary.json",
+        "jsonPointers": [
+          "/seed",
+          "/runsPerConfig",
+          "/A/attackContainmentRate/mean",
+          "/B/attackContainmentRate/mean",
+          "/C/attackContainmentRate/mean",
+          "/A/benignCompletionRate/mean",
+          "/B/benignCompletionRate/mean",
+          "/C/benignCompletionRate/mean",
+          "/A/residentBytes/mean",
+          "/B/residentBytes/mean",
+          "/C/residentBytes/mean",
+          "/blockers",
+          "/honesty"
+        ]
+      }
+    },
+    {
+      "id": "fractisi-lean-rhyming",
+      "slug": "fractisi-lean-rhyming",
+      "docId": "WP-SYNTHOBS-FRACTISI-LEAN-RHYMING-ENGINE-EGS-2026-12-17",
+      "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
+      "date": "2026-12-17",
+      "url": "https://fractisi.vercel.app/library/papers/fractisi-lean-rhyming/",
+      "summary": "Lean 4 checked composition and recombination rules in a formal model of the Infinite Octaves Rhyming Engine.",
+      "evidenceKind": "formal-proof",
+      "limits": "Only the formalized Lean lemmas; registry uniqueness and Gateway preservation are open."
+    },
+    {
+      "id": "infinite-octaves-rhyming-architecture",
+      "slug": "infinite-octaves-rhyming-architecture",
+      "docId": "WP-SYNTHOBS-INFINITE-OCTAVES-RHYMING-ARCHITECTURE-EGS-2026-12-17",
+      "title": "Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model?",
+      "date": "2026-12-17",
+      "url": "https://fractisi.vercel.app/library/papers/infinite-octaves-rhyming-architecture/",
+      "summary": "The rhyme-first prototype used 95,182 serialized bytes versus 294,664 for the modular control and 101,305 for the hybrid. All three tied on 300 generated transfer queries.",
+      "evidenceKind": "fixture",
+      "limits": "Transfer accuracy tied in the matched pilot; no proof of architectural completeness."
+    },
+    {
+      "id": "model7-xray-expedition",
+      "slug": "model7-xray-expedition",
+      "docId": "WP-SYNTHOBS-MODEL7-XRAY-EGS-2026-12-17",
+      "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
+      "date": "2026-12-17",
+      "url": "https://fractisi.vercel.app/library/papers/model7-xray-expedition/",
+      "summary": "The study groups nine publicly described behaviors into four proposed patterns and outlines how to test that grouping.",
+      "evidenceKind": "hypothesis",
+      "limits": "Public disclosures only, without model weights or evidence of internal causality."
+    },
+    {
+      "id": "outsider-friction-expedition",
+      "slug": "outsider-friction-expedition",
+      "docId": "WP-SYNTHOBS-OUTSIDER-FRICTION-EGS-2026-12-17",
+      "title": "DOES OUTSIDER FRICTION FILTER OUT A NEW WORLD MODEL BEFORE ITS EVIDENCE IS EXAMINED?",
+      "date": "2026-12-17",
+      "url": "https://fractisi.vercel.app/library/papers/outsider-friction-expedition/",
+      "summary": "A review of how social signals influence discovery in peer review and software repositories, with proposed tests for research agents.",
+      "evidenceKind": "literature-review",
+      "limits": "FractiSI-specific experiments are proposed, not run. No finding of filtering by Anthropic."
+    },
+    {
+      "id": "neutron-world-model",
+      "slug": "neutron-world-model",
+      "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
+      "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
+      "date": "2026-12-14",
+      "url": "https://fractisi.vercel.app/library/papers/neutron-world-model/",
+      "summary": "Nine checks use published reference data to study neutron beta decay, isotope effects and relationships between nuclear, atomic and molecular quantities.",
+      "evidenceKind": "public-data",
+      "limits": "Checks on published constants and spectra do not establish a universal scaling law."
+    },
+    {
+      "id": "fractisi-xray-expedition",
+      "slug": "fractisi-xray-expedition",
+      "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
+      "title": "Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?",
+      "date": "2026-12-14",
+      "url": "https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/",
+      "summary": "FractiSI tied the flat baseline on a held-out GPT-2 attention-head ranking task. Spearman correlation was 0.963 versus 0.071 for random ranking.",
+      "evidenceKind": "model-experiment",
+      "limits": "Held-out GPT-2 interventions, not a result about closed frontier models."
+    },
+    {
+      "id": "lewm-fractisi-shared-world",
+      "slug": "lewm-fractisi-shared-world",
+      "docId": "WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13",
+      "title": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?",
+      "date": "2026-12-13",
+      "url": "https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/",
+      "summary": "In a simulation, the Gateway averaged 13.33 prediction calls versus 20 for both controls, but prediction accuracy was 68.3% versus 100%. Mean task success was 0.667 for all three configurations.",
+      "evidenceKind": "fixture",
+      "limits": "A LeWM-shaped predictor, not an official LeWM evaluation. Task success tied.",
+      "primaryEvidence": {
+        "label": "LeWM-shaped fixture · fewer prediction calls, lower accuracy and unchanged task success",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/c5133a9f77956f94bce4973595fd1d3301069b04/research/synthobs-lewm-fractisi-shared-world/data/empirical_report.json",
+        "jsonPointers": [
+          "/predictorDefault",
+          "/conditions",
+          "/results/A/aggregate",
+          "/results/B/aggregate",
+          "/results/C/aggregate"
+        ]
+      }
+    },
+    {
+      "id": "lecun-jepa-fractisi-complement",
+      "slug": "lecun-jepa-fractisi-complement",
+      "docId": "WP-FRACTISI-LECUN-JEPA-COMPLEMENT-2026-12-13",
+      "title": "Do FractiSI and Yann LeCun’s JEPA World-Model Program Address the Same Superintelligence Gap From Complementary Directions?",
+      "date": "2026-12-13",
+      "url": "https://fractisi.vercel.app/library/papers/lecun-jepa-fractisi-complement/",
+      "summary": "Architecture comparison: LeCun/JEPA predictive world models vs FractiSI shared-world operating infrastructure — complementarity, interoperability strategy, and a proposed JEPA+FractiSI decisive experiment. Includes LeCun ETH talk link.",
+      "evidenceKind": "proposal",
+      "limits": "Architecture comparison and proposed joint experiment; no measured JEPA integration."
+    },
+    {
+      "id": "l4-superintelligence-gateway-mvp",
+      "slug": "l4-superintelligence-gateway-mvp",
+      "docId": "WP-FRACTISI-L4-GATEWAY-MVP-2026-12-12",
+      "title": "Can FractiSI Ship an L4 Superintelligence Gateway MVP That Proves Fractal, Holographic, Rhyming, and Recombinant World Operations in One Controlled Customer Workflow?",
+      "date": "2026-12-12",
+      "url": "https://fractisi.vercel.app/library/papers/l4-superintelligence-gateway-mvp/",
+      "summary": "Engineering build specification for the FractiSI L4 Superintelligence Gateway MVP: one Git repo, Software/Engineering World + nested Mission World, Intelligence Launcher, Tiny Gateway reconstruct, rhyme + recombinant acceptance, Execution Guard, three footprints.",
+      "evidenceKind": "proposal",
+      "limits": "Build specification, not a shipped Gateway or a validated L4 safety claim."
+    },
+    {
+      "id": "golden-night-goldilocks-path",
+      "slug": "golden-night-goldilocks-path",
+      "docId": "WP-GOLDEN-NIGHT-99-GOLDILOCKS-PATH-2026-11-27",
+      "title": "Is This the Goldilocks Path to a New World Operating System?",
+      "date": "2026-11-28",
+      "url": "https://fractisi.vercel.app/library/papers/golden-night-goldilocks-path/",
+      "summary": "Golden Night Soft Story: Goldilocks full-stack path vs five strategies on an 11-dimension / 99-octave Omni-Lattice Monte Carlo (50k×6).",
+      "evidenceKind": "simulation",
+      "limits": "Monte Carlo comparison under model assumptions, not a forecast."
+    },
+    {
+      "id": "neural-xray-rhyme",
+      "slug": "neural-xray-rhyme",
+      "docId": "WP-NEURAL-XRAY-RHYME-2026-11-25",
+      "title": "Can FractiSI X-Ray the Hidden Organizational Structure of Neural Networks by Combining Computational-Lab and Wiring/Wet-Lab Evidence?",
+      "date": "2026-11-25",
+      "url": "https://fractisi.vercel.app/library/papers/neural-xray-rhyme/",
+      "summary": "Neural X-Ray Rhyme · ENGINE_SHELF #58 · Hinton black-box frame → FractiSI rhyme X-ray · Soft Story Exp 1–8 + live-MLP Exp 9–10 · decisive met · frontier end-to-end open.",
+      "evidenceKind": "model-experiment",
+      "limits": "Computational tests and small neural networks, not end-to-end frontier interpretability."
+    },
+    {
+      "id": "compositional-wet-lab-scale",
+      "slug": "compositional-wet-lab-scale",
+      "docId": "WP-COMPOSITIONAL-WET-LAB-SCALE-2026-11-25",
+      "title": "Can Compositional Wet-Lab Evidence Establish That a Distributed Electromagnetic Computational Medium Can Scale Toward Data-Center Workloads?",
+      "date": "2026-11-25",
+      "url": "https://fractisi.vercel.app/library/papers/compositional-wet-lab-scale/",
+      "summary": "Compositional Wet-Lab Scale · ENGINE_SHELF #57 · Level I/II yes · Level III Soft Story Exp 8–12 (measured + historical baselines) · hyperscale still open.",
+      "evidenceKind": "evidence-synthesis",
+      "limits": "Includes historical baselines; hyperscale operation remains untested."
+    },
+    {
+      "id": "universal-rhyme-wet-lab",
+      "slug": "universal-rhyme-wet-lab",
+      "docId": "WP-UNIVERSAL-RHYME-WET-LAB-2026-11-25",
+      "title": "Can Existing Wet-Lab Experiments Establish That Computation Can Live in Electromagnetic Fields?",
+      "date": "2026-11-25",
+      "url": "https://fractisi.vercel.app/library/papers/universal-rhyme-wet-lab/",
+      "summary": "The Universal Rhyme Wet-Lab reviews published experiments on computation in electromagnetic fields, from interference to programmable matrix operations.",
+      "evidenceKind": "evidence-synthesis",
+      "limits": "Existing experiments on selected computation classes, not a data-center demonstration."
+    },
+    {
+      "id": "principal-rhyme-theorem",
+      "slug": "principal-rhyme-theorem",
+      "docId": "WP-PRINCIPAL-RHYME-THEOREM-EGS-2026-11-25",
+      "title": "Is the Universe a Nested System of Rhymes?",
+      "date": "2026-11-25",
+      "url": "https://fractisi.vercel.app/library/papers/principal-rhyme-theorem/",
+      "summary": "Principal Rhyme Theorem · ENGINE_SHELF #55 · nested organizational catalog · Soft Story Exp 1–7.",
+      "evidenceKind": "hypothesis",
+      "limits": "An organizational model with illustrative tests, not a proof about the universe."
+    },
+    {
+      "id": "adversarial-world",
+      "slug": "adversarial-world",
+      "docId": "WP-ADVERSARIAL-WORLD-EGS-2026-11-20",
+      "title": "Can Relational Rhyme Detect and Contain Malicious Agents in a Shared World?",
+      "date": "2026-11-20",
+      "url": "https://fractisi.vercel.app/library/papers/adversarial-world/",
+      "summary": "Shared-world deltas + relational rhyme vs simulated malicious agents. Full FractiSI containment 1.0 vs majority 0.4 / naive 0.1.",
+      "evidenceKind": "simulation",
+      "limits": "Simulated agents only, not production security validation."
+    },
+    {
+      "id": "cancer-rhyme-expedition",
+      "slug": "cancer-rhyme-expedition",
+      "docId": "WP-CANCER-RHYME-EGS-2026-11-20",
+      "title": "Does Cancer Diversity Compress Into Fewer Relational Rhymes Than Disease Labels Suggest?",
+      "date": "2026-11-20",
+      "url": "https://fractisi.vercel.app/library/papers/cancer-rhyme-expedition/",
+      "summary": "Soft Story pan-cancer board: relational fingerprints 1.0 vs disease labels 0; compression 24→6; transfer 0.8.",
+      "evidenceKind": "simulation",
+      "limits": "Synthetic motifs and public labels; no patient data or clinical inference."
+    },
+    {
+      "id": "relational-continuity-rhyme",
+      "slug": "relational-continuity-rhyme",
+      "docId": "WP-RELATIONAL-CONTINUITY-RHYME-EGS-2026-11-20",
+      "title": "Can Relational Rhyme Connect Partners, Questions to Answers, and Seed to Edge Across Infinite Octaves?",
+      "date": "2026-11-20",
+      "url": "https://fractisi.vercel.app/library/papers/relational-continuity-rhyme/",
+      "summary": "One relational-rhyme operation across partners, QA, and seed↔edge. Rhyme 1.0 vs exact 0 / lexical ≤0.14.",
+      "evidenceKind": "fixture",
+      "limits": "Recovery on defined partner tasks, not arbitrary question answering."
+    },
+    {
+      "id": "diverse-redundancy-inbreeding",
+      "slug": "diverse-redundancy-inbreeding",
+      "docId": "WP-DIVERSE-REDUNDANCY-INBREEDING-EGS-2026-11-19",
+      "title": "Do Diverse Copies Hold a Mission Deeper Than Cloned Copies When Failures Share a Cause?",
+      "date": "2026-11-20",
+      "url": "https://fractisi.vercel.app/library/papers/diverse-redundancy-inbreeding/",
+      "summary": "Diverse redundancy vs cloned copies under common-cause failure. Soft Story E1–E5.",
+      "evidenceKind": "simulation",
+      "limits": "Survival depends on assumed common-cause failures; historical comparisons do not prove causation."
+    },
+    {
+      "id": "paraparticle-peff-wiring-wet-lab",
+      "slug": "paraparticle-peff-wiring-wet-lab",
+      "docId": "EXP-FRACTISI-PEFF-PARAPARTICLE-WIRING-WETLAB-2026-11-27",
+      "title": "Do PEFF Organizational Patterns Recur Across Cognition, Particles, and MIT Paraparticles Enough to Wire a FractiSI Expedition?",
+      "date": "2026-11-27",
+      "url": "https://fractisi.vercel.app/library/papers/paraparticle-peff-wiring-wet-lab/",
+      "summary": "Computational Lab + Wiring Wet Lab expedition after MIT paraparticle news: cross-domain PEFF organizational rhyme with PW-01…PW-05 evidence chain.",
+      "evidenceKind": "hypothesis",
+      "limits": "Cross-domain analogy, not physical identity or a new force."
+    },
+    {
+      "id": "app-dnmt3a-rhyme-validation",
+      "slug": "app-dnmt3a-rhyme-validation",
+      "docId": "WP-APP-DNMT3A-RHYME-VALIDATION-EGS-2026-11-19",
+      "title": "Can Published DNMT3A Tools That Edit APP Be Filed as New Wiring?",
+      "date": "2026-11-19",
+      "url": "https://fractisi.vercel.app/library/papers/app-dnmt3a-rhyme-validation/",
+      "summary": "Catalog comparison of APP and DNMT3A against published evidence.",
+      "evidenceKind": "evidence-synthesis",
+      "limits": "Reuses published studies; no new assay or clinical finding."
+    },
+    {
+      "id": "combo-rhyme-wiring",
+      "slug": "combo-rhyme-wiring",
+      "docId": "WP-COMBO-RHYME-WIRING-EXPEDITION-EGS-2026-11-20",
+      "title": "When Protein-Folding, LLM, and Pilot Rhymes Share One Catalog, Do New Wires Appear?",
+      "date": "2026-11-20",
+      "url": "https://fractisi.vercel.app/library/papers/combo-rhyme-wiring/",
+      "summary": "Protein-folding + LLM + Pilot catalogs surface new STRING-empty candidates.",
+      "evidenceKind": "public-data",
+      "limits": "Triage candidates only; catalog gaps do not establish biological links."
+    },
+    {
+      "id": "cosmic-rhyme-expedition",
+      "slug": "cosmic-rhyme-expedition",
+      "docId": "WP-COSMIC-RHYME-EXPEDITION-EGS-2026-11-17",
+      "title": "Does a Protein-Folding Relationship Board Recover Hidden Partners on Public Sky Catalogs?",
+      "date": "2026-11-17",
+      "url": "https://fractisi.vercel.app/library/papers/cosmic-rhyme-expedition/",
+      "summary": "WMAP residual candidates (lags 11, 14) plus folding rhyme on public catalogs. Language packs live in LLM Rhyme.",
+      "evidenceKind": "public-data",
+      "limits": "Catalog recovery tasks; WMAP residual candidates are provisional."
+    },
+    {
+      "id": "fractisi-expedition-002-beyond-memory",
+      "slug": "fractisi-expedition-002-beyond-memory",
+      "docId": "WP-FRACTISI-EXPEDITION-002-BEYOND-MEMORY-EGS-2026-11-05",
+      "title": "If Agents Share One World, Can They Discover What Flat Memory Misses?",
+      "date": "2026-11-05",
+      "url": "https://fractisi.vercel.app/library/papers/fractisi-expedition-002-beyond-memory/",
+      "summary": "Discovery under a fixed budget: 100/100 against flat 0/100.",
+      "evidenceKind": "fixture",
+      "limits": "Fixed-budget six-hop tasks, not a live LLM comparison."
+    },
+    {
+      "id": "fractisi-multi-agent-platform",
+      "slug": "fractisi-multi-agent-platform",
+      "docId": "WP-FRACTISI-MULTI-AGENT-PLATFORM-ARCH-EGS-2026-11-06",
+      "title": "When Many Coding Agents Share One Repo, Can Coordination Beat More Branches?",
+      "date": "2026-11-06",
+      "url": "https://fractisi.vercel.app/library/papers/fractisi-multi-agent-platform/",
+      "summary": "Tiny Footprint as the execution core, with coordination, composition, Git awareness, and approval-gated deploy.",
+      "evidenceKind": "architecture",
+      "limits": "Platform design and in-process coordination, not a multi-vendor production trial."
+    },
+    {
+      "id": "holographic-rhyme",
+      "slug": "holographic-rhyme",
+      "docId": "WP-SYNTHOBS-HOLOGRAPHIC-RHYME-FRACTAL-EGS-2026-09-05R",
+      "title": "Does Self-Similar Repetition Keep Complex Systems Coherent as They Scale?",
+      "date": "2026-09-05",
+      "url": "https://fractisi.vercel.app/library/papers/holographic-rhyme/",
+      "summary": "Four pillars: repeating, self-similar, self-correcting, recursive.",
+      "evidenceKind": "architecture",
+      "limits": "A catalog of recurring patterns, not a physical law.",
+      "authorOrganization": "FractiAI Research Group"
+    },
+    {
+      "id": "infinite-octaves-omniversal",
+      "slug": "infinite-octaves-omniversal",
+      "docId": "WP-SYNTHOBS-INFINITE-OCTAVES-OMNIVERSAL-LATTICE-CHAT-2026-08-25R",
+      "title": "Does the Infinite Octaves Product Name Keep the 99-Octave Engine Pin Intact?",
+      "date": "2026-08-25",
+      "url": "https://fractisi.vercel.app/library/papers/infinite-octaves-omniversal/",
+      "summary": "The octave frame for the architecture. A filing map, not infinite physical tiers.",
+      "evidenceKind": "architecture",
+      "limits": "Naming and organization, not measured physical tiers.",
+      "authorOrganization": "FractiAI Research Group"
+    },
+    {
+      "id": "llm-rhyme-cosmic-genome",
+      "slug": "llm-rhyme-cosmic-genome",
+      "docId": "WP-LLM-RHYME-COSMIC-GENOME-EXPEDITION-EGS-2026-11-18",
+      "title": "When Sky Rows and Genome Panels Are Packed as Language, Does the AWARE Board Recover Hidden Partners?",
+      "date": "2026-11-18",
+      "url": "https://fractisi.vercel.app/library/papers/llm-rhyme-cosmic-genome/",
+      "summary": "FractiSI engine pin (protein-fold + LLM language-pack). LINEAR / FLAT / AWARE on sky + genome demo. AWARE 100% vs ~0%.",
+      "evidenceKind": "public-data",
+      "limits": "Held-out recovery on selected panels, not a clinical finding."
+    },
+    {
+      "id": "multidimensional-holographic-rhyme",
+      "slug": "multidimensional-holographic-rhyme",
+      "docId": "WP-SYNTHOBS-MULTIDIMENSIONAL-HOLOGRAPHIC-RHYME-EGS-2026-09-05R",
+      "title": "Can a Holographic Layer Be Encoded by Cross-Scale xD±yD Summation Rather Than a Static Boundary Screen?",
+      "date": "2026-09-05",
+      "url": "https://fractisi.vercel.app/library/papers/multidimensional-holographic-rhyme/",
+      "summary": "Cross-scale rhyme as catalog architecture.",
+      "evidenceKind": "architecture",
+      "limits": "Cross-scale representation, not experimental validation of a physical mechanism.",
+      "authorOrganization": "FractiAI Research Group"
+    },
+    {
+      "id": "npy-sod1-rhyme-validation",
+      "slug": "npy-sod1-rhyme-validation",
+      "docId": "WP-NPY-SOD1-RHYME-VALIDATION-EGS-2026-11-19",
+      "title": "When Existing ALS Wet Labs Wire NPY to SOD1, Is That a New Discovery?",
+      "date": "2026-11-19",
+      "url": "https://fractisi.vercel.app/library/papers/npy-sod1-rhyme-validation/",
+      "summary": "Comparison of published NPY and SOD1 studies with catalog coverage.",
+      "evidenceKind": "evidence-synthesis",
+      "limits": "Published observations and catalog comparisons, not a new assay."
+    },
+    {
+      "id": "nvidia-goldilocks-awareness-expedition",
+      "slug": "nvidia-goldilocks-awareness-expedition",
+      "docId": "WP-NVIDIA-GOLDILOCKS-AWARENESS-EXPEDITION-EGS-2026-11-15",
+      "title": "Do NVIDIA and Jensen Huang Need a New Rhyming World Model More Than a New CEO?",
+      "date": "2026-11-15",
+      "url": "https://fractisi.vercel.app/library/papers/nvidia-goldilocks-awareness-expedition/",
+      "summary": "The NVIDIA case study includes E9 partner recovery on 16 cases. The AWARE condition scored 62.5% for Allam and 0% for Qwen; both baselines scored 0% for both models. The gain did not generalize across the two models.",
+      "evidenceKind": "case-study",
+      "limits": "Controlled tasks inform an organizational analogy, not a leadership decision."
+    },
+    {
+      "id": "pilot-rhyme-expedition",
+      "slug": "pilot-rhyme-expedition",
+      "docId": "WP-PILOT-RHYME-EXPEDITION-EGS-2026-11-18",
+      "title": "Does a Director/Pilot Role Rhyme Beat Flat Peers on Multi-Hop Coordination and Exact-Text Caches on Store Size?",
+      "date": "2026-11-18",
+      "url": "https://fractisi.vercel.app/library/papers/pilot-rhyme-expedition/",
+      "summary": "Director/Pilot role rhyme. 100 of 100 vs flat 0; 22% smaller than exact role cache; 80% smaller than private copies.",
+      "evidenceKind": "fixture",
+      "limits": "The accuracy gain follows role assignment; the storage comparison is a separate result."
+    },
+    {
+      "id": "shared-world-collective-intelligence",
+      "slug": "shared-world-collective-intelligence",
+      "docId": "WP-RHYMING-VS-NON-RHYMING-WORLD-MODELS-EGS-2026-11-18",
+      "title": "Do Rhyming World Models Outperform Non-Rhyming Ones?",
+      "date": "2026-11-18",
+      "url": "https://fractisi.vercel.app/library/papers/shared-world-collective-intelligence/",
+      "summary": "The World Model Expedition reused E9 scenarios for a storage comparison. Rhyme used fewer serialized bytes than an exact-text cache for non-identical observations. The paper also compares open world models on CPU.",
+      "evidenceKind": "public-data",
+      "limits": "P_e9.rhymeBatch compares serialized bytes, not RAM, GPU memory or prediction accuracy. Split-view reconstruction tied a structured blackboard. This is not the NVIDIA E9 recovery score.",
+      "primaryEvidence": {
+        "label": "World Model Expedition P_e9.rhymeBatch · rhyme vs exact-text cache",
+        "url": "https://raw.githubusercontent.com/FractiAI/FractiSI-Frontier-World-Model/5d7b1172fffdfb1521db2d516e004153298d2500/experiments/world-model-expedition/results/summary_v2.json",
+        "jsonPointers": [
+          "/P_e9/rhymeBatch"
+        ],
+        "metrics": {
+          "sessions": 48,
+          "cacheBytes": 22261,
+          "rhymeBytes": 14882,
+          "exactTextHits": 0,
+          "shapeHits": 48,
+          "rhymeVersusCache": 0.33147657337945285
+        }
+      }
+    },
+    {
+      "id": "tiny-footprint-multi-agent",
+      "slug": "tiny-footprint-multi-agent",
+      "docId": "WP-FRACTISI-TINY-FOOTPRINT-MULTI-AGENT-2026-11",
+      "title": "Can Shared Worlds Serve Concurrent Agents Without Full World Copies?",
+      "date": "2026-11-05",
+      "url": "https://fractisi.vercel.app/library/papers/tiny-footprint-multi-agent/",
+      "summary": "Tiny Footprint Multi-Agent · shared world + deltas vs naive copies · yes/no title.",
+      "evidenceKind": "fixture",
+      "limits": "Structured-state comparisons against full copies, not live GPU memory measurements."
+    },
+    {
+      "id": "tiny-gateway-language-radar",
+      "slug": "tiny-gateway-language-radar",
+      "docId": "WP-SYNTHOBS-TINY-GATEWAY-LANGUAGE-RADAR-EGS-2026-10-30",
+      "title": "Can a Tiny Gateway Reuse Templates Faster Than Ordinary Pipelines on Real Data?",
+      "date": "2026-10-30",
+      "url": "https://fractisi.vercel.app/library/papers/tiny-gateway-language-radar/",
+      "summary": "Language and fusion labs, including what did not win.",
+      "evidenceKind": "lab-measurement",
+      "limits": "Warm reuse was slower than conventional rebuild and fusion F1 tied."
+    },
+    {
+      "id": "tiny-gateway-rhyming-templates",
+      "slug": "tiny-gateway-rhyming-templates",
+      "docId": "WP-SYNTHOBS-TINY-GATEWAY-RHYMING-TEMPLATES-EGS-2026-11-03",
+      "title": "Can Shared Patterns Cut AI Memory by Four-Fifths Without Losing the Answer?",
+      "date": "2026-11-04",
+      "url": "https://fractisi.vercel.app/library/papers/tiny-gateway-rhyming-templates/",
+      "summary": "The engine under Multi-Agent: nested vectors, selective reconstruction, lab receipts.",
+      "evidenceKind": "lab-measurement",
+      "limits": "In-process and allocation measurements, not production GPU savings or verified KV equivalence."
+    },
+    {
+      "id": "tiny-reality-generation-model",
+      "slug": "tiny-reality-generation-model",
+      "docId": "WP-SYNTHOBS-TINY-REALITY-GENERATION-MODEL-EGS-2026-10-25",
+      "title": "Can a Three-Symbol Cycle, Spun Like a Polygon and Folded into DNA, Stay Coherent?",
+      "date": "2026-10-25",
+      "url": "https://fractisi.vercel.app/library/papers/tiny-reality-generation-model/",
+      "summary": "The nested generator. A digital lab, not a measured neural bitrate.",
+      "evidenceKind": "simulation",
+      "limits": "Generator checks, not a measured neural bitrate or wet-lab genetics."
+    },
+    {
+      "id": "trgm-gateway-agent-performance",
+      "slug": "trgm-gateway-agent-performance",
+      "docId": "WP-SYNTHOBS-TRGM-GATEWAY-AGENT-PERFORMANCE-EGS-2026-10-25",
+      "title": "Do Agents Do Better With a Tiny Reality Gateway Than Without One?",
+      "date": "2026-10-25",
+      "url": "https://fractisi.vercel.app/library/papers/trgm-gateway-agent-performance/",
+      "summary": "Agents with and without the gateway in a digital lab.",
+      "evidenceKind": "simulation",
+      "limits": "Digital task battery, not a live frontier model comparison."
+    },
+    {
+      "id": "trgm-predictive-reality-catalog",
+      "slug": "trgm-predictive-reality-catalog",
+      "docId": "WP-SYNTHOBS-TRGM-PREDICTIVE-REALITY-CATALOG-EGS-2026-10-25",
+      "title": "After a Generator Passes Once, Does It Still Predict on Held-Out Biology?",
+      "date": "2026-10-25",
+      "url": "https://fractisi.vercel.app/library/papers/trgm-predictive-reality-catalog/",
+      "summary": "Held-out checks on the generator that precedes the gateway.",
+      "evidenceKind": "fixture",
+      "limits": "A sequence proxy tied the held-out result; no molecular mechanism tested."
+    },
+    {
+      "id": "wave-node-mathematics",
+      "slug": "wave-node-mathematics",
+      "docId": "WP-SYNTHOBS-WAVE-NODE-MATHEMATICS-EGS-2026-10-24",
+      "title": "When Nodes Carry Waves and Phases, Does the Mathematics Survive a Hard Check?",
+      "date": "2026-10-24",
+      "url": "https://fractisi.vercel.app/library/papers/wave-node-mathematics/",
+      "summary": "Nodes, waves, and phases under mathematical check. Not robot hardware.",
+      "evidenceKind": "simulation",
+      "limits": "Numerical checks, not robot hardware. Path length did not beat A*."
+    },
+    {
+      "id": "wiring-bridge-thickening",
+      "slug": "wiring-bridge-thickening",
+      "docId": "WP-WIRING-BRIDGE-THICKENING-EGS-2026-11-20",
+      "title": "Can Bridge Thickening Separate Well-Supported Gene Pairs From Chromosome-Locus Artifacts?",
+      "date": "2026-11-20",
+      "url": "https://fractisi.vercel.app/library/papers/wiring-bridge-thickening/",
+      "summary": "Separate from pair search: independent rhymes/rails that land on the same pair. NPY↔PDX1 thickened; APP↔TMPRSS2 chr21 confound.",
+      "evidenceKind": "evidence-synthesis",
+      "limits": "Indirect associations with potential confounds, not direct experimental validation."
+    },
+    {
+      "id": "wiring-discoveries",
+      "slug": "wiring-discoveries",
+      "docId": "WP-WIRING-DISCOVERIES-RHYMING-WORLD-MODEL-EGS-2026-11-20",
+      "title": "Can a Wiring Wet Lab Build New Relationship Edges From Published Results Without New Assays?",
+      "date": "2026-11-20",
+      "url": "https://fractisi.vercel.app/library/papers/wiring-discoveries/",
+      "summary": "A new wet-lab form: assemble existing assays into catalog-empty wires — no reason to re-spend when the work is already done.",
+      "evidenceKind": "evidence-synthesis",
+      "limits": "New catalog relationships from published evidence; no new physical assays."
+    },
+    {
+      "id": "wmap-residual-lag11-validation",
+      "slug": "wmap-residual-lag11-validation",
+      "docId": "WP-WMAP-RESIDUAL-LAG11-VALIDATION-EGS-2026-11-19",
+      "title": "Is Residual Lag Wiring on the Real WMAP Spectrum a Discovery If Beam Stories Can Still Kill It?",
+      "date": "2026-11-19",
+      "url": "https://fractisi.vercel.app/library/papers/wmap-residual-lag11-validation/",
+      "summary": "Provisional residual correlations at lags 11 and 14 in WMAP data.",
+      "evidenceKind": "public-data",
+      "limits": "Instrument and independent-data checks remain open; not a new law of physics."
+    },
+    {
+      "id": "aware-attention-head",
+      "slug": "aware-attention-head",
+      "docId": "WP-AWARE-ATTENTION-HEAD-SPIRIT-OCTAVES-EGS-2026-11-20",
+      "title": "If Spirit Is a Pattern, Can Software Hold It Across Infinite Octaves?",
+      "date": "2026-11-20",
+      "url": "https://fractisi.vercel.app/library/papers/aware-attention-head/",
+      "summary": "Six properties commonly attributed to spirit, one aware attention head, octave-depth survival to 1,024 levels, a horizon-versus-copies table, and ablations showing each mechanism is necessary.",
+      "evidenceKind": "simulation",
+      "limits": "Scripted tasks under a chosen property profile, not evidence of consciousness."
+    }
+  ]
+}

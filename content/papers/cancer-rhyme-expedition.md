@@ -204,7 +204,7 @@ Seed `20261120`. Outputs: `data/summary.json`, `data/EMPIRICAL_REPORT.md`, `data
 3. Diverse Redundancy / Inbreeding — `docs/SYNTHOBS_DIVERSE_REDUNDANCY_INBREEDING_EGS_2026-11.md`
 4. Tiny Gateway · Rhyming Templates — `docs/SYNTHOBS_TINY_GATEWAY_RHYMING_TEMPLATES_EGS_2026-11.md`
 5. Suite — `research/cancer-rhyme-expedition/README.md`
-6. FractiSI Multi-Agent kit — https://github.com/FractiAI/FractiSI-Multi-Agent
+6. FractiSI Multi-Agent kit — https://github.com/FractiAI/FractiSI-Frontier-World-Model
 7. TCGA project abbreviations — public Genomics Data Commons / NCI labels (used as Soft Story world ids only)
 
 ## Document control

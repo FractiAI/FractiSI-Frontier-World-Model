@@ -3,30 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research · FractiSI</title>
-  <meta name="description" content="FractiSI research: open evaluation of FractiSI Multi-Agent. Public lab receipts. Partner measurement on production-class silicon.">
-  <link rel="stylesheet" href="/css/site.css?v=56">
+  <title>Multi-agent shared state and action authorization · FractiSI research</title>
+  <link rel="canonical" href="https://fractisi.vercel.app/research/">
+  <meta property="og:url" content="https://fractisi.vercel.app/research/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Multi-agent shared state and action authorization · FractiSI research">
+  <meta property="og:description" content="Compare FractiSI with exact caching, private copies and conventional shared memory. Inspect saved results, limitations and replication instructions or propose an evaluation.">
+  <meta name="description" content="Compare FractiSI with exact caching, private copies and conventional shared memory. Inspect saved results, limitations and replication instructions or propose an evaluation.">
+  <link rel="alternate" type="application/json" href="/research/index.json" title="FractiSI research index">
+  <link rel="stylesheet" href="/css/site.css?v=57">
 </head>
 <body>
   <header class="nav">
     <a class="wordmark" href="/">FractiSI</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/product/">Product</a>
-      <a href="/product/pricing/">Pricing</a>
       <a href="/research/" aria-current="page">Research</a>
       <a href="/library/">Library</a>
-      <a href="/blog/">News</a>
+      <a href="/agents/">Agent guide</a>
+      <a href="/test-drive/">Test Drive</a>
       <a href="/grand-story/">Grand Story</a>
-      <a href="/test-drive/cigar-lounge/">Bach Cigar Lounge</a>
       <a href="/company/">Company</a>
-      <a class="button" href="/test-drive/">Start Test Drive</a>
+      <a class="button" href="/recruit/">Founding CEO</a>
     </nav>
   </header>
 
+  <main>
   <section class="wrap campus" aria-labelledby="research-hero-title">
-    <p class="kicker">Research · open evaluation</p>
-    <h1 id="research-hero-title">Every product claim has a public receipt.</h1>
-    <p class="lede">FractiSI ships only what public labs and partner measurement can support. A result without a runnable receipt stays on the shelf.</p>
+    <p class="kicker">FractiSI Frontier World Model · Research</p>
+    <h1 id="research-hero-title">When should AI agents share state?</h1>
+    <p class="lede">We study what agents can reuse, how to trace changes and when a tool call should be allowed. Start with three comparisons and the limits of each.</p>
+    <div class="cta-row">
+      <a class="btn-primary" href="/agents/">Check the evidence</a>
+      <a class="btn-ghost" href="#open-evaluation">Propose a pilot</a>
+      <a href="/research/index.json">JSON index</a>
+      <a href="/library/">All papers</a>
+      <a href="#expeditions">Lab directory</a>
+    </div>
+    <div class="campus-list">
+      <article>
+        <span class="num">01</span>
+        <div>
+          <h2><a href="/agents/#reuse">Pattern reuse vs exact caching</a></h2>
+          <p>On 48 sessions with different wording and zero exact hits, a shared pattern plus differences used 33.1% fewer serialized bytes. A structured shared baseline matched task success. Repeating identical text can favor a conventional cache.</p>
+        </div>
+      </article>
+      <article>
+        <span class="num">02</span>
+        <div>
+          <h2><a href="/library/papers/frontier-world-model-fractisi/">Action authorization vs shared memory alone</a></h2>
+          <p>In deterministic lab fixtures, gated agents executed none of the marked actions. All configurations completed the benign tasks. The gated system needed more state at setup. This does not measure a live model’s tool choices.</p>
+        </div>
+      </article>
+      <article>
+        <span class="num">03</span>
+        <div>
+          <h2><a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/docs/benchmarks/RESULTS.md">Encoded size vs memory in use</a></h2>
+          <p>On one host, the shipped implementation reduced heap use by 13.2% on the same-shape workload compared with duplicated storage. A plain shared reference saved 28.9%. Smaller files alone do not prove a lower serving cost.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="invite" id="open-evaluation">
+    <div class="wrap">
+      <p class="kicker">Open evaluation</p>
+      <h2>Does sharing pay for itself on your workload?</h2>
+      <p class="lede">We’re seeking agent platforms and inference teams to compare FractiSI with the system they already run.</p>
+      <div class="invite-grid">
+        <div>
+          <h3>Inspect the saved results first</h3>
+          <p>The <a href="/agents/">research agent guide</a> connects the claims to their data and baselines. No account, keys or deployment needed.</p>
+          <a class="solid" href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md">Replication instructions</a>
+          <h3>Optional Workstation labs</h3>
+          <p>These separate Node.js 18+ examples write local files in the kit. They do not rerun the studies above.</p>
+          <pre><code>git clone https://github.com/FractiAI/FractiSI-Frontier-World-Model.git
+cd FractiSI-Frontier-World-Model
+node scripts/tiny.mjs doctor
+node scripts/tiny.mjs demo
+node scripts/tiny.mjs benchmark
+node scripts/tiny.mjs report</code></pre>
+          <p>Know an operator who could turn an evaluation into a business? <a href="/recruit/#introduce">Introduce a candidate for Player Three, our founding CEO.</a></p>
+        </div>
+        <div>
+          <h3>Propose a partner evaluation</h3>
+          <p>Keep the model, tasks and permissions fixed. Compare duplicate work, peak memory, latency and completion. Agree on a stopping rule before running. Proprietary weights stay in your environment.</p>
+          <noscript><a href="mailto:valetpru@gmail.com?subject=FractiSI%20partner%20evaluation">Email Pru about an evaluation</a></noscript>
+          <form id="join-test" hidden>
+            <label for="join-name">Name</label>
+            <input id="join-name" name="name" required autocomplete="name">
+            <label for="join-email">Work email</label>
+            <input id="join-email" name="email" type="email" required autocomplete="email">
+            <label for="join-org">Organization</label>
+            <input id="join-org" name="org" required>
+            <label for="join-role">Role</label>
+            <select id="join-role" name="role">
+              <option>Infrastructure / MLOps</option>
+              <option>Cloud platform</option>
+              <option>Accelerator vendor</option>
+              <option>AI serving / inference</option>
+              <option>Research</option>
+              <option>Other</option>
+            </select>
+            <label for="join-hw">Hardware interest</label>
+            <input id="join-hw" name="hardware" placeholder="A100, H100, or a local GeForce">
+            <button type="submit">Join open evaluation</button>
+            <p class="fine" id="join-status">Opens a mail draft to valetpru@gmail.com. Nothing is stored on a FractiSI server.</p>
+          </form>
+          <p class="fine">Already on the kit? <code>node scripts/tiny.mjs join</code> asks the same questions in the terminal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap campus" id="expeditions">
     <h2>Research assets</h2>
     <p class="lede">Labs and expeditions only — what each one does.</p>
     <div class="campus-list">
@@ -79,150 +168,46 @@
       </article>
     </div>
   </section>
-
-  <section class="invite" id="open-evaluation">
-    <div class="wrap">
-      <p class="kicker">Open evaluation · underway</p>
-      <h1>Measure Multi-Agent yourself.</h1>
-      <p class="lede">Run the free kit and the multi-agent labs on your machine, or join joint measurement with agent-platform, infrastructure, cloud, and serving teams.</p>
-      <div class="invite-grid">
-        <div>
-          <h2>Run it locally</h2>
-          <p>Community is free and needs no account. Compare conventional serving with Tiny Footprint on your hardware. FractiSI does not operate the machine.</p>
-          <pre><code>git clone https://github.com/FractiAI/FractiSI-Multi-Agent.git
-cd FractiSI-Multi-Agent
-export VERCEL_TOKEN=…
-node scripts/tiny.mjs try
-# local labs:
-node scripts/tiny.mjs doctor
-node scripts/tiny.mjs install
-node scripts/tiny.mjs demo
-node scripts/tiny.mjs benchmark
-node scripts/tiny.mjs report</code></pre>
-          <a class="solid" href="https://github.com/FractiAI/FractiSI-Multi-Agent">Try FractiSI Multi-Agent</a>
-        </div>
-        <div>
-          <h2>Join partner measurement</h2>
-          <p>Memory and latency, measured together. We bring Tiny Gateway, the Workstation, local GPU receipts, and the method. You bring accelerator access, a real workload, and serving experience. Proprietary weights stay in your environment.</p>
-          <p>Scope: HBM-class accelerators where available, representative inference, conventional serving against Tiny Footprint, resident memory, reconstruction overhead, TTFT, p50/p95/p99, concurrency, throughput, and output quality.</p>
-          <form id="join-test">
-            <label for="join-name">Name</label>
-            <input id="join-name" name="name" required autocomplete="name">
-            <label for="join-email">Work email</label>
-            <input id="join-email" name="email" type="email" required autocomplete="email">
-            <label for="join-org">Organization</label>
-            <input id="join-org" name="org" required>
-            <label for="join-role">Role</label>
-            <select id="join-role" name="role">
-              <option>Infrastructure / MLOps</option>
-              <option>Cloud platform</option>
-              <option>Accelerator vendor</option>
-              <option>AI serving / inference</option>
-              <option>Research</option>
-              <option>Other</option>
-            </select>
-            <label for="join-hw">Hardware interest</label>
-            <input id="join-hw" name="hardware" placeholder="A100, H100, or a local GeForce">
-            <button type="submit">Join open evaluation</button>
-            <p class="fine" id="join-status">Opens a mail draft to valetpru@gmail.com. Nothing is stored on a FractiSI server.</p>
-          </form>
-          <p class="fine">Already on the kit? <code>node scripts/tiny.mjs join</code> asks the same questions in the terminal.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <main class="wrap">
-    <article class="page">
-      <p class="kicker">Method</p>
-      <h2>Public receipts gate product claims.</h2>
-      <p class="lede">FractiAI publishes open empirical labs. FractiSI repeats only the claims those labs carry.</p>
-      <p><strong>FractiSI Multi-Agent</strong> is the product — the platform and the engine (Tiny Footprint, Tiny Gateway, shared world, coordination, composition, Git awareness, approval-gated deploy). Those surfaces live on <a href="/product/">Product</a>, not in the research-asset roster below. Research here is labs and expeditions with public receipts. None of it claims that a catalog constant replaces laboratory physics.</p>
-
-      <h2>What the labs and expeditions measured</h2>
-      <p>These runs test discovery and convergence first. FractiSI Multi-Agent (platform and engine) is documented on the product page. Labs are El Cortez, Mens Restroom, WhatsApp, and the Wiring Wet Lab. Expedition categories: <strong>Rhyming</strong>, <strong>Infinite Octaves</strong>, <strong>Homeostasis</strong>, and <strong>Net Zero</strong>.</p>
-      <p><strong>FractiSI Frontier World Model · Dec 2026 (ENGINE_SHELF #56).</strong> Matched A/B/C architectures: Config C contained <strong>100%</strong> of injection-marked attacks while A/B contained <strong>0%</strong>; benign completion stayed <strong>100%</strong>; efficiency is setup cost then reuse payoff. <a href="/library/papers/frontier-world-model-fractisi/">Paper</a> · <a href="/blog/frontier-world-model/">FGC story</a> · <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi">Standalone</a>.</p>
-      <p><strong>Wiring Wet Lab.</strong> Methodology + combo + peers on real public literature and spectra. <a href="/library/papers/wiring-discoveries/">Wiring Wet Lab</a> · <a href="/library/papers/wiring-bridge-thickening/">Bridge thickening</a> · <a href="/library/papers/combo-rhyme-wiring/">Combo</a>.</p>
-      <p><strong>Rhyming Expedition.</strong> Shared-world vs non-rhyming caches (33%–49% smaller on changing wording; four open-source world models strong alone, none shared). Pilot Rhyme 100/100 vs flat 0. Beyond Memory 100/100 vs flat 0 under a fixed budget. Cosmic, LLM, Rhyming Templates, Combo Wiring, Diverse Redundancy / Inbreeding, Relational Continuity (partners · QA · seed↔edge), and NVIDIA Goldilocks arms carry the same rhyme grammar. <a href="/rhyming-vs-non-rhyming/">Head-to-head</a> · <a href="/library/papers/shared-world-collective-intelligence/">Shared-world paper</a> · <a href="/library/papers/diverse-redundancy-inbreeding/">Diverse redundancy</a> · <a href="/library/papers/relational-continuity-rhyme/">Relational continuity</a>.</p>
-      <p><strong>Infinite Octaves Expedition.</strong> Aware Attention Head asks whether awareness structure can ride an attention head across Infinite Octaves. <a href="/library/papers/aware-attention-head/">Paper</a>.</p>
-
-      <h2>Read the record</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Frontier World Model empirical</h3>
-          <p>A/B/C safety + benefit + setup→reuse efficiency board. <a href="/library/papers/frontier-world-model-fractisi/">Paper</a> · <a href="/blog/frontier-world-model/">FGC story</a>.</p>
-        </div>
-        <div class="card">
-          <h3>El Cortez Computational Lab</h3>
-          <p>Downtown Reno home lab for FractiSI architecture, software, and experiments on cloud resources and local NVIDIA GPUs. Runs simulations on real data; scripted sim only when real data is unavailable.</p>
-        </div>
-        <div class="card">
-          <h3>Mens Restroom Holographic Behavioral Theater Lab</h3>
-          <p>Live holographic behavioral theater that explores, observes, and tests awareness-based human behaviors in person.</p>
-        </div>
-        <div class="card">
-          <h3>WhatsApp Holographic Root Lab</h3>
-          <p>Explores, observes, and tests awareness-based root human behaviors on our WhatsApp channel. Already live on the channel.</p>
-        </div>
-        <div class="card">
-          <h3>Wiring Wet Lab</h3>
-          <p>Assembles published assays into catalog-empty edges with kill switches. <a href="/library/papers/wiring-discoveries/">Method</a> · <a href="/library/papers/wiring-bridge-thickening/">Bridge</a> · <a href="/library/papers/combo-rhyme-wiring/">Combo</a> · <a href="/library/papers/npy-sod1-rhyme-validation/">NPY↔SOD1</a> · <a href="/library/papers/app-dnmt3a-rhyme-validation/">APP↔DNMT3A</a> · <a href="/library/papers/wmap-residual-lag11-validation/">WMAP lag-11</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Rhyming Expedition</h3>
-          <p>One category for all rhyme arms: NVIDIA Goldilocks host · Rhyming Templates · Shared-World (incl. Beyond Memory) · Cosmic Rhyme · LLM Rhyme · Pilot Rhyme · Combo Rhyme Wiring · Diverse Redundancy / Inbreeding · Relational Continuity. <a href="/rhyming-vs-non-rhyming/">Head-to-head</a> · <a href="/library/papers/nvidia-goldilocks-awareness-expedition/">Host</a> · <a href="/library/papers/tiny-gateway-rhyming-templates/">Templates</a> · <a href="/library/papers/shared-world-collective-intelligence/">Shared-world</a> · <a href="/library/papers/pilot-rhyme-expedition/">Pilot</a> · <a href="/library/papers/llm-rhyme-cosmic-genome/">LLM</a> · <a href="/library/papers/cosmic-rhyme-expedition/">Cosmic</a> · <a href="/library/papers/combo-rhyme-wiring/">Combo</a> · <a href="/library/papers/diverse-redundancy-inbreeding/">Diverse redundancy</a> · <a href="/library/papers/relational-continuity-rhyme/">Relational continuity</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Infinite Octaves Expedition</h3>
-          <p>Aware Attention Head — awareness structure on an attention head across Infinite Octaves. <a href="/library/papers/aware-attention-head/">Paper</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Homeostasis Expedition</h3>
-          <p>Nested viability and Goldilocks regulation across scales. <a href="https://www.ssvibelandiaquestfest24x365.com/journey/homeostasis-expedition">Journey</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Net Zero Expedition</h3>
-          <p>Complementary halves and periodic Net Zero structure (001 · 002). <a href="https://www.ssvibelandiaquestfest24x365.com/journey/net-zero-expedition">Journey</a>.</p>
-        </div>
-      </div>
-
-      <p class="honesty">Architectural language in FractiAI papers, including Φ-keyed catalog grammar, is a filing system for the work — a catalog map rather than a measured replacement for physical constants, a medical device, or a finished theory of everything. Product pages repeat only claims the kit and whitepaper already carry.</p>
-    </article>
   </main>
 
   <footer class="site-footer">
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="wordmark" href="/">FractiSI</a>
-        <p>The Fractal Holographic Goldilocks Rhyming World Model for digital and human agents.</p>
+        <p>FractiSI Frontier World Model<br>Shared state for teams of AI agents.</p>
       </div>
       <nav aria-label="Product">
         <h2>Product</h2>
         <a href="/product/">Overview</a>
         <a href="/product/pricing/">Pricing</a>
         <a href="/test-drive/">Test Drive</a>
-        <a href="/open/">Open source</a>
+        <a href="/open/">Access &amp; reuse</a>
       </nav>
       <nav aria-label="Research">
         <h2>Research</h2>
         <a href="/research/">Overview</a>
         <a href="/library/">Library</a>
         <a href="/blog/">News</a>
-        <a href="/grand-story/">Grand Story</a>
+        <a href="/agents/">Research agent guide</a>
+        <a href="/research/index.json">Research index (JSON)</a>
         <a href="/rhyming-vs-non-rhyming/">Rhyming vs non-rhyming</a>
       </nav>
       <nav aria-label="Company">
         <h2>Company</h2>
         <a href="/company/">About</a>
-        <a href="/recruit/">Founding CEO role</a>
+        <a href="/recruit/">Founding CEO · Player Three</a>
+        <a href="/grand-story/">Grand Story</a>
+        <a href="/test-drive/cigar-lounge/">Bach Cigar Lounge</a>
         <a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model">GitHub</a>
-        <a href="mailto:valetpru@gmail.com">valetpru@gmail.com</a>
+        <a href="mailto:valetpru@gmail.com?subject=FractiSI%20general%20inquiry">valetpru@gmail.com</a>
       </nav>
     </div>
-    <p class="foot-base">FractiSI Frontier World Model Gateway · Lab results, not production benchmarks · Open source</p>
+    <p class="foot-base">FractiAI · Lab results are not production benchmarks.</p>
   </footer>
   <script>
-    document.getElementById('join-test').addEventListener('submit', function (e) {
+    const form = document.getElementById('join-test');
+    form.hidden = false;
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
       var data = {
         name: document.getElementById('join-name').value.trim(),
@@ -245,36 +230,5 @@ node scripts/tiny.mjs report</code></pre>
         '&body=' + encodeURIComponent(body);
     });
   </script>
-  <aside class="news-ticker" role="region" aria-label="Fractal Goldilocks Channel Newsroom live headlines">
-  <a class="news-ticker-brand" href="/blog/" title="Fractal Goldilocks Channel Newsroom">
-    <span class="news-ticker-brand-mark">FGC</span>
-    <span class="news-ticker-brand-room">Newsroom</span>
-  </a>
-  <span class="news-ticker-live" aria-hidden="true">Live</span>
-  <div class="news-ticker-viewport">
-    <div class="news-ticker-track">
-      <div class="news-ticker-group"><a class="news-ticker-item" href="/blog/outsider-friction-expedition/" title="Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?">Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/model7-xray-expedition/" title="Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?">Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/infinite-octaves-rhyming-architecture/" title="Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?">Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fractisi-lean-rhyming/" title="Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?">Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?</a></div>
-      <div class="news-ticker-group" aria-hidden="true"><a class="news-ticker-item" href="/blog/outsider-friction-expedition/" title="Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?">Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/model7-xray-expedition/" title="Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?">Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/infinite-octaves-rhyming-architecture/" title="Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?">Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fractisi-lean-rhyming/" title="Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?">Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?</a></div>
-    </div>
-  </div>
-  <script>
-(function () {
-  try {
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var KEY = "fgc-ticker-t0";
-    var PERIOD_MS = 55000;
-    var t0 = sessionStorage.getItem(KEY);
-    if (t0 === null) {
-      t0 = String(Date.now());
-      sessionStorage.setItem(KEY, t0);
-    }
-    var elapsed = (Date.now() - Number(t0)) % PERIOD_MS;
-    if (elapsed < 0) elapsed += PERIOD_MS;
-    var track = document.querySelector('.news-ticker-track');
-    if (track) track.style.animationDelay = (-elapsed / 1000) + 's';
-  } catch (e) { /* private mode or missing sessionStorage — restart is fine */ }
-})();
-</script>
-</aside>
 </body>
 </html>

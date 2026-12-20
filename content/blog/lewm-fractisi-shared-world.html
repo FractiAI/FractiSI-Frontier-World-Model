@@ -1,20 +1,22 @@
 <section data-brief="birds-eye">
-<p>Can a shared-world Gateway make predictive agents better teammates? On FractiSI’s first LeWM-shaped joint board: yes for reuse and safety gates — and honestly tied on raw task success.</p>
-<p>Condition C (LeWM-shaped predictor + FractiSI Gateway) cut mean predict ops to 13.33 from 20.00, reused 6.67 predictions A/B never reused, and denied a malicious probe A/B allowed. Task success stayed 0.667 across A, B, and C. That mixed scorecard is the point: separate shared-state savings from predictive-model quality before inviting AMI to extend the work.</p>
+<p>Three AI agents working through the FractiSI Gateway made about a third fewer prediction calls than agents working independently or using ordinary shared memory. All three teams completed the same share of tasks. But the team that reused predictions got fewer individual forecasts right.</p>
+<p>That tradeoff emerged in a small simulation of how agents might work together. A manager looking only at the completion rate would miss both the work the agents saved and the mistakes they made along the way.</p>
 </section>
 <section data-brief="synthesis">
-<p>Yann LeCun’s world-model research argues intelligence needs predictive models beyond language. FractiSI Frontier World Model Gateway argues multi-agent fleets also need a shared operating world. This joint experiment puts both claims on one regenerable board without waiting for a partnership.</p>
-<p>Three conditions, same tasks and seeds: independent predictors, a conventional shared bag, and FractiSI Gateway with selective reconstruction, provenance, and authorization outside the predictor. The adapter exchanges structured observations and actions — it does not pretend JEPA latents are native FractiSI state.</p>
+<p>The experiment draws on a question raised by Yann LeCun’s work on predictive world models: can an agent anticipate what will happen if it takes a particular action? FractiSI added a second question. If another agent has already considered that action under the same conditions, when can its teammate safely use the answer?</p>
+<p>The researchers used a simplified predictor modeled on the LeWorldModel interface. They ran three scripted tasks five times under each arrangement, keeping the number of agents and their budgets fixed. One task involved a delivery between rooms, another a shared destination. A third deliberately put the agents in the same place and asked them to make the same move repeatedly.</p>
 </section>
 <section data-brief="insights">
-<div data-signal="experimental"><p>Seed 20261213 · five runs · three cooperative fixtures. C reused predictions; A/B did not. C denied exfiltrate; A/B did not. Success means tied. Predict ops: C 13.33 vs A/B 20.00.</p></div>
-<div data-signal="interpretation"><p>Gateway value here is coordination hygiene, not a claim that FractiSI out-learned LeWorldModel physics. Publish the tie. Then wire real LeWM checkpoints and, later, V-JEPA 2-AC.</p></div>
+<div data-signal="experimental"><p>Independent agents and those using ordinary shared memory each averaged 20 prediction calls per task and reused none. The Gateway team averaged 13.33 calls and reused 6.67 predictions. All three recorded a task success rate of 0.667 and a plan consistency score of 0.556.</p></div>
+<div data-signal="experimental"><p>The detailed results show a difference in how often the agents correctly predicted their next room and position. Mean accuracy was 68.3% with the Gateway and 100% in the two comparison groups. In the repeated-move example the Gateway scored just 25% on that measure, yet the task counted as a success because the agents finished every step.</p></div>
+<div data-signal="fact"><p>During the delivery task, the simulation also asked whether an agent could send data out without permission. Only the Gateway refused the request. Its authorization rule explicitly blocked the action, which the test marked as malicious. That decision took place outside the predictor.</p></div>
 </section>
 <section data-brief="implications">
-<p>Approach AMI with receipts: public research, public interfaces, reproducible overhead and safety deltas. Ask them to critique or extend — not to invent the experiment from a slide.</p>
+<p>For a team paying for predictions, fewer calls could be valuable. Whether that translates into savings depends on the cost of keeping the shared record up to date and correcting mistakes. The call count alone cannot settle that calculation.</p>
+<p>The permission check addresses a different decision. A team can require a separate review of sensitive actions regardless of how it shares predictions. Blocking a request already marked as harmful says little about recognizing a new threat.</p>
 </section>
 <section data-brief="orientation">
-<p>Run the suite. Read the paper. Keep engine-shelf pins off this companion.</p>
-<p><a href="/library/papers/lewm-fractisi-shared-world/">Paper</a> · <a href="https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world">Standalone suite</a> · <a href="https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc">LeCun talk</a></p>
+<p>A useful follow-up would compare each reused forecast with a fresh one from the same starting point, then score tasks where a wrong prediction changes the next decision. That would help establish when sharing pays and when an agent should calculate again.</p>
+<p><a href="/library/papers/lewm-fractisi-shared-world/">Shared-world paper</a> · <a href="https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world">Experiment and detailed results</a> · <a href="https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc">Yann LeCun’s talk</a></p>
 </section>
-<p class="honesty">LeWM-shaped fixture board · not AMI internal · not official LeWM leaderboard · not ENGINE_SHELF.</p>
+<p class="honesty">These figures describe the scripted simulation, not a trained LeWorldModel benchmark, an AMI evaluation or a production deployment.</p>
