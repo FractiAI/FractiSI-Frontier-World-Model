@@ -36,7 +36,7 @@
         <dl class="doc-meta">
           <div><dt>Published</dt><dd>December 17, 2026</dd></div>
           <div><dt>By</dt><dd>FractiAI Research</dd></div>
-          <div><dt>Reading time</dt><dd>1 min</dd></div>
+          <div><dt>Reading time</dt><dd>2 min</dd></div>
         </dl>
         <div class="doc-actions">
           <a class="btn-primary" href="/library/papers/fractisi-lean-rhyming/">Read the full paper</a>
@@ -57,12 +57,12 @@
       <section class="brief-section" id="birds-eye-synthesis" aria-label="Lead and context">
         
         <div class="brief-block" id="birds-eye">
-          <p>Can the FractiSI Infinite Octaves Rhyming Engine be formalized in Lean 4 with machine-checked composition safety?</p>
-<p>Yes as an initial formalization. The FRAC-TISI-LEAN-001 Lake package builds on Lean 4.14. Incompatible recombinations reject; compatible ones reconstruct compounds whose constituents can be recovered.</p>
+          <p>What should happen when two AI agents want to combine their work and nobody has established that the pieces fit? In FractiSI’s first formal model of its Infinite Octaves Rhyming Engine, the operation stops. The researchers used Lean 4, a language for writing and checking mathematical proofs, to verify that rule.</p>
+<p>The distinction between “unknown” and “incompatible” matters here. An agent may have good grounds to reject one proposal and simply lack evidence about another. The model keeps those judgments separate, but neither lets the agent create a combined record.</p>
         </div>
         <div class="brief-block" id="fgh-synthesis">
-          <p>After engine shelf #58 advanced rhyming-first architecture, this companion encodes the composition grammar in Lean: recursive rhyme expressions, canonical vs occurrence identity, typed correspondences, evidence and validation, first-class skins/stories/agents, shared-world state, and recombination lineage.</p>
-<p>Ten named theorems typecheck. A regenerable suite re-runs <code>lake build</code> and asserts 8/8 including compiler success.</p>
+          <p>FractiSI calls a reusable pattern of relationships a rhyme. Its design distinguishes the pattern from each place it occurs. Several patterns can form a larger one, which can in turn become part of something else. A reviewer tracing a decision back through those layers needs to know what went into each combination.</p>
+<p>That gives the researchers a second question they can put to a proof checker. If the operation accepts compatible parts, can a reviewer take the result apart and recover the same list of immediate inputs, in the same order?</p>
         </div>
       </section>
       <section class="brief-section" id="key-insights" aria-label="Evidence">
@@ -78,36 +78,33 @@
         </ul>
       </aside>
         <div class="brief-block" id="signal-noise">
-          <div class="brief-signal" data-signal="experimental">
-  <p class="brief-signal-label"><span class="brief-signal-kind">Experimental evidence</span><span class="brief-signal-blurb">Measured lab or wet-lab evidence under matched conditions.</span></p>
-  <div class="brief-signal-body"><p>Lean 4.14 · lake build pass · E1–E8 8/8 · FRAC-TISI-LEAN-001.</p></div>
-</div>
-<div class="brief-signal" data-signal="fact">
+          <div class="brief-signal" data-signal="fact">
   <p class="brief-signal-label"><span class="brief-signal-kind">Fact</span><span class="brief-signal-blurb">Established public or documented fact; not a FractiSI lab board.</span></p>
-  <div class="brief-signal-body"><p>Local composition/recombination safety — not registry uniqueness or Gateway preservation.</p></div>
+  <div class="brief-signal-body"><p>Lean 4.14 checked ten theorems, including recovery of the original parts after a compatible combination and rejection of both unresolved and incompatible cases. The operation also allows a separate category of conditionally compatible inputs. The accompanying project passed all eight checks, which include compilation and documentation as well as checks for the theorem declarations.</p></div>
 </div>
 <div class="brief-signal" data-signal="interpretation">
   <p class="brief-signal-label"><span class="brief-signal-kind">Interpretation</span><span class="brief-signal-blurb">Reading of evidence; Fractal Holographic Goldilocks framing when labeled as such.</span></p>
-  <div class="brief-signal-body"><p>Green Lean build is a foundation, not finished SI safety.</p></div>
+  <div class="brief-signal-body"><p>The proofs start with a compatibility judgment already in hand. They establish what the operation does with that judgment. An agent that mistakenly marks two inputs compatible could still produce a misleading result while following the rule exactly.</p></div>
 </div>
         </div>
       </section>
       <section class="brief-section" id="implications" aria-label="Why it matters">
         
         <div class="brief-block" id="why-it-matters">
-          <p>Teams coordinating shared-world agents can refuse silent incompatible merges earlier — before those merges cost review cycles and trust.</p>
+          <p>For a team deciding whether to trust a shared record, the next issue is the quality of the evidence behind it. The model requires an accepted validation record and a nonempty evidence list before promotion. A list with one irrelevant entry could meet the second requirement.</p>
+<p>Identity poses another risk. Two agents could assign the same identifier to different records. Recovering the list of identifiers would then leave the reviewer unsure which record each agent meant. The current proofs do not guarantee unique identifiers across the registry.</p>
         </div>
       </section>
       <section class="brief-section" id="what-to-watch-do" aria-label="Next steps">
         
         <div class="brief-block" id="practical-orientation">
           <p class="brief-core-path">Read the story → follow the rhyme → open the paper → use synthesis to navigate next.</p>
-          <p>Reproduce: <code>cd lean/FractiSIRhyming && lake build</code> · <code>npm run research:synthobs-fractisi-lean-rhyming</code>.</p>
-<p><a href="/library/papers/fractisi-lean-rhyming/">Paper</a> · <a href="https://github.com/FractiAI/synthobs-fractisi-lean-rhyming">Standalone</a> · <a href="/library/papers/infinite-octaves-rhyming-architecture/">engine shelf #58</a></p>
+          <p>The next test is whether the Gateway preserves those relationships when it reconstructs just the portion of a shared record that one agent needs, especially while other agents are updating it. That would connect the local proof to the system people actually use.</p>
+<p><a href="/library/papers/fractisi-lean-rhyming/">Formalization paper</a> · <a href="https://github.com/FractiAI/synthobs-fractisi-lean-rhyming">Verification project</a> · <a href="/library/papers/infinite-octaves-rhyming-architecture/">Infinite Octaves architecture study</a></p>
         </div>
       </section>
       <div class="brief-honesty">
-<p class="honesty">Application companion · FRAC-TISI-LEAN-001 · Lean 4.14 · not engine shelf · not Gateway preservation proof · Φ_EGS catalog nesting only.</p>
+<p class="honesty">The proofs cover operations defined in the Lean model. End-to-end safety of concurrent updates in the running Gateway remains unproved.</p>
       </div>
     </div>
       <section class="brief-section related" id="related-rhymes" aria-label="Related stories">
