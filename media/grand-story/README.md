@@ -1,7 +1,7 @@
 # Grand Story plates
 
-Frontier picturebook images for `/grand-story/` and `/grand-story/player-two/`.
+Grimm frontier picturebook images for Player One’s Grand Story and Player Two’s companion. The generated illustrations use hand-tinted engraving effects. The `wc-` prefix survives for link compatibility.
 
-Likeness sources: Player One illustrated plates and the co-founder shoreline photograph; Player Two field portrait. Daniel’s plates (`wc-player-two.png`, `wc-founders-deck.png`, `wc-p2-storer.png`, `wc-p2-nest.png`) are Grimm Brothers frontier treatments. Other voyage plates remain watercolor.
+Likeness sources: Player One illustrated plates and the co-founder shoreline photograph; Player Two field portrait. `singularity-launch.webp` and `architectural-clock.webp` illustrate Critical Velocity. `parting-of-the-seas.webp` and `voices-aboard.webp` illustrate The Great Divide. The technology passages use the separate `../retro-*.webp` series.
 
 Older SVG plates remain for any leftover links and are no longer the live Grand Story scenes.

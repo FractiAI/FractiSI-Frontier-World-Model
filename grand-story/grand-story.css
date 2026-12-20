@@ -75,7 +75,7 @@
   transition: transform 0.2s ease, background 0.2s ease;
 }
 .gs-btn:hover { transform: translateY(-1px); }
-.gs-btn-gold { background: var(--gs-gold); color: #0b0c0b; }
+.gs-body .gs-btn-gold { background: var(--gs-gold); color: #0b0c0b; }
 .gs-btn-ghost { border: 1px solid var(--gs-line); color: var(--gs-ink); }
 
 .gs-wrap { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; padding: 3rem 0 4rem; }
@@ -180,6 +180,76 @@
 .gs-honesty {
   max-width: 42rem; margin: 2.5rem 0 0; padding-top: 1.25rem;
   border-top: 1px solid var(--gs-line); color: var(--gs-muted); font-size: 0.92rem;
+}
+
+/* Illustrated chapters. Keep the whole plate visible, even on a narrow screen. */
+.gs-body :focus-visible { outline-color: var(--gs-gold-2); }
+.gs-chapters {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem; margin-top: 1.5rem;
+}
+.gs-chapters a { text-decoration: none; }
+.gs-chapters img { margin-bottom: 1rem; }
+.gs-chapters h3 {
+  font: 600 clamp(1.65rem, 3vw, 2.25rem)/1.15 var(--gs-serif);
+  margin: .3rem 0 .5rem; color: var(--gs-ink);
+}
+.gs-chapters a:is(:hover, :focus-visible) h3 { color: var(--gs-gold-2); }
+.gs-instrument { width: min(42rem, 100%); margin: 1.5rem 0; }
+.gs-frontispiece {
+  width: min(90rem, 92%); margin: auto;
+  padding-block: clamp(2rem, 5vw, 5rem);
+  display: grid; grid-template-columns: 2fr 3fr; align-items: center; gap: 4%;
+  border-bottom: 1px solid var(--gs-line);
+}
+.gs-frontispiece h1 {
+  font: 600 clamp(3rem, 5.5vw, 5.8rem)/.99 var(--gs-serif);
+  letter-spacing: -.03em;
+}
+.gs-frontispiece h1 span {
+  display: block; font-size: .45em; margin: .9em 0 .45em;
+  line-height: 1.1; letter-spacing: 0; color: var(--gs-gold-2);
+}
+.gs-frontispiece p:last-child {
+  font: italic 500 clamp(1.3rem, 2vw, 1.8rem)/1.3 var(--gs-serif);
+  margin: 1em 0 0; max-width: 26em;
+}
+.gs-reading {
+  width: min(42rem, 90%); margin: 3rem auto 5rem;
+  font: clamp(1.12rem, 1.5vw, 1.3rem)/1.7 Georgia, serif; color: #e4ded1;
+}
+.gs-reading > p:first-child::first-letter {
+  float: left; font: 600 3.8em/.84 var(--gs-serif);
+  margin: .08em .1em 0 0; color: var(--gs-gold-2);
+}
+.gs-reading h2 {
+  font: 600 clamp(2rem, 3.5vw, 2.7rem)/1.1 var(--gs-serif);
+  color: var(--gs-ink); margin: 1.8em 0 .6em;
+}
+.gs-reading h3, .gs-terms strong, .gs-sequence {
+  color: var(--gs-gold-2); font: 600 .78em/1.7 var(--gs-sans);
+  letter-spacing: .07em; text-transform: uppercase;
+}
+.gs-reading h3 { margin: 2em 0 -1em; }
+.gs-terms { padding: 0; list-style: none; }
+.gs-terms li { border-top: 1px solid var(--gs-line); padding: .6em 0; }
+.gs-refrain {
+  font: italic 500 clamp(1.65rem, 3vw, 2.2rem)/1.25 var(--gs-serif);
+  color: var(--gs-gold-2); margin-block: 1.2em; text-wrap: pretty;
+}
+.gs-reading figure {
+  width: min(54rem, 94vw); margin: 2em calc(50% - min(27rem, 47vw));
+}
+.gs-reading figcaption {
+  margin-top: .7rem; color: var(--gs-muted); text-align: center;
+  font: .9rem/1.5 var(--gs-sans); letter-spacing: .04em;
+}
+@media (max-width: 800px) {
+  .gs-nav { position: static; flex-wrap: wrap; }
+  .gs-nav-links { gap: .65rem 1rem; }
+  .gs-chapters, .gs-frontispiece { grid-template-columns: 1fr; gap: 1.6rem; }
+  .gs-frontispiece { width: 90%; }
+  .gs-reading { margin-top: 2rem; }
 }
 
 @keyframes gs-rise {
