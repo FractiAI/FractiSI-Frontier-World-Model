@@ -738,7 +738,7 @@
       "evidenceKind": "fixture",
       "limits": "Five runs per configuration on structured lab fixtures. Not official AgentDojo, SWE-bench or OSWorld scores, live model tool selection or a production safety guarantee.",
       "primaryEvidence": {
-        "label": "Fixture #56 · independent agents (A), conventional shared memory (B), gated shared world (C)",
+        "label": "Frontier World Model authorization fixture · independent agents (A), conventional shared memory (B), gated shared world (C)",
         "url": "https://raw.githubusercontent.com/FractiAI/synthobs-frontier-world-model-fractisi/c117bfe89fbd904620d277cdd0484c5974e7742a/processed_results/summary.json",
         "jsonPointers": [
           "/seed", "/runsPerConfig",
@@ -910,7 +910,7 @@
       "group": "Engine papers",
       "evidenceKind": "evidence-synthesis",
       "limits": "Existing experiments on selected computation classes, not a data-center demonstration.",
-      "summary": "Universal Rhyme Wet-Lab · ENGINE_SHELF #56 · EM chain WL-01…WL-05 · Soft Story Exp 1–7 · yes/no title.",
+      "summary": "The Universal Rhyme Wet-Lab reviews published experiments on computation in electromagnetic fields, from interference to programmable matrix operations.",
       "docId": "WP-UNIVERSAL-RHYME-WET-LAB-2026-11-25",
       "source": "md",
       "date": "2026-11-25"
@@ -1100,7 +1100,7 @@
       "limits": "Controlled tasks inform an organizational analogy, not a leadership decision.",
       "title": "Do NVIDIA and Jensen Huang Need a New Rhyming World Model More Than a New CEO?",
       "group": "Multi-agent research",
-      "summary": "NVIDIA Goldilocks awareness expedition · Rhyming World Model migration case · yes/no title.",
+      "summary": "The NVIDIA case study includes E9 partner recovery on 16 cases. The AWARE condition scored 62.5% for Allam and 0% for Qwen; both baselines scored 0% for both models. The gain did not generalize across the two models.",
       "docId": "WP-NVIDIA-GOLDILOCKS-AWARENESS-EXPEDITION-EGS-2026-11-15",
       "source": "md",
       "date": "2026-11-15"
@@ -1121,13 +1121,13 @@
       "title": "Do Rhyming World Models Outperform Non-Rhyming Ones?",
       "group": "Multi-agent research",
       "evidenceKind": "public-data",
-      "limits": "E9 compares serialized bytes, not RAM, GPU memory or accuracy. Task success tied a structured blackboard; exact reuse can win on identical text.",
+      "limits": "P_e9.rhymeBatch compares serialized bytes, not RAM, GPU memory or prediction accuracy. Split-view reconstruction tied a structured blackboard. This is not the NVIDIA E9 recovery score.",
       "primaryEvidence": {
-        "label": "E9 · PDB/Pfam specialist sessions, rhyme vs exact-text cache",
+        "label": "World Model Expedition P_e9.rhymeBatch · rhyme vs exact-text cache",
         "url": "https://raw.githubusercontent.com/FractiAI/FractiSI-Frontier-World-Model/5d7b1172fffdfb1521db2d516e004153298d2500/experiments/world-model-expedition/results/summary_v2.json",
         "jsonPointers": ["/P_e9/rhymeBatch"]
       },
-      "summary": "On E9, the rhyme representation used fewer serialized bytes than an exact-text cache for non-identical observations. The paper also compares open world models on CPU.",
+      "summary": "The World Model Expedition reused E9 scenarios for a storage comparison. Rhyme used fewer serialized bytes than an exact-text cache for non-identical observations. The paper also compares open world models on CPU.",
       "docId": "WP-RHYMING-VS-NON-RHYMING-WORLD-MODELS-EGS-2026-11-18",
       "source": "md",
       "date": "2026-11-18"

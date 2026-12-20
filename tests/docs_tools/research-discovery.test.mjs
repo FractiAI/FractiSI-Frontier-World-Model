@@ -61,7 +61,19 @@ test('E9 reports batched specialist sessions, not scenario counts or single-sess
   assert.throws(() => researchIndex(site, manifest.papers, { P_e9: { n: 16 } }), /P_e9.rhymeBatch/);
 });
 
-test('fixture #56 links to the pinned A/B/C summary, separately from live model results', () => {
+test('the storage batch stays separate from the original E9 recovery results', () => {
+  const storage = bySlug('shared-world-collective-intelligence');
+  const recovery = bySlug('nvidia-goldilocks-awareness-expedition');
+  assert.match(storage.primaryEvidence.label, /P_e9\.rhymeBatch/);
+  assert.match(storage.limits, /not the NVIDIA E9 recovery score/);
+  for (const [model, file] of [['Allam', 'allam_2_7b'], ['Qwen', 'Qwen_Qwen2_5_1_5B_Instruct']]) {
+    const { n, exact_rates: rates } = JSON.parse(read(`research/nvidia-goldilocks-lab/data/e9_real/${file}_summary.json`));
+    assert.ok(recovery.summary.includes(`${rates.AWARE * 100}% for ${model}`));
+    assert.ok(read('agents/index.html').includes(`${rates.AWARE * n} of ${n} for ${model}`));
+  }
+});
+
+test('the authorization fixture links to the pinned A/B/C summary, separately from live model results', () => {
   assert.equal(flagship.docId, 'WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10');
   assert.equal(flagship.evidenceKind, 'fixture');
   assert.match(flagship.limits, /Not official/);

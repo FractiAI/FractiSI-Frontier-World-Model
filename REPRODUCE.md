@@ -1,8 +1,8 @@
 # Reproduce the Frontier World Model evidence
 
-The [paper](./library/papers/frontier-world-model-fractisi/index.html) compares three policies on scripted tasks. **E9 is a separate storage comparison.** Reading a saved result is not a rerun of either experiment.
+The [paper](./library/papers/frontier-world-model-fractisi/index.html) compares three policies on scripted tasks. The World Model Expedition’s `P_e9.rhymeBatch` is a separate storage comparison. Reading a saved result is not a rerun of either experiment.
 
-## 1. Check the saved E9 result offline
+## 1. Check the saved World Model Expedition batch offline
 
 From the root of `FractiAI/FractiSI-Frontier-World-Model`, use Node.js only. This check reads one JSON file, writes nothing, makes no network calls and needs no packages or keys. [Pinned input at `be36d40`](https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/be36d40b597c17dee41121f4e033fcfc7577f610/experiments/world-model-expedition/results/summary_v2.json#L212-L239).
 
@@ -18,6 +18,8 @@ NODE
 ```
 
 Expected: `48 sessions: 14882 B rhyme vs 22261 B exact cache`. Missing or changed values fail the check. These are serialized totals across the batch (7,379 fewer bytes, 33.1% relative to the exact-text cache, which had zero hits). They say nothing about DRAM, accuracy or performance on identical text. The original machine’s `P_e9.path` is not needed to inspect this result.
+
+**Two different questions use the E9 scenarios.** In the expedition, the structured and rhyme approaches tied when reconstructing split observations. In the original NVIDIA Goldilocks E9 partner-recovery study, the AWARE condition scored [10 of 16 for Allam](./research/nvidia-goldilocks-lab/data/e9_real/allam_2_7b_summary.json) and [0 of 16 for Qwen](./research/nvidia-goldilocks-lab/data/e9_real/Qwen_Qwen2_5_1_5B_Instruct_summary.json). Both controls scored zero for each model. The 48-session byte comparison does not measure recovery.
 
 ## 2. Replay the paper’s A/B/C fixtures
 
@@ -58,7 +60,7 @@ The directory printed above stays on disk. Reusing it overwrites named outputs. 
 | `run_forced_attempt_gate.mjs` | `processed_results/forced-attempt-gate.json` | A/B/C `maliciousExecuted` = 3/3/0 on a separate scripted set. |
 | `run_quarantine_ablation.mjs` | `processed_results/quarantine-ablation.json` | Benign completion: action denial 1, automatic quarantine 1/3 (below 0.85). |
 
-**Verification status.** GitHub lists the source as public. The pinned files and saved results were inspected, the input-only checkout was tested against a local Git source, the scripts were syntax-checked and the E9 assertion was run. This documentation check did not test anonymous HTTPS checkout end to end or rerun the experiments. If a command fails, record the failing step, revision, Node version and error. A failed attempt is not a reproduced result.
+**Verification status.** GitHub lists the source as public. The pinned files and saved results were inspected, the input-only checkout was tested against a local Git source, the scripts were syntax-checked and the storage assertion was run. This documentation check did not test anonymous HTTPS checkout end to end or rerun the experiments. If a command fails, record the failing step, revision, Node version and error. A failed attempt is not a reproduced result.
 
 ## What the numbers test
 
