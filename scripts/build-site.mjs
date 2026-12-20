@@ -17,6 +17,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
 import { discoveryFiles, E9_RECEIPT, paperMetadata, researchIndex } from '../src/docs_tools/research-discovery.mjs';
+import { editorialPlate } from '../src/docs_tools/site-illustrations.mjs';
 import { newsroomTickerHtml } from '../src/newsroom/ticker.mjs';
 import { recentNewsroomItems } from '../src/newsroom/headlines.mjs';
 import {
@@ -29,7 +30,7 @@ import {
 } from '../src/newsroom/executive-brief.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const CSS_VERSION = '57';
+const CSS_VERSION = '59';
 const SITE = 'https://fractisi.vercel.app';
 
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
@@ -378,6 +379,7 @@ function buildPaper(paper) {
           ${actions}
           </div>
         </header>
+        ${editorialPlate(entry.slug)}
         <div class="prose">
 ${html}
         </div>
@@ -440,6 +442,7 @@ function buildBlog(entry) {
         ${actions ? `<div class="doc-actions">\n          ${actions}\n        </div>` : ''}
         ${briefRailHtml()}
       </header>
+      ${editorialPlate(entry.slug)}
 ${briefBody}
       ${renderBriefClosers({ relatedRhymes, papers })}
     </article>`;
@@ -505,6 +508,7 @@ function buildBlogIndex() {
         <p class="kicker">FGC Newsroom</p>
         <h1>Fractal Goldilocks Channel</h1>
         <p class="dek">Latest AI and SI stories read through the FractiSI Fractal Rhyming lens — for clearer visibility and better decisions. Yes/No headlines, a short answer, and a full wire body. Papers hold the deep layer.</p>
+        ${editorialPlate('newsroom')}
       </header>
       <section class="nr-live" aria-label="On the wire">
         <h2 class="nr-section-title">On the wire · past 24 hours</h2>
@@ -607,6 +611,7 @@ ${cards}
         <p class="kicker">Library</p>
         <h1>Papers</h1>
         <p class="dek">FractiSI Frontier World Model research includes experiments, simulations, formal work and proposals. Start with the <a href="/agents/">evidence guide</a> or browse the <a href="/research/index.json">machine-readable index</a>.</p>
+        ${editorialPlate('library')}
       </header>
 ${leadSection}
 ${sections}

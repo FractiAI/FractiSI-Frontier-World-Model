@@ -92,6 +92,7 @@ export function discoveryFiles(site, index, blog) {
     `${site}/open/`, `${site}/rhyming-vs-non-rhyming/`, `${site}/test-drive/`,
     `${site}/product/`, `${site}/product/pricing/`, `${site}/company/`,
     `${site}/grand-story/`, `${site}/grand-story/player-two/`,
+    `${site}/grand-story/critical-velocity/`, `${site}/grand-story/great-divide/`,
     ...papers.map((p) => p.url),
     `${site}/blog/`, `${site}/blog/frontier-world-model/`, ...blog.map((p) => `${site}/blog/${p.slug}/`),
   ];

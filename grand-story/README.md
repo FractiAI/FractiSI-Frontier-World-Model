@@ -8,4 +8,8 @@ Static voyage page served at `/grand-story/`. Player Two’s nested companion li
 |---|---|
 | [`index.html`](index.html) | Player One Grand Story |
 | [`grand-story.css`](grand-story.css) | Dedicated voyage chrome |
+| [`critical-velocity/`](critical-velocity/README.md) | The Singularity Launch |
+| [`great-divide/`](great-divide/README.md) | The Parting of the Seas |
 | [`player-two/`](player-two/README.md) | Nested Player Two companion |
+
+Read the two chapters in the order above. These are Player One’s narrative, not research results. Link new chapters from `#chapters`, the adjacent chapters and the sitemap in `src/docs_tools/research-discovery.mjs`.
