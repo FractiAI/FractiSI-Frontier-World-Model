@@ -12,3 +12,4 @@ Tests for [`src/tiny_footprint_labs/`](../../src/tiny_footprint_labs/README.md),
 | [`h100/`](h100/README.md) | Tests: `tiny_footprint_labs/h100` |
 | [`llm/`](llm/README.md) | Tests: `tiny_footprint_labs/llm` |
 | [`conftest.py`](conftest.py) | Shared fixtures. |
+| [`test_hero.py`](test_hero.py) | Brand image dimensions and byte parity between the two site copies. |
