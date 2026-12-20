@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import {
   discoveryFiles, E9_RECEIPT, paperMetadata, researchIndex,
@@ -15,7 +15,9 @@ const flagship = bySlug('frontier-world-model-fractisi');
 const jsonLd = (html) => JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]);
 
 test('the public index includes unique document IDs and distinguishes proposals from results', () => {
-  assert.equal(index.papers.length, 44);
+  const published = readdirSync(new URL('../../library/papers/', import.meta.url), { withFileTypes: true })
+    .filter((entry) => entry.isDirectory()).map((entry) => entry.name);
+  assert.deepEqual(index.papers.map((paper) => paper.slug).sort(), published.sort());
   for (const field of ['id', 'docId', 'url']) {
     assert.equal(new Set(index.papers.map((p) => p[field])).size, index.papers.length);
   }
@@ -108,4 +110,10 @@ test('checked-in discovery files match the generator and expose each canonical p
     assert.ok(files['llms.txt'].includes(site + path));
   }
   assert.ok(files['robots.txt'].includes(`Sitemap: ${site}/sitemap.xml`));
+  const bibliography = files['research/citations.bib'];
+  assert.equal(bibliography.match(/^@misc/gm).length, index.papers.length);
+  for (const paper of index.papers) {
+    assert.ok(bibliography.includes(`@misc{fractisi-${paper.slug},`));
+    assert.ok(bibliography.includes(`url = {${paper.url}}`));
+  }
 });

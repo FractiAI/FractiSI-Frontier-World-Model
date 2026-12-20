@@ -357,7 +357,7 @@ function buildPaper(paper) {
   const actions = [
     peerBlog ? `<a class="btn-primary" href="/blog/${entry.slug}/">Read the story</a>` : '',
     `<a class="btn-ghost" href="/library/">All papers</a>`,
-  ].join('\n          ');
+  ].filter(Boolean).join('\n          ');
   const related = [];
   if (peerBlog) related.push({ href: `/blog/${entry.slug}/`, kind: 'FGC story', title: peerBlog.title });
   related.push(...neighbors('paper', entry.slug, entry.group).slice(0, peerBlog ? 2 : 3));

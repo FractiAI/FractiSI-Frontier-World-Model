@@ -10,7 +10,7 @@
 **Registry ID:** `synthobs-nvidia-goldilocks-awareness-expedition-2026-11`  
 **Leadership case (observed):** Jensen Huang — high-leverage human agent / NVIDIA leadership focal point  
 **System under observation:** NVIDIA organizational + technological ecosystem → human + digital agents → humanity  
-**Computational environment:** FractiSI Computational Lab · kit [`FractiAI/FractiSI-Multi-Agent`](https://github.com/FractiAI/FractiSI-Multi-Agent)  
+**Computational environment:** FractiSI Computational Lab · kit [`FractiAI/FractiSI-Frontier-World-Model`](https://github.com/FractiAI/FractiSI-Frontier-World-Model)
 **Suite:** `research/synthobs-nvidia-goldilocks-awareness-expedition/` · `npm run research:synthobs-nvidia-goldilocks-awareness-expedition`  
 **Primary hypothesis:** Human and digital agents can be upgraded together by migrating the Rhyming World Model through which they coordinate.  
 **Ship blog:** `/ship-blog/nvidia-goldilocks-moment`  
@@ -582,7 +582,7 @@ Architectural / public-data signals for the Soft Story organizational protocol �
 
 ## References
 
-1. FractiAI / FractiSI-Multi-Agent — https://github.com/FractiAI/FractiSI-Multi-Agent  
+1. FractiAI / FractiSI-Multi-Agent — https://github.com/FractiAI/FractiSI-Frontier-World-Model
 2. `docs/SYNTHOBS_FRACTISI_EXPEDITION_002_BEYOND_MEMORY_EGS_2026-11.md` — discovery 100/100 vs flat 0/100  
 3. `docs/SYNTHOBS_FRACTISI_MULTI_AGENT_PLATFORM_ARCHITECTURE_EGS_2026-11.md` — Tiny Footprint core  
 4. `docs/SYNTHOBS_TINY_GATEWAY_RHYMING_TEMPLATES_EGS_2026-11.md` — ENGINE_SHELF #52 adjacency  

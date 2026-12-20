@@ -123,7 +123,7 @@
     {
       "slug": "fractisi-xray-expedition",
       "title": "Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?",
-      "dek": "No. The two rankings tied. Both beat random ranking on this held-out task.",
+      "dek": "NO. The two rankings tied. Both beat random ranking on this held-out task.",
       "date": "2026-12-14",
       "label": "FractiSI X-Ray Expedition",
       "actions": [
@@ -444,7 +444,7 @@
           "text": "Speaker deck"
         },
         {
-          "href": "https://github.com/FractiAI/FractiSI-Multi-Agent",
+          "href": "https://github.com/FractiAI/FractiSI-Frontier-World-Model",
           "text": "GitHub"
         }
       ],

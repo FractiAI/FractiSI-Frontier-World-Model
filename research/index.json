@@ -1,9 +1,20 @@
 {
+  "schemaVersion": 1,
+  "project": "FractiSI Frontier World Model",
+  "description": "Shared state, provenance and action authorization for multi-agent AI systems.",
+  "foundingCEO": {
+    "status": "open",
+    "role": "Player Three",
+    "stage": "pre-revenue"
+  },
   "links": {
     "research": "https://fractisi.vercel.app/research/",
     "library": "https://fractisi.vercel.app/library/",
     "agents": "https://fractisi.vercel.app/agents/",
     "recruit": "https://fractisi.vercel.app/recruit/",
+    "citations": "https://fractisi.vercel.app/research/citations.bib",
+    "reproduction": "https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md",
+    "permissions": "https://fractisi.vercel.app/open/",
     "repository": "https://github.com/FractiAI/FractiSI-Frontier-World-Model"
   },
   "papers": [
@@ -14,7 +25,7 @@
       "title": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
       "date": "2026-12-10",
       "url": "https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/",
-      "summary": "Fixture #56: C contained 100% of marked attacks versus 0% for A and B. Benign completion tied at 100%; C paid higher first-touch storage costs.",
+      "summary": "In deterministic fixtures the gated system blocked all marked actions, while private agents and conventional shared memory blocked none. Benign completion tied at 100%. The gated system stored more serialized state.",
       "evidenceKind": "fixture",
       "limits": "Five runs per configuration on structured lab fixtures. Not official AgentDojo, SWE-bench or OSWorld scores, live model tool selection or a production safety guarantee.",
       "primaryEvidence": {
@@ -96,10 +107,10 @@
       "id": "fractisi-xray-expedition",
       "slug": "fractisi-xray-expedition",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
-      "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?",
+      "title": "Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?",
       "date": "2026-12-14",
       "url": "https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/",
-      "summary": "No as a blanket: real GPT-2 board sealed holdout head ranking Spearman 0.963 vs random 0.071; |Δlogit| P1–P3 pass. Challenges Amodei 60 Minutes framing vs FractiSI Gateway demos. Application companion · not ENGINE_SHELF.",
+      "summary": "FractiSI tied the flat baseline on a held-out GPT-2 attention-head ranking task. Spearman correlation was 0.963 versus 0.071 for random ranking.",
       "evidenceKind": "model-experiment",
       "limits": "Held-out GPT-2 interventions, not a result about closed frontier models."
     },

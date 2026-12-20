@@ -9,7 +9,10 @@
 - [Research overview](https://fractisi.vercel.app/research/)
 - [Paper library](https://fractisi.vercel.app/library/)
 - [Source repository](https://github.com/FractiAI/FractiSI-Frontier-World-Model)
-- [Founding CEO role](https://fractisi.vercel.app/recruit/)
+- [Reproduction guide](https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md)
+- [Paper citations (BibTeX)](https://fractisi.vercel.app/research/citations.bib)
+- [Access and reuse terms](https://fractisi.vercel.app/open/)
+- [Founding CEO role](https://fractisi.vercel.app/recruit/): Player Three is open. Pru Mendez (Player One) leads product and research. Daniel Ari Friedman (Player Two) leads integration and verification.
 
 ## Primary data
 

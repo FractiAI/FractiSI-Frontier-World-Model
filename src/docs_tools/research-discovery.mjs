@@ -27,9 +27,16 @@ export function researchIndex(site, entries, receipt) {
     return record;
   });
   return {
+    schemaVersion: 1,
+    project: 'FractiSI Frontier World Model',
+    description: 'Shared state, provenance and action authorization for multi-agent AI systems.',
+    foundingCEO: { status: 'open', role: 'Player Three', stage: 'pre-revenue' },
     links: {
       research: `${site}/research/`, library: `${site}/library/`,
       agents: `${site}/agents/`, recruit: `${site}/recruit/`,
+      citations: `${site}/research/citations.bib`,
+      reproduction: 'https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md',
+      permissions: `${site}/open/`,
       repository: 'https://github.com/FractiAI/FractiSI-Frontier-World-Model',
     },
     papers,
@@ -63,6 +70,19 @@ export function paperMetadata(paper) {
   ].join('\n  ');
 }
 
+// Use misc, not journal metadata: the library also publishes proposals and lab notes.
+function bibEntry({ slug, title, date, authorOrganization, url }) {
+  const literal = (value) => value.replace(/[&%$#_{}]/g, '\\$&');
+  return [
+    `@misc{fractisi-${slug},`,
+    `  title = {{${literal(title)}}},`,
+    authorOrganization && `  author = {{${literal(authorOrganization)}}},`,
+    `  year = {${date.slice(0, 4)}},`,
+    `  url = {${url}}`,
+    '}',
+  ].filter(Boolean).join('\n');
+}
+
 export function discoveryFiles(site, index, blog) {
   const { links, papers } = index;
   const indexUrl = `${site}/research/index.json`;
@@ -71,6 +91,7 @@ export function discoveryFiles(site, index, blog) {
     `${site}/`, links.research, links.library, links.agents, links.recruit, indexUrl,
     `${site}/open/`, `${site}/rhyming-vs-non-rhyming/`, `${site}/test-drive/`,
     `${site}/product/`, `${site}/product/pricing/`, `${site}/company/`,
+    `${site}/grand-story/`, `${site}/grand-story/player-two/`,
     ...papers.map((p) => p.url),
     `${site}/blog/`, `${site}/blog/frontier-world-model/`, ...blog.map((p) => `${site}/blog/${p.slug}/`),
   ];
@@ -82,6 +103,7 @@ export function discoveryFiles(site, index, blog) {
   });
   return {
     'research/index.json': `${JSON.stringify(index, null, 2)}\n`,
+    'research/citations.bib': `${papers.map(bibEntry).join('\n\n')}\n`,
     'sitemap.xml': `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`,
     'robots.txt': `User-agent: *\nAllow: /\nSitemap: ${site}/sitemap.xml\n`,
     'llms.txt': `# FractiSI Frontier World Model
@@ -95,7 +117,10 @@ export function discoveryFiles(site, index, blog) {
 - [Research overview](${links.research})
 - [Paper library](${links.library})
 - [Source repository](${links.repository})
-- [Founding CEO role](${links.recruit})
+- [Reproduction guide](${links.reproduction})
+- [Paper citations (BibTeX)](${links.citations})
+- [Access and reuse terms](${links.permissions})
+- [Founding CEO role](${links.recruit}): Player Three is open. Pru Mendez (Player One) leads product and research. Daniel Ari Friedman (Player Two) leads integration and verification.
 
 ## Primary data
 

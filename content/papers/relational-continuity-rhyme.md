@@ -183,7 +183,7 @@ Seed `20261120` locks paraphrases and octave transforms. Outputs: `data/summary.
 3. Diverse Redundancy / Inbreeding — `docs/SYNTHOBS_DIVERSE_REDUNDANCY_INBREEDING_EGS_2026-11.md` · https://www.ssvibelandiaquestfest24x365.com/whitepaper/diverse-redundancy-inbreeding
 4. Tiny Gateway · Rhyming Templates — `docs/SYNTHOBS_TINY_GATEWAY_RHYMING_TEMPLATES_EGS_2026-11.md` · https://www.ssvibelandiaquestfest24x365.com/whitepaper/tiny-gateway-rhyming-templates
 5. Suite README — `research/synthobs-relational-continuity-rhyme-expedition/README.md`
-6. FractiSI Multi-Agent kit — https://github.com/FractiAI/FractiSI-Multi-Agent
+6. FractiSI Multi-Agent kit — https://github.com/FractiAI/FractiSI-Frontier-World-Model
 
 ## Document control
 

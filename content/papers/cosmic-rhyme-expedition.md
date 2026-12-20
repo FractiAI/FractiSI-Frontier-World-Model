@@ -137,7 +137,7 @@ Bridge: NVIDIA Goldilocks / E9–E12 · FractiSI Test Drive relational/collab la
 3. Verga, M. — OpenNGC catalog (deep-sky objects). https://github.com/mattiaverga/OpenNGC  
 4. Hinshaw et al. / LAMBDA — WMAP nine-year TT power spectrum data product. https://lambda.gsfc.nasa.gov/  
 5. FractiAI — NVIDIA Goldilocks Awareness Expedition (E9–E12 folding rhyme). `docs/SYNTHOBS_NVIDIA_GOLDILOCKS_AWARENESS_EXPEDITION_2026-11.md`  
-6. FractiAI — FractiSI Multi-Agent Cosmic Rhyme mirror. https://github.com/FractiAI/FractiSI-Multi-Agent  
+6. FractiAI — FractiSI Multi-Agent Cosmic Rhyme mirror. https://github.com/FractiAI/FractiSI-Frontier-World-Model
 
 ## Fair Exchange
 

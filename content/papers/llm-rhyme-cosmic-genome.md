@@ -234,7 +234,7 @@ Bridge: NVIDIA Goldilocks E9–E11 · Cosmic Rhyme C5 split · Tiny Reality Gene
 8. FractiAI — NVIDIA Goldilocks Awareness Expedition (E9–E11 folding / language packs). `docs/SYNTHOBS_NVIDIA_GOLDILOCKS_AWARENESS_EXPEDITION_2026-11.md`  
 9. FractiAI — Cosmic Rhyme Expedition (C1–C4). `docs/SYNTHOBS_COSMIC_RHYME_EXPEDITION_EGS_2026-11.md`  
 10. FractiAI — Tiny Reality Generation Model genetic panels (fixture provenance). `research/synthobs-tiny-reality-generation-model/data/molecular/genetic/`  
-11. FractiAI — FractiSI Multi-Agent LLM Rhyme mirror. https://github.com/FractiAI/FractiSI-Multi-Agent  
+11. FractiAI — FractiSI Multi-Agent LLM Rhyme mirror. https://github.com/FractiAI/FractiSI-Frontier-World-Model
 
 ## Fair Exchange
 
