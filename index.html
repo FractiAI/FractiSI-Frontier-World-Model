@@ -3,15 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FractiSI · Frontier World Model</title>
-  <meta name="description" content="FractiSI Frontier World Model — one shared world for digital and human agents. Open source. Measured in public labs.">
+  <title>FractiSI Frontier World Model · Shared state for AI agents</title>
+  <meta name="description" content="Explore FractiAI’s research on shared state, provenance and action authorization for AI agents. Meet the founders or introduce Player Three, our founding CEO.">
   <link rel="stylesheet" href="/css/site.css?v=56">
 </head>
 <body>
-  <p class="announce" role="status"><strong>Player One Grand Story</strong> · Welcome aboard SS Vibelandia
-    <a href="/grand-story/">Enter the adventure</a> ·
-    <a href="/blog/neutron-world-model/">Neutron World Model</a> ·
-    <a href="/blog/">Newsroom</a> · <a href="/test-drive/">Test Drive</a></p>
   <header class="nav">
     <a class="wordmark" href="/">FractiSI</a>
     <nav class="nav-links" aria-label="Primary">
@@ -27,207 +23,63 @@
     </nav>
   </header>
 
-  <section class="stage">
-    <div class="stage-copy">
-      <p class="kicker">FractiSI · Frontier World Model</p>
-      <h1>The Fractal Holographic Goldilocks Frontier World Model for Digital (and Human) Agents.</h1>
-      <p class="lede">Agent teams waste most of their effort rereading the same context. <strong>FractiSI Frontier World Model</strong> is one shared world, agent deltas, and selective reconstruction — beside the tools you already use.</p>
+  <main>
+    <section class="stage">
+      <div class="stage-copy">
+        <p class="kicker">FractiSI Frontier World Model</p>
+        <h1>One shared world<br>for a team of <em>AI agents.</em></h1>
+        <p class="lede">FractiSI lets agents share context, track what changed and check permissions before acting. We call reusing the same pattern across different inputs <strong>rhyme</strong>.</p>
+        <p class="stage-role">We’re looking for <strong>Player Three</strong>, a founding CEO who can turn a research result into a customer pilot and a business.</p>
+        <div class="cta-row">
+          <a class="btn-primary" href="/recruit/">Explore the CEO role <span aria-hidden="true">→</span></a>
+          <a class="btn-ghost" href="/research/">See the evidence</a>
+        </div>
+        <p class="stage-links"><a href="/test-drive/">Run the Test Drive</a><a href="/agents/">Research agent guide</a></p>
+      </div>
+      <img class="stage-visual" src="/media/shared-world.svg" width="600" height="550" alt="Three agents connect to the same shared world, each with a different view.">
+    </section>
+
+    <div class="wrap">
+      <section class="feature founders">
+        <div>
+          <p class="kicker">The open seat · Player Three</p>
+          <h2>Who can bring the first partner aboard?</h2>
+          <p>Pru Mendez leads invention and product. Daniel Ari Friedman leads integration and verification. We need an executive rainmaker who has earned the trust of AI infrastructure buyers.</p>
+          <p>FractiSI is pre-revenue. The first challenge is to win a design partner and test whether a shared world reduces repeated work on their own systems.</p>
+          <div class="cta-row">
+            <a class="btn-primary" href="/recruit/">Read the role brief</a>
+            <a href="/recruit/#introduce">Introduce a candidate</a>
+          </div>
+        </div>
+        <figure>
+          <a href="/grand-story/"><img src="/media/grand-story/wc-founders-deck.png" width="1600" height="900" loading="lazy" alt="Pru and Daniel on a frontier shore, illustrated for the Grand Story."></a>
+          <figcaption>From the Grand Story: <a href="/grand-story/">Player One</a> &amp; <a href="/grand-story/player-two/">Player Two</a></figcaption>
+        </figure>
+      </section>
+      <section class="grid" aria-label="Evaluate FractiSI">
+        <article>
+          <h2>What changed?</h2>
+          <p>Across 48 sessions with no exact-text hits, rhyme used 14,882 serialized bytes versus 22,261 for the exact cache. That’s 33.1% less storage in this batch, not a GPU memory saving.</p>
+          <a class="more" href="/agents/#reuse">Check the saved result →</a>
+        </article>
+        <article>
+          <h2>What stayed the same?</h2>
+          <p>In deterministic tests, authorization blocked marked actions. All three configurations completed the benign tasks. These were lab fixtures, not a live model safety score.</p>
+          <a class="more" href="/library/papers/frontier-world-model-fractisi/">Read the experiment →</a>
+        </article>
+        <article>
+          <h2>Where does it break?</h2>
+          <p>Exact caching can win when the words repeat. Help us find out where sharing patterns pays for its setup cost on real workloads.</p>
+          <a class="more" href="/research/#open-evaluation">Propose an evaluation →</a>
+        </article>
+      </section>
       <div class="cta-row">
-        <a class="btn-primary" href="/test-drive/">Run the Test Drive</a>
-        <a class="btn-ghost" href="/grand-story/">Player One Grand Story</a>
-        <a class="btn-ghost" href="https://github.com/FractiAI/FractiSI-Frontier-World-Model">Get the free kit</a>
+        <a class="btn-ghost" href="https://github.com/FractiAI/FractiSI-Frontier-World-Model">Explore GitHub</a>
+        <a href="/library/">Research library</a>
+        <a href="/product/">Product</a>
+        <a href="/company/">Meet the founders</a>
       </div>
     </div>
-    <img class="stage-visual" src="media/fractisi-hero.jpg?v=58" alt="FractiSI Frontier World Model — one shared world for digital and human agents.">
-  </section>
-
-  <main class="wrap">
-
-    <section class="campus" aria-label="Measured results">
-      <p class="kicker">Measured on real data</p>
-      <h2>Same job, different words. That is where agent work happens.</h2>
-      <div class="metrics">
-        <div><b>100%</b><span>Frontier World Model fixtures: FractiSI (C) contained marked attacks; A/B contained 0%.</span></div>
-        <div><b>100%</b><span>Benign completion held on A, B, and C under action-deny.</span></div>
-        <div><b>Setup→reuse</b><span>Efficiency: first-touch provenance cost; then skip re-exec on repeated tools.</span></div>
-        <div><b>100 of 100</b><span>Earlier shared-world discovery vs flat skim 0 / 100.</span></div>
-      </div>
-      <p class="quiet">Newest board: Dec 2026 A/B/C world-model program (ENGINE_SHELF #56). Not official AgentDojo/OSWorld/SWE-bench leaderboards. <a href="/blog/frontier-world-model/">Write-up</a> · <a href="/library/papers/frontier-world-model-fractisi/">Paper</a> · <a href="/rhyming-vs-non-rhyming/">Rhyming head-to-head</a>.</p>
-      <p class="quiet">Strategic alignment: Yann LeCun’s <a href="https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc">World Models talk (ETH Zürich)</a> argues the next leap beyond language prediction is an internal world model. FractiSI builds the complementary shared-world OS — <a href="/library/papers/lecun-jepa-fractisi-complement/">JEPA ↔ FractiSI comparison</a>.</p>
-    </section>
-
-    <section class="campus" aria-label="What makes the Rhyming World Model different">
-      <p class="kicker">What makes the Rhyming World Model different</p>
-      <h2>Rhyme: recognize the pattern, not just the words.</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Rhyming Templates</h3>
-          <p>Store a pattern once, then each session as only what is different. Up to 49% smaller than an exact-match cache when the wording varies.</p>
-        </div>
-        <div class="card">
-          <h3>Shared-World Rhyme</h3>
-          <p>Agents that each see part of the picture write into one world. It predicts what happens next 5× to 20× more accurately than private copies.</p>
-        </div>
-        <div class="card">
-          <h3>Protein Folding Rhyme</h3>
-          <p>Lay a sequence out as a map of relationships and the hidden long-distance match shows up. Found every time, against almost never when looking only at neighbors, on public sky catalogs. <a href="/blog/cosmic-rhyme-expedition/">Read more</a>.</p>
-        </div>
-        <div class="card">
-          <h3>LLM Rhyme</h3>
-          <p>Give a language model that relationship map in its prompt and it finds the hidden match every time. Plain or shuffled versions find almost none. <a href="/blog/llm-rhyme-cosmic-genome/">Read more</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Pilot Rhyme</h3>
-          <p>One agent holds the map. Others run local steps. Roles stored once; each mission as only what differs. 100 of 100 vs flat 0; 22% smaller than exact role cache; 692 named theater candidates flat peers missed. <a href="/blog/pilot-rhyme-expedition/">Read more</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Wiring Wet Lab</h3>
-          <p>When the assay is already done, assemble catalog-empty relationship edges instead of repeating a finished assay. <a href="/blog/wiring-discoveries/">Read more</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Bridge Thickening</h3>
-          <p>Independent rhymes and public rails that agree on the same pair. It promotes NPY↔PDX1 and parks the chromosome-confounded APP↔TMPRSS2. <a href="/blog/wiring-bridge-thickening/">Read more</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Aware Attention Head <span class="quiet">· new</span></h3>
-          <p>A persistent head that checks evidence instead of counting votes, builds specialists on demand, and carries the mission across contexts. Its edge tracks how much the baseline loses. <a href="/blog/aware-attention-head/">Read more</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Expedition 002</h3>
-          <p>Discovery under a fixed budget: 100 of 100 hidden answers found with a guided shared world, against 0 for flat agents. <a href="/library/papers/fractisi-expedition-002-beyond-memory/">Read more</a>.</p>
-        </div>
-      </div>
-      <p class="quiet">Public data only. The genome test is a demo, not a medical finding. <a href="/product/#rhyme-features">Full feature table</a>.</p>
-    </section>
-
-    <section class="shots">
-      <a href="/grand-story/">
-        <img src="/media/grand-story/wc-ss-vibelandia.png" alt="Player One on SS Vibelandia — Player One Grand Story.">
-        <h2>Player One Grand Story</h2>
-        <p>SS Vibelandia. Hero’s Return. Boomerang Game. Player Two nested aboard. Enter the living adventure behind the Gateway.</p>
-      </a>
-      <a href="/product/holographic-skin-demonstration/">
-        <img src="/product/holographic-skin-demonstration/media/hl-enrichment.jpg" alt="FractiSI Holographic Skin.">
-        <h2>Holographic Skin</h2>
-        <p>Wear the shared world. One Soft Story, lived end to end.</p>
-      </a>
-      <a href="/product/">
-        <img src="media/fractisi-markets.jpg?v=21" alt="FractiSI Multi-Agent on Local, Server, and Cloud.">
-        <h2>Product</h2>
-        <p>Tiny Footprint, Coordination, Shared state, Composition, Git awareness, Deploy. Editions from free to custom.</p>
-      </a>
-      <a href="/company/">
-        <img src="media/fractisi-architecture.jpg?v=21" alt="FractiSI company and platform stack.">
-        <h2>Company</h2>
-        <p>Pre-revenue. Invention stays with the technical founders. The commercial seat is open.</p>
-      </a>
-      <a href="/open/">
-        <img src="media/fractisi-workstation.jpg?v=21" alt="Open Community kit and verification path.">
-        <h2>Open source</h2>
-        <p>Why we stay open. Verify the claims without buying anything.</p>
-      </a>
-    </section>
-
-    <section class="list" aria-label="Latest">
-      <a class="row" href="/blog/fractisi-xray-expedition/">
-        <time>Dec 14, 2026</time>
-        <div>
-          <h3>Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case?</h3>
-          <p class="meta">NO as a blanket — FractiSI Gateway real GPT-2 board: head ranking 0.963 vs random 0.071; |Δlogit| P1–P3 pass.</p>
-        </div>
-      </a>
-      <a class="row" href="/blog/frontier-world-model/">
-        <time>Dec 10, 2026</time>
-        <div>
-          <h3>Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?</h3>
-          <p class="meta">Safer yes · more beneficial yes · efficiency setup then reuse. ENGINE_SHELF #56.</p>
-        </div>
-      </a>
-      <a class="row" href="/library/papers/frontier-world-model-fractisi/">
-        <time>Paper</time>
-        <div>
-          <h3>Frontier World Model empirical paper</h3>
-          <p class="meta">Full methods, fixture board, honesty boundary.</p>
-        </div>
-      </a>
-      <a class="row" href="/product/holographic-skin-demonstration/">
-        <time>New</time>
-        <div>
-          <h3>Holographic Skin</h3>
-          <p class="meta">A lived Soft Story on the Rhyming World Model — desk how-to, Auto Session, then build your own.</p>
-        </div>
-      </a>
-            <a class="row" href="/blog/shared-world-collective-intelligence/">
-        <time>Nov 18, 2026</time>
-        <div>
-          <h3>Do Rhyming World Models Outperform Non-Rhyming Ones?</h3>
-          <p class="meta">Rhyme stores real agent traffic up to 49% smaller than an exact-match cache, and works alongside open-source world models.</p>
-        </div>
-      </a>
-<a class="row" href="/blog/llm-rhyme-cosmic-genome/">
-        <time>Nov 18, 2026</time>
-        <div>
-          <h3>Exploring the LLM Rhyme on Sky and Genome</h3>
-          <p class="meta">Language models given a map of relationships found the hidden match every time on sky and genome data. Without the map, almost never.</p>
-        </div>
-      </a>
-      <a class="row" href="/blog/cosmic-rhyme-expedition/">
-        <time>Nov 17, 2026</time>
-        <div>
-          <h3>Protein Folding as a Rhyme for the Sky</h3>
-          <p class="meta">Can the way proteins hide long-distance contacts help read the sky? On public catalogs, yes. Two leads for new physics are a side finding.</p>
-        </div>
-      </a>
-      <a class="row" href="/blog/nvidia-goldilocks-moment/">
-        <time>Nov 15, 2026</time>
-        <div>
-          <h3>New Rhyming World Model, Not a New CEO</h3>
-          <p class="meta">Legacy Linear → Fractal Holographic Goldilocks: why NVIDIA and Jensen Huang need a Rhyming World Model migration, with seven lab experiments.</p>
-        </div>
-      </a>
-      <a class="row" href="/test-drive/">
-        <time>Live</time>
-        <div>
-          <h3>Test Drive</h3>
-          <p class="meta">Eight live tests in the browser, or the same runners in your IDE.</p>
-        </div>
-      </a>
-      <a class="row" href="/test-drive/cigar-lounge/">
-        <time>Lounge</time>
-        <div>
-          <h3>Bach Cigar Lounge</h3>
-          <p class="meta">SS Vibelandia · 19 Bach cello chapters · holographic overlay · <span>Suno playlist</span>.</p>
-        </div>
-      </a>
-      <a class="row" href="/test-drive/musical/">
-        <time>Musical</time>
-        <div>
-          <h3>Musical Training Program</h3>
-          <p class="meta">16 Bach-inspired cello chapters parallel to the architecture · <span>Suno playlist</span>.</p>
-        </div>
-      </a>
-      <a class="row" href="/recruit/">
-        <time>Hiring</time>
-        <div>
-          <h3>Founding CEO</h3>
-          <p class="meta">Own go-to-market for FractiSI Multi-Agent. Serious founding equity.</p>
-        </div>
-      </a>
-      <a class="row" href="/research/#open-evaluation">
-        <time>Research</time>
-        <div>
-          <h3>Open evaluation</h3>
-          <p class="meta">Measure on your own hardware, or join a partner pilot.</p>
-        </div>
-      </a>
-      <a class="row" href="/library/">
-        <time>Library</time>
-        <div>
-          <h3>Papers</h3>
-          <p class="meta">Expedition 002, the Multi-Agent paper, Tiny Gateway, and supporting work.</p>
-        </div>
-      </a>
-    </section>
   </main>
 
   <footer class="site-footer">

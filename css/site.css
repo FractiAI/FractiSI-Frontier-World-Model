@@ -157,32 +157,34 @@ h2, h3 { font-family: var(--sans); text-wrap: balance; }
 /* ——— Stage (home hero) ——— */
 .stage {
   display: grid;
-  grid-template-columns: minmax(20rem, 0.95fr) 1.15fr;
-  min-height: min(44rem, calc(100vh - 6rem));
-  background: var(--night);
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  padding: clamp(3rem, 5vw, 5rem) max(5vw, (100vw - 75rem) / 2);
+  background: #09241e;
   color: var(--on-night);
-  border-bottom: 1px solid var(--night-line);
 }
 .stage-copy {
-  padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 4vw, 3.5rem);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  max-width: 37rem;
+  padding-right: 1rem;
 }
-.stage-copy .kicker { color: #7fd1b0; }
-.stage-copy h1 { font-size: clamp(2.6rem, 4.8vw, 4.3rem); color: #fff; }
-.stage-copy .lede { color: var(--on-night-muted); }
-.stage-copy .quiet { color: var(--on-night-muted); }
-.stage-copy a { color: var(--on-night); }
-.stage-visual {
-  width: 100%;
-  height: 100%;
-  min-height: 520px;
-  object-fit: cover;
-  object-position: left center;
-  background: #0b1220;
-  display: block;
+.stage-copy .kicker { color: #a2e6c8; letter-spacing: .14em; }
+.stage-copy h1 {
+  font: 500 clamp(2.9rem, 5.25vw, 4.65rem)/1.03 var(--serif);
+  letter-spacing: -.045em;
+  text-wrap: initial;
 }
+.stage-copy em { color: #f6cb80; white-space: nowrap; }
+.stage-copy .lede, .stage-role { font-size: clamp(1rem, 1.4vw, 1.17rem); line-height: 1.55; color: #c9ded7; max-width: 32rem; }
+.stage-copy strong { color: #fff; }
+.stage-links { display: flex; gap: .65rem 1.4rem; flex-wrap: wrap; margin: 1.4rem 0 0; font-size: .92rem; }
+.stage-links a { color: #b7e7d3; text-decoration-color: #5f9483; }
+.stage-visual { width: 100%; }
+.stage :focus-visible, .invite :focus-visible, .site-footer :focus-visible { outline-color: #f6cb80; }
+.feature.founders { padding-block: clamp(2.5rem, 5vw, 5rem); gap: clamp(1.5rem, 4vw, 4rem); }
+.founders h2 { line-height: 1.15; font-size: clamp(1.8rem, 3vw, 2.45rem); }
+.founders figure { margin: 0; }
+.founders figcaption { margin-top: .5rem; color: var(--muted); font-size: .88rem; }
+html { scroll-padding-top: 5rem; }
 
 .cta-row, .actions {
   display: flex;
@@ -207,7 +209,8 @@ h2, h3 { font-family: var(--sans); text-wrap: balance; }
   transition: transform 0.12s ease, background 0.12s ease;
 }
 .btn-primary:hover { background: #24312c; transform: translateY(-1px); }
-.stage .btn-primary, .band-dark .btn-primary { background: #fff; color: var(--ink); }
+.stage .btn-primary { background: #f6cb80; color: #09241e; }
+.band-dark .btn-primary { background: #fff; color: var(--ink); }
 .stage .btn-primary:hover, .band-dark .btn-primary:hover { background: #e8ece9; }
 .btn-ghost, a.btn-ghost {
   display: inline-flex;
@@ -222,7 +225,7 @@ h2, h3 { font-family: var(--sans); text-wrap: balance; }
   transition: border-color 0.12s ease, background 0.12s ease;
 }
 .btn-ghost:hover { border-color: var(--ink); background: var(--paper); }
-.stage .btn-ghost, .band-dark .btn-ghost { border-color: var(--night-line); color: var(--on-night); }
+.stage .btn-ghost, .band-dark .btn-ghost { border-color: #65867d; color: var(--on-night); }
 .stage .btn-ghost:hover, .band-dark .btn-ghost:hover { border-color: rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.05); }
 
 /* ——— Feature rows, cards, lists ——— */
@@ -382,7 +385,8 @@ pre {
 .invite .kicker, .band-dark .kicker { color: #7fd1b0; }
 .invite h1, .invite h2, .band-dark h1, .band-dark h2 { color: inherit; }
 .invite .lede, .band-dark .lede { color: var(--on-night-muted); }
-.invite-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4rem; margin-top: 1.8rem; }
+.invite-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.4rem; margin-top: 1.8rem; }
+.invite-grid > div { min-width: 0; }
 .invite a.solid, .invite button {
   display: inline-block;
   margin-top: 0.9rem;
@@ -412,6 +416,7 @@ pre {
 
 /* ——— Campus / numbered lists ——— */
 .campus { padding: 3.2rem 0 0.5rem; }
+.wrap.campus { padding-inline: clamp(1rem, 3vw, 2rem); }
 .campus h1 { max-width: 18ch; }
 .campus > h2 { font-weight: 620; font-size: 1.5rem; letter-spacing: -0.03em; margin: 1.6rem 0 0.4rem; }
 .campus-list { margin: 1.6rem 0 0.4rem; border-top: 1px solid var(--line); }
@@ -661,22 +666,26 @@ pre {
 
 main + .site-footer { margin-top: 3rem; }
 
-/* ——— Home hero: show the whole image ——— */
-.stage-visual { object-fit: contain; object-position: center; background: #010a19; padding: 0; }
-
 /* ——— Responsive ——— */
 @media (max-width: 800px) {
   html, body { width: 100%; max-width: 100%; }
-  .nav { flex-direction: column; justify-content: center; gap: 0.7rem; }
-  .nav-links { justify-content: center; width: 100%; }
+  .nav { position: static; flex-direction: column; justify-content: center; gap: 0.7rem; }
+  .nav-links { justify-content: center; width: 100%; gap: .55rem 1rem; }
+  html { scroll-padding-top: 1rem; }
   .feature, .grid, .metrics, .stage, .shots, .invite-grid, .places { grid-template-columns: 1fr; }
   .list a.row { grid-template-columns: 1fr; gap: 0.15rem; }
   .index-list a.row { grid-template-columns: 1fr; gap: 0.3rem; }
   .row-tag { order: -1; }
   .list a.row::after { display: none; }
-  .stage { min-height: 0; }
-  .stage-visual { order: -1; min-height: 0; height: auto; object-fit: contain; object-position: center top; }
-  .stage-copy { padding: 1.5rem 1.1rem 2.4rem; }
+  .stage { padding: 2.3rem 1.25rem 1.4rem; }
+  .stage-visual { max-width: 25rem; margin: 1.8rem auto 0; }
+  .stage-copy { padding: 0; margin: 0 auto; }
+  .stage-copy h1 { font-size: clamp(2.15rem, 9.4vw, 3.6rem); }
+  .stage .cta-row { gap: .75rem; }
+  .stage .cta-row a { justify-content: center; }
+  .campus-list article { grid-template-columns: 1fr; }
+  .page, .campus-list { overflow-wrap: anywhere; }
+  .foot-grid { gap: 1.25rem; overflow-wrap: anywhere; }
   .shots img { height: auto; max-height: 16rem; }
   .place img { height: 14rem; }
   .plan-strip, .diff-board { max-width: 100%; overflow-x: auto; }
@@ -686,7 +695,7 @@ main + .site-footer { margin-top: 3rem; }
 
 
 /* ——— Fractal Goldilocks Channel / FGC (executive briefs + dashboard + ticker) ——— */
-body {
+body:has(.news-ticker) {
   padding-bottom: 3.15rem;
 }
 .newsroom {

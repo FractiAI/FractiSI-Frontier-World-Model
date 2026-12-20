@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 550" fill="none">
+  <title>Three perspectives on one shared world</title>
+  <defs>
+    <radialGradient id="water" cx=".35" cy=".25" r=".8">
+      <stop stop-color="#317161"/><stop offset=".7" stop-color="#104236"/><stop offset="1" stop-color="#072520"/>
+    </radialGradient>
+    <pattern id="stars" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".85" fill="#95d3b8" opacity=".35"/>
+    </pattern>
+    <g id="meridians" stroke="#a2e6c8" stroke-width=".85">
+      <ellipse rx="153" ry="20"/><ellipse rx="153" ry="40"/>
+      <ellipse rx="153" ry="59"/><ellipse rx="153" ry="77"/>
+      <ellipse rx="153" ry="93"/><ellipse rx="153" ry="108"/>
+      <ellipse rx="153" ry="121"/><ellipse rx="153" ry="133"/>
+      <ellipse rx="153" ry="141"/><ellipse rx="153" ry="148"/>
+      <ellipse rx="153" ry="152"/><path d="M-153 0H153"/>
+    </g>
+    <g id="pin">
+      <circle r="18" fill="#09241e" stroke="#f6cb80"/>
+      <circle r="11" fill="#f6cb80"/>
+      <circle r="3" fill="#09241e"/>
+    </g>
+    <g id="tick" stroke="#79b7a1"><path d="M0 -235v14M0 235v-14"/></g>
+  </defs>
+  <g transform="translate(300 270)">
+    <circle r="253" fill="url(#stars)"/>
+    <g stroke="#84cab5" stroke-width=".8">
+      <circle r="228" stroke-dasharray="1 6" stroke-width="4"/>
+      <circle r="198" opacity=".35"/><circle r="170" opacity=".55" stroke-dasharray="3 6"/>
+      <path d="M-255 0H255M0 -255V255" opacity=".35"/>
+      <use href="#tick"/><use href="#tick" transform="rotate(45)"/>
+      <use href="#tick" transform="rotate(90)"/><use href="#tick" transform="rotate(135)"/>
+    </g>
+    <g stroke="#f6cb80" stroke-width="1.4">
+      <ellipse rx="272" ry="83" transform="rotate(-24)"/>
+      <ellipse rx="260" ry="92" transform="rotate(37)" opacity=".7"/>
+      <ellipse rx="243" ry="110" transform="rotate(97)" opacity=".45"/>
+    </g>
+    <circle r="153" fill="url(#water)" stroke="#b0efcd"/>
+    <g transform="rotate(-24)">
+      <use href="#meridians" opacity=".76"/>
+      <use href="#meridians" opacity=".58" transform="rotate(90)"/>
+      <path d="M-272 0a272 83 0 0 0 544 0" stroke="#f6cb80" stroke-width="2"/>
+    </g>
+    <path d="M-260 0a260 92 0 0 0 520 0" transform="rotate(37)" stroke="#f6cb80" stroke-width="1.5"/>
+    <path d="M-243 0a243 110 0 0 0 486 0" transform="rotate(97)" stroke="#f6cb80" stroke-width="1.2"/>
+    <use href="#pin" x="-208" y="-156"/><use href="#pin" x="248" y="-111"/><use href="#pin" x="-30" y="241"/>
+    <g fill="#c6efdb" font-family="monospace" font-size="13" letter-spacing="2">
+      <text x="-246" y="-188">AGENT A</text><text x="204" y="-143">AGENT B</text><text x="5" y="246">AGENT C</text>
+    </g>
+  </g>
+</svg>

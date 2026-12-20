@@ -68,9 +68,9 @@
           <p>Three rounds instead of six, and 85% fewer operations, on the same search.</p>
         </div>
         <div class="diff-stat">
-          <span class="label">Agents per machine</span>
+          <span class="label">Modeled density vs full copies</span>
           <span class="num">36× to 62×</span>
-          <p>The shared world is stored once. Each agent adds only its difference.</p>
+          <p>A storage-based estimate, not a measured count of agents running on a server.</p>
         </div>
         <div class="diff-stat">
           <span class="label">Beyond compression</span>
@@ -84,13 +84,13 @@
         </div>
         <div class="diff-stat">
           <span class="label">Shared vs private copies</span>
-          <span class="num">5× to 20× more accurate</span>
-          <p>Same model, four agents that each see one piece. One shared world predicts what happens next far better than private copies.</p>
+          <span class="num">5.7× to 20× lower error</span>
+          <p>Next-state mean squared error in partial-observation CartPole runs. Four agents each saw one dimension. This is not a general accuracy multiplier.</p>
         </div>
         <div class="diff-stat">
-          <span class="label">Tiny Gateway</span>
-          <span class="num">84.5% · 81.4%</span>
-          <p>Less data held and less GPU memory allocated by the Tiny Footprint core.</p>
+          <span class="label">Tiny Footprint · serialized size</span>
+          <span class="num">84.5% fewer bytes</span>
+          <p>Byte-weighted across the deterministic workloads, including selective reconstruction. This is not GPU or DRAM usage. <a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/docs/benchmarks/RESULTS.md">Compare with measured heap.</a></p>
         </div>
         <p class="foot">Reproduce the runs in the <a href="/library/">library</a>: <a href="/library/papers/frontier-world-model-fractisi/">Frontier World Model</a>, <a href="/library/papers/l4-superintelligence-gateway-mvp/">L4 Gateway MVP</a>, <a href="/library/papers/tiny-gateway-rhyming-templates/">Tiny Gateway</a>, and the <a href="/research/#open-evaluation">evaluation program</a>.</p>
       </div>

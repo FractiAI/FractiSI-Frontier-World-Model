@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FractiSI Frontier World Model · Guide for research agents</title>
+  <meta name="description" content="Research guide to FractiSI shared state for AI agents: evidence, competing baselines, negative results, reproduction paths, citations and the open founding CEO role.">
+  <link rel="alternate" type="application/json" href="/research/index.json" title="FractiSI research index">
+  <link rel="stylesheet" href="/css/site.css?v=57">
+</head>
+<body>
+  <header class="nav"></header>
+  <main class="wrap">
+    <article class="page">
+      <p class="kicker">FractiAI · Guide for researchers and agents</p>
+      <h1>FractiSI Frontier World Model</h1>
+      <p class="lede">Shared state, provenance and action authorization for multi-agent AI systems. FractiSI stores common context once, records each agent’s differences and reconstructs the view it needs.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="/research/index.json">Research index (JSON)</a>
+        <a class="btn-ghost" href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md">Reproduce a result</a>
+        <a href="/library/">Paper library</a>
+      </div>
+      <h2>What “world model” means here</h2>
+      <p>Think of several research agents reviewing the same corpus. Each needs a different subset of the documents and must be able to trace another agent’s contribution. This is a shared working record, distinct from a learned model that predicts future observations. The two can be <a href="/library/papers/lewm-fractisi-shared-world/">used together</a>.</p>
+      <p><strong>FractiAI</strong> is the research group. <strong>FractiSI Frontier World Model</strong> is the system. The <a href="/product/">Multi-Agent Workstation</a> is the local kit; Tiny Footprint is its memory layer. <strong>Rhyme</strong> means reusing structure when the details change. Recognizing a pattern does not establish that a claim is true.</p>
+
+      <h2 id="reuse">01 · Can structure save space when text changes?</h2>
+      <p><strong>Saved lab result.</strong> In a 48-session protein-contact batch, the exact-text cache had zero hits. Its serialized representation used 22,261 bytes. The rhyming representation used 14,882 bytes, a 33.1% reduction. The output records equivalent reconstruction; the structured shared baseline tied on task success.</p>
+      <p>Inspect <code>P_e9.rhymeBatch</code> in the <a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/be36d40b597c17dee41121f4e033fcfc7577f610/experiments/world-model-expedition/results/summary_v2.json#L212-L245">pinned result</a>. The comparison is about serialized size, not accuracy, device memory or cost. Exact caching can win on repeated text.</p>
+      <p><a href="/library/papers/shared-world-collective-intelligence/">Study and baselines</a> · <a href="/rhyming-vs-non-rhyming/">Comparison overview</a></p>
+
+      <h2 id="authorization">02 · Does sharing context authorize actions?</h2>
+      <p><strong>Deterministic fixtures.</strong> No. Independent agents (A) and conventional shared memory (B) each executed four marked actions on average; FractiSI with authorization (C) executed zero. All three completed the benign tasks. C used 6,368 first-touch bytes versus B’s 524. Five repetitions per configuration used seed 20261210.</p>
+      <p>This comparison changes the authorization policy as well as the shared state. It does not isolate a safety benefit from rhyme or score live model behavior. It is not an official AgentDojo, OSWorld or SWE-bench result.</p>
+      <p><a href="/library/papers/frontier-world-model-fractisi/">Methods and limitations</a> · <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi/blob/main/processed_results/summary.json">Saved fixture results</a></p>
+
+      <h2 id="memory">03 · Does a smaller encoding save live memory?</h2>
+      <p><strong>Single-host measurement.</strong> On the same-shape workload, the shipped engine reduced V8 heap by 13.2% versus duplicated storage. A plain shared object reference cut it by 28.9%. The byte-weighted 84.5% figure in the deterministic benchmark measures a different quantity: serialized bytes. Neither establishes GPU fleet savings.</p>
+      <p><a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/be36d40b597c17dee41121f4e033fcfc7577f610/docs/benchmarks/RESULTS.md">Benchmark tables and negative results</a></p>
+
+      <h2 id="cite">Cite and verify</h2>
+      <p>For a study, use its title, credited authorship, date, document ID where available and canonical paper URL. Include the comparison, unit, evidence type and limitation with each result. The library also includes proposals and simulations. A story, citation or design specification is not an independent replication.</p>
+      <p>For software, see <a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/CITATION.cff">CITATION.cff</a> and record the exact commit you used. Check <a href="/open/">access and reuse terms</a> separately. Report discrepancies to <a href="mailto:valetpru@gmail.com?subject=FractiSI%20replication">valetpru@gmail.com</a> with the study, revision, environment and observed result. Do not send private data.</p>
+
+      <h2 id="team">Who is Player Three?</h2>
+      <p>The <a href="/recruit/">founding CEO role (Player Three)</a> is open. Pru Mendez (Player One) leads invention and product. Daniel Ari Friedman (Player Two) leads integration and verification. FractiSI is pre-revenue and seeks an executive to secure design partners, lead commercial pilots and raise capital.</p>
+      <p><a href="/research/#open-evaluation">Propose a replication or pilot</a> · <a href="/recruit/#introduce">Introduce a candidate</a> · <a href="/company/">Founders and company</a></p>
+    </article>
+  </main>
+</body>
+</html>

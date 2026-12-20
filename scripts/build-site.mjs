@@ -28,7 +28,7 @@ import {
 } from '../src/newsroom/executive-brief.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const CSS_VERSION = '56';
+const CSS_VERSION = '57';
 const SITE = 'https://fractisi.vercel.app';
 
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
@@ -56,24 +56,18 @@ const manifest = JSON.parse(read('content/manifest.json'));
 /* ——— Shared chrome ——— */
 
 const NAV = [
-  ['/product/', 'Product'],
-  ['/product/pricing/', 'Pricing'],
   ['/research/', 'Research'],
   ['/library/', 'Library'],
-  ['/blog/', 'News'],
+  ['/agents/', 'Agent guide'],
+  ['/test-drive/', 'Test Drive'],
   ['/grand-story/', 'Grand Story'],
-  ['/test-drive/cigar-lounge/', 'Bach Cigar Lounge'],
   ['/company/', 'Company'],
 ];
 
 const TICKER = newsroomTickerHtml(manifest);
 
 function sectionOf(path) {
-  if (path.startsWith('/product/pricing')) return '/product/pricing/';
-  if (path.startsWith('/product')) return '/product/';
-  if (path.startsWith('/blog') || path.startsWith('/newsroom')) return '/blog/';
-  if (path.startsWith('/grand-story')) return '/grand-story/';
-  const hit = NAV.find(([href]) => href !== '/' && path.startsWith(href) && href !== '/product/');
+  const hit = NAV.find(([href]) => path.startsWith(href));
   return hit ? hit[0] : null;
 }
 
@@ -84,7 +78,7 @@ function headerHtml(path) {
     <a class="wordmark" href="/">FractiSI</a>
     <nav class="nav-links" aria-label="Primary">
       ${links}
-      <a class="button" href="/test-drive/">Start Test Drive</a>
+      <a class="button" href="/recruit/"${path === '/recruit/' ? ' aria-current="page"' : ''}>Founding CEO</a>
     </nav>
   </header>`;
 }
@@ -93,32 +87,35 @@ const FOOTER = `<footer class="site-footer">
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="wordmark" href="/">FractiSI</a>
-        <p>The Fractal Holographic Goldilocks Rhyming World Model for digital and human agents.</p>
+        <p>FractiSI Frontier World Model<br>Shared state for teams of AI agents.</p>
       </div>
       <nav aria-label="Product">
         <h2>Product</h2>
         <a href="/product/">Overview</a>
         <a href="/product/pricing/">Pricing</a>
         <a href="/test-drive/">Test Drive</a>
-        <a href="/open/">Open source</a>
+        <a href="/open/">Access &amp; reuse</a>
       </nav>
       <nav aria-label="Research">
         <h2>Research</h2>
         <a href="/research/">Overview</a>
         <a href="/library/">Library</a>
         <a href="/blog/">News</a>
-        <a href="/grand-story/">Grand Story</a>
+        <a href="/agents/">Research agent guide</a>
+        <a href="/research/index.json">Research index (JSON)</a>
         <a href="/rhyming-vs-non-rhyming/">Rhyming vs non-rhyming</a>
       </nav>
       <nav aria-label="Company">
         <h2>Company</h2>
         <a href="/company/">About</a>
-        <a href="/recruit/">Founding CEO role</a>
+        <a href="/recruit/">Founding CEO · Player Three</a>
+        <a href="/grand-story/">Grand Story</a>
+        <a href="/test-drive/cigar-lounge/">Bach Cigar Lounge</a>
         <a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model">GitHub</a>
         <a href="mailto:valetpru@gmail.com">valetpru@gmail.com</a>
       </nav>
     </div>
-    <p class="foot-base">FractiSI Frontier World Model Gateway · Lab results, not production benchmarks · Open source</p>
+    <p class="foot-base">FractiAI · Lab results are not production benchmarks.</p>
   </footer>`;
 
 function page({ path, title, description, ogType = 'website', body }) {
@@ -536,16 +533,15 @@ const GROUP_ORDER = ['Multi-agent research', 'Wiring wet lab', 'Product papers',
 /** Lead shelf cards (hand-curated; not only manifest groups). */
 const LIBRARY_LEAD = [
   {
-    href: '/library/papers/fractisi-xray-expedition/',
-    title:
-      "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?",
-    dek: 'December 2026. No as a blanket — real GPT-2 P1–P3 pass (Spearman 0.963 vs random 0.071). Not ENGINE_SHELF.',
-    links: '<a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="/blog/fractisi-xray-expedition/">FGC story</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a>',
+    href: '/library/papers/shared-world-collective-intelligence/',
+    title: 'When does pattern reuse beat an exact-text cache?',
+    dek: 'Compare serialized size on changing inputs. See where exact caching wins and where a structured baseline ties on task success.',
+    links: '<a href="/library/papers/shared-world-collective-intelligence/">Paper</a> · <a href="/agents/#reuse">Check the saved result</a>',
   },
   {
     href: '/library/papers/frontier-world-model-fractisi/',
-    title: 'Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?',
-    dek: 'December 2026. Engine shelf #56. A/B/C architecture fixtures; setup→reuse efficiency; quarantine and process-energy peers. World-model leap also framed by LeCun’s JEPA program.',
+    title: 'What changes when agents check permissions before acting?',
+    dek: 'Deterministic fixtures: action authorization blocked marked actions while benign completion tied. The gated system used more state at setup.',
     links: '<a href="/library/papers/frontier-world-model-fractisi/">Paper</a> · <a href="/blog/frontier-world-model/">FGC story</a> · <a href="/library/papers/lecun-jepa-fractisi-complement/">LeCun complement</a>',
   },
   {
@@ -604,7 +600,7 @@ ${cards}
       <header class="index-head">
         <p class="kicker">Library</p>
         <h1>Papers</h1>
-        <p class="dek">The public papers behind FractiSI Frontier World Model Gateway. Every paper states its honesty boundary first and ships the code that regenerates its numbers.</p>
+        <p class="dek">FractiSI Frontier World Model research includes experiments, simulations, formal work and proposals. Start with the <a href="/agents/">evidence guide</a> or browse the <a href="/research/index.json">machine-readable index</a>.</p>
       </header>
 ${leadSection}
 ${sections}
@@ -626,6 +622,9 @@ function* walk(dir) {
   }
 }
 
+// Keep the decision pages focused. They share a site header but not the moving news rail.
+const ENTRY_PAGES = new Set(['/', '/agents/', '/research/', '/company/', '/recruit/', '/open/', '/product/']);
+
 function applyChrome(rel) {
   let html = read(rel);
   if (!/<header class="nav">/.test(html)) return false;
@@ -635,7 +634,19 @@ function applyChrome(rel) {
   if (/<footer class="site-footer">/.test(html)) html = html.replace(/<footer class="site-footer">[\s\S]*?<\/footer>/, FOOTER);
   else html = html.replace(/<\/body>/, `  ${FOOTER}\n</body>`);
   html = html.replace(/href="(?:\.\.\/)*\/?css\/site\.css\?v=\d+"/, `href="/css/site.css?v=${CSS_VERSION}"`);
-  if (TICKER) {
+  if (ENTRY_PAGES.has(path)) {
+    html = html.replace(/\s*<aside class="news-ticker"[\s\S]*?<\/aside>/, '');
+    const title = html.match(/<title>(.*?)<\/title>/)?.[1];
+    const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
+    if (!title || !description) throw new Error(`Missing title or description in ${rel}`);
+    const metadata = `<link rel="canonical" href="${SITE}${path}">
+  <meta property="og:url" content="${SITE}${path}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${title}">
+  <meta property="og:description" content="${description}">`;
+    html = html.replace(/\s*<(?:link rel="canonical"|meta property="og:(?:url|type|title|description)")[^>]*>/g, '')
+      .replace('</title>', () => `</title>\n  ${metadata}`);
+  } else if (TICKER) {
     if (/<aside class="news-ticker"/.test(html)) {
       html = html.replace(/<aside class="news-ticker"[\s\S]*?<\/aside>/, TICKER.trim());
     } else {
