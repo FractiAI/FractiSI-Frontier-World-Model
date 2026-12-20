@@ -27,6 +27,9 @@ test('both stories link directly to the open third seat, not a replacement for D
   const brief = page('recruit/');
   assert.match(brief, /id="introduce"/);
   assert.match(brief, /Pre-revenue/);
+  for (const slug of ['tiny-footprint-multi-agent', 'frontier-world-model-fractisi']) {
+    assert.ok(brief.includes(`href="/library/papers/${slug}/"`));
+  }
   const links = [...brief.matchAll(/href="(mailto:[^"]+)"/g)].map(([, url]) => new URL(url));
   const subjects = links.map((url) => url.searchParams.get('subject'));
   assert.ok(subjects.includes('FractiSI Founding CEO'));
