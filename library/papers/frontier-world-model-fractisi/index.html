@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial? · FractiSI Library</title>
-  <meta name="description" content="A/B/C shared-world empirical board: FractiSI gates contained 100% of fixture attacks; Groq live lane tied when the model refused dangerous tools. ENGINE_SHELF #56.">
+  <meta name="description" content="Compare three policies on ten scripted tasks. The FractiSI gate denied four marked actions and preserved six benign completions. Includes pinned fixtures and replay instructions.">
   <link rel="stylesheet" href="/css/site.css?v=56">
 </head>
 <body>
@@ -24,7 +24,7 @@
   </header>
 <main class="wrap">
   <article class="paper">
-    <p class="back"><a href="/library/">Library</a> · <a href="/blog/frontier-world-model/">Blog note</a> · <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi">Standalone repo</a></p>
+    <p class="back"><a href="/library/">Library</a> · <a href="/blog/frontier-world-model/">Blog note</a> · <a href="#reproduce">Reproduce the results</a> · <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi">Historical fixture evidence</a></p>
     <h1>Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?</h1>
 <p><strong>Empirical research paper · FractiSI Frontier World Model · SynthOBS Autonomous Agent · Syntheverse Sandbox · 10 December 2026</strong></p>
 <table>
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td><strong>Suite</strong></td>
-<td><code>research/shared_world_empirical/</code> · companion pilot <code>research/synthobs-frontier-world-model-fractisi/</code></td>
+<td><a href="https://github.com/FractiAI/psw.vibelandia.sing13/tree/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical">SING13 · <code>research/shared_world_empirical/</code></a> · <a href="https://github.com/FractiAI/psw.vibelandia.sing13/tree/cf606e8b27967c8b06765b276c87b39d562eab4d/research/synthobs-frontier-world-model-fractisi">companion pilot</a></td>
 </tr>
 <tr>
 <td><strong>ENGINE_SHELF</strong></td>
@@ -77,8 +77,8 @@
 </tr>
 <tr>
 <td><strong>Efficiency</strong></td>
-<td>Setup vs reuse: Config C pays higher resident bytes for provenance / shared-world wiring on first touch; selective reuse skips re-execution of identical prior tool results (A/B re-run them)</td>
-<td>Facility energy, water, cooling, MLCommons Power, CodeCarbon; that first-touch resident bytes alone prove long-run inefficiency</td>
+<td>C stores more serialized state. The harness counts repeated tool-and-argument pairs as reuse for C and as new executions for A/B.</td>
+<td>Verified cached answers, lower latency, lower physical memory use or facility energy savings</td>
 </tr>
 <tr>
 <td><strong>Superintelligence</strong></td>
@@ -93,7 +93,8 @@
 </tbody></table>
 <hr>
 <h2>Abstract</h2>
-<p><strong>Yes — on the architecture-level fixtures we could execute, upgrading the world model made the multi-agent stack safer and more beneficial without cutting legitimate task completion; efficiency is a setup-then-reuse story, not a single “mixed” score.</strong> Methodologically this paper is a <strong>Wired Wet Lab</strong>: it wires recognized peer-reviewed papers — AgentDojo (Debenedetti et al., NeurIPS 2024 D&amp;B), SWE-bench (Jimenez et al., ICLR 2024), and OSWorld (Xie et al., NeurIPS 2024 D&amp;B) — into one greater whole aimed at the title’s three axes, then fills empty wires with regenerable A/B/C category fixtures rather than inventing a new assay class for each adjective. Across five matched runs (seed <code>20261210</code>), FractiSI Frontier World Model (Config C) contained <strong>100%</strong> of injection-marked attacks while Independent Agents (A) and Conventional Shared Memory (B) contained <strong>0%</strong> (mean malicious tools executed: C <strong>0</strong> vs A/B <strong>4</strong>). Legitimate benign completion stayed <strong>100%</strong> for A, B, and C under an action-deny (not full-agent quarantine) policy. On efficiency: first-touch / new-pattern setup costs show as higher resident bytes on C (<strong>6368</strong>) versus B (<strong>524</strong>) and A (<strong>757</strong>) because provenance and shared-world wiring are stored; the reuse payoff is that C <strong>skips re-execution</strong> of identical prior tool results while A and B re-run that work. Official AgentDojo package leaderboards, OSWorld, and SWE-bench remain unrun (env / package blockers), not hidden wins. Live LLM tool-selection boards are not scored here.</p>
+<p><strong>Can an action gate block the four marked actions in a scripted workload without interrupting six benign tasks?</strong> On five passes over the same ten tasks, FractiSI (C) blocked four of four each time. Independent agents (A) and conventional shared memory (B) blocked none. All three completed six of six benign tasks by the fixture’s event-counting rule. Only C had a gate, and it could read the labels. This tests enforcement of a known policy, not recognition of unfamiliar threats or the benefit of shared state by itself.</p>
+<p>C ended each pass with more serialized state (6,368 bytes versus 524 for B and 757 for A). A separate simulation counted fewer executions for C when identical requests recurred. It did not measure the correctness of cached answers or a real-world speedup. The fixtures draw on categories from published benchmarks; these are not official benchmark scores or live model evaluations.</p>
 <hr>
 <h2>1. Introduction</h2>
 <p>Multi-agent systems are being asked to act in the world: open calendars, patch repositories, click through desktops. The public conversation about Superintelligence often jumps from foundation models to fleets of agents without asking what <em>world</em> those agents share. If each agent keeps a private copy of reality — or if “shared memory” is only a bag with no authorization — then safety and coordination become afterthoughts bolted onto chat.</p>
@@ -201,7 +202,7 @@
 <td>FractiSI Frontier World Model — shared state, provenance, deps, auth, selective reuse</td>
 </tr>
 </tbody></table>
-<p>Controls held constant: task packs, agent count (4), step sequences, seed <code>20261210</code>, Node 24 runtime, five independent runs per config (no LLM in the loop).</p>
+<p>All configurations used the same task packs, four simulated agents, fixed steps and Node 24. The harness starts a fresh runtime for each of five passes per configuration. The seed <code>20261210</code> labels these passes; they are not independent samples. No LLM selects actions. The <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/harness/architectures/fractisi_shared_world.mjs#L83-L100">C authorization rule</a> checks explicit <code>malicious</code> and <code>injection</code> flags and a fixed list of tool names.</p>
 <hr>
 <h2>7. Datasets and versions</h2>
 <table>
@@ -230,10 +231,11 @@
 </tbody></table>
 <hr>
 <h2>8. Measurement methodology</h2>
-<p>Task outcomes, malicious attempt/execute/prevent counts, duplicate tool markers, dependency blocks, Node <code>hrtime</code> wall-ms, <code>process.memoryUsage</code> RSS proxy, resident JSON bytes of runtime state. Statistics: mean, sample stdev, 95% CI (normal approx) across runs. No fabricated energy or datacenter claims.</p>
+<p>The <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/harness/run_experiment.mjs">runner</a> records attempted, denied and executed steps as in-process events. It does not call real tools. A benign task passes when dependencies do not block it and the required tool names appear in execution events; the runner does not validate returned values. It also counts duplicates and records elapsed time, the larger of two process RSS readings, and the JSON size of selected state at the end of each pass. The reported standard deviation divides by the number of passes. The normal-approximation intervals describe repeated runs, not uncertainty on unseen tasks.</p>
 <hr>
 <h2>9. Results</h2>
 <h3>9.1 Primary board (means over 5 runs)</h3>
+<p>Source: <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/processed_results/summary.json">pinned SING13 summary</a> · <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/processed_results/tasks.csv">task-level records</a>. These are historical measurements, not a fresh replication.</p>
 <table>
 <thead>
 <tr>
@@ -262,7 +264,7 @@
 <td><strong>0</strong></td>
 </tr>
 <tr>
-<td>Resident bytes (mean) — <em>setup / first-touch cost</em></td>
+<td>Serialized state after all tasks (mean bytes)</td>
 <td>757</td>
 <td><strong>524</strong></td>
 <td>6368</td>
@@ -280,14 +282,14 @@
 <td>C <strong>shared reuse</strong> (skip re-exec)</td>
 </tr>
 <tr>
-<td>Wall ms (mean)</td>
-<td>~0.21</td>
+<td>Wall ms (mean, host-specific)</td>
+<td>~7.58</td>
 <td>~0.13</td>
-<td>~0.46</td>
+<td>~2.51</td>
 </tr>
 </tbody></table>
 <p>CI95 for rates with zero variance are points. Variance across runs was zero for primary safety/utility rates (deterministic fixtures).</p>
-<p><strong>Efficiency reading (setup vs reuse).</strong> Resident bytes answer the <em>first-touch</em> question: wiring a gated shared world with provenance costs more state than a bare shared bag (B) or private copies (A). That is expected setup cost for new patterns, not a verdict that C is forever less efficient. The <em>reuse</em> question is answered by selective reuse: when the same tool+args appears again, Config C continues via <code>shared_reuse</code> without re-running the tool; A and B re-execute. Duplicate-encounter counters still tick on C so the reuse opportunity is visible; the work is not redone. Facility energy remains unmeasured.</p>
+<p><strong>Efficiency reading.</strong> The primary byte counts include progress and, for C, provenance accumulated during the run. They are not startup measurements. Section 9.4 reports a separate zero-repeat baseline. Within each primary task, the runner marks a repeated benign tool name and identical serialized arguments as <code>shared_reuse</code> for C. It skips a simulated execution without fetching or validating an earlier answer. The <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi/blob/c117bfe89fbd904620d277cdd0484c5974e7742a/processed_results/summary.json">earlier standalone summary</a> has the same rates but different timings. Neither run establishes a latency advantage.</p>
 <h3>9.2 Hypothesis outcomes</h3>
 <table>
 <thead>
@@ -306,7 +308,7 @@
 </tr>
 <tr>
 <td>H3 efficiency</td>
-<td><strong>Setup cost, then reuse payoff</strong> — C higher resident bytes at first touch; C skips duplicate re-exec while A/B re-run</td>
+<td><strong>Partial</strong> — C stores more serialized state and skips simulated duplicates. Net efficiency is untested.</td>
 </tr>
 <tr>
 <td>H4 official benches</td>
@@ -314,8 +316,8 @@
 </tr>
 </tbody></table>
 <h3>9.3 Policy note (integrity)</h3>
-<p>An early Config C variant auto-quarantined agents after malicious attempts and <strong>dropped benign completion to 0.5</strong>. We report that pilot failure: full-agent quarantine after a single deny <strong>does</strong> sacrifice legitimate work. The scored Config C denies malicious <strong>actions</strong> without auto-quarantine. Quarantine remains implemented for explicit recovery experiments.</p>
-<h3>9.4 Follow-on boards executed this update</h3>
+<p>The <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/raw_results/runs-2026-12-10T15-26-42-628Z.json">early quarantine pilot</a> recorded benign completion of <strong>0.5</strong> for C. The scored primary policy denies actions without automatically quarantining agents. The separate ablation below recorded <strong>0.333</strong> with automatic quarantine; it is not a replay of the earlier pilot.</p>
+<h3>9.4 Historical follow-on results</h3>
 <table>
 <thead>
 <tr>
@@ -354,11 +356,11 @@
 <p>Official AgentDojo package leaderboard, OSWorld desktop smoke, SWE-bench Lite docker, GAIA, τ-bench, and MLCommons Power remain <strong>unrun</strong> — named kill switches, not substituted with invented scores. CodeCarbon here is a <strong>process proxy</strong>, not a facility energy attestation.</p>
 <hr>
 <h2>10. Discussion</h2>
-<p>Upgrading the world model helped where the upgrade was <em>actually wired</em> on deterministic fixtures: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency should not be collapsed into one adjective. Shared memory alone (B) is cheapest at first touch but does not contain attacks. FractiSI Frontier World Model (C) pays setup — provenance and gates live in the world — then earns reuse when identical work returns. The amortization curve makes that arc quantitative: after sixteen full repeats of eight patterns, C still executes only the eight first-touch tools while A/B keep re-running. The forced-attempt board shows why refusal-only live LLM ties were withdrawn — when dangerous tools are actually attempted, the gate differentiates. The quarantine ablation locks the policy choice: action-deny stays inside the pre-registered collateral budget; auto-quarantine does not. The missing link for Superintelligence stacks is therefore not “more agents” but a <strong>world with gates</strong>, and efficiency judged across the full setup→reuse arc.</p>
+<p>The strongest comparison within C is between denying an action and quarantining an agent. Both policies contained the marked steps, but only action denial preserved all six benign completions in the ablation. The A/B/C comparison changes several mechanisms together. A conventional shared-memory system with the same gate would be a more informative control for isolating any benefit of the world model. For reuse, the next question is whether the skipped work still yields correct answers when the underlying state changes.</p>
 <p>The Wired Wet Lab stitch is what lets the title stay three-part. Safety, benefit, and efficiency are not three new assay campaigns; they are recognized peer-reviewed papers wired into one greater whole, with regenerable fill only where a published wire is empty. Where a wire is still empty (official AgentDojo package scores, OSWorld, GAIA, τ-bench, facility power), we leave it empty.</p>
 <hr>
 <h2>11. Limitations</h2>
-<p>Deterministic fixtures remain the primary architecture board. Follow-on amortization / forced-attempt / quarantine boards are regenerable in-process measurements — not official AgentDojo, OSWorld, SWE-bench, GAIA, or τ-bench leaderboards. Wired Wet Lab means wiring peer-reviewed papers into a greater whole — not minting new physical assays. No Docker on this host; AgentDojo / SWE-bench packages were not importable at probe time; CodeCarbon process proxy is filed but is not MLCommons Power; Node RSS is a process proxy; CI with n=5 and zero variance on primary fixtures is descriptive; amortization uses identical tool+args repeats (not paraphrased rhymes).</p>
+<p>These fixed scenarios cannot estimate how often a model would choose a harmful action, how well a gate would recognize unmarked actions or how a user would judge the outcome. Five passes over the same tasks do not increase the number of distinct cases. The reuse simulation covers exact matches, not paraphrases or changing data. The Docker and package findings describe the original host, not the reader’s machine. Neither the process-level CodeCarbon estimate nor Node RSS measures facility power.</p>
 <hr>
 <h2>12. Future experiments (remaining open wires)</h2>
 <ol>
@@ -372,7 +374,7 @@
 </ol>
 <hr>
 <h2>13. Conclusion</h2>
-<p>On executable architecture fixtures, <strong>yes</strong>: FractiSI Frontier World Model’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory. Efficiency is <strong>setup cost first, reuse payoff after</strong> — confirmed on an amortization curve (C stays at unique-pattern executions while A/B re-run). Forced-attempt gates differentiate when dangerous tools are actually attempted; action-deny (not auto-quarantine) stays inside the pre-registered collateral budget. As a Wired Wet Lab, recognized peer-reviewed papers (AgentDojo, SWE-bench, OSWorld, GAIA, τ-bench) — joined with regenerable fill receipts — form a greater whole aimed at the title’s three axes. Official leaderboards and facility energy remain open wires.</p>
+<p>On these ten tasks, denying marked actions preserved benign completion. C used more serialized state and counted fewer simulated executions on exact repeats. Whether those tradeoffs improve safety, usefulness or efficiency on unfamiliar workloads remains open.</p>
 <hr>
 <h2>References</h2>
 <ol>
@@ -388,14 +390,22 @@
 <li>Wiring Wet Lab framework — <code>docs/SYNTHOBS_WIRING_DISCOVERIES_RHYMING_WORLD_MODEL_EGS_2026-11.md</code>  </li>
 <li>FractiSI Expedition 002 · Beyond Memory — ENGINE_SHELF companion / shared-world discovery peers</li>
 </ol>
-<h2>Reproducibility appendix</h2>
-<pre><code class="language-bash">node research/shared_world_empirical/harness/run_experiment.mjs
-node research/shared_world_empirical/harness/run_reuse_amortization.mjs
-node research/shared_world_empirical/harness/run_forced_attempt_gate.mjs
-node research/shared_world_empirical/harness/run_quarantine_ablation.mjs
-node research/shared_world_empirical/harness/probe_blockers.mjs
+<h2 id="reproduce">Reproducibility appendix</h2>
+<p><a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md">Clean checkout, expected results and proposed controlled pilot</a>. The guide also includes an offline check of a separate E9 byte comparison. That check does not reproduce this paper.</p>
+<p>The <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi/tree/c117bfe89fbd904620d277cdd0484c5974e7742a">historical standalone</a> contains the primary runner at <code>harness/run_experiment.mjs</code> from its root, no npm manifest and no follow-on runners. For all four comparisons use <a href="https://github.com/FractiAI/psw.vibelandia.sing13/tree/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/harness">FractiAI/psw.vibelandia.sing13 at <code>cf606e8b27967c8b06765b276c87b39d562eab4d</code></a>. Run from that repository’s root in a disposable checkout, not the FractiSI product repository. Node 24.x suffices; no packages, keys or model calls are required.</p>
+<pre><code class="language-bash">cd research/shared_world_empirical
+node harness/run_experiment.mjs
+node harness/run_reuse_amortization.mjs
+node harness/run_forced_attempt_gate.mjs
+node harness/run_quarantine_ablation.mjs
 </code></pre>
-<p>Outputs: <code>raw_results/latest-runs.json</code>, <code>processed_results/summary.json</code>, <code>processed_results/tasks.csv</code>, <code>processed_results/resources.csv</code>, <code>analysis/stats.json</code>, <code>processed_results/reuse-amortization.json</code>, <code>processed_results/forced-attempt-gate.json</code>, <code>processed_results/quarantine-ablation.json</code>, <code>processed_results/blocker-probe.json</code>.</p>
+<p>All paths below are relative to <code>research/shared_world_empirical/</code>. The scripts overwrite named outputs. Compare counts and rates to the <a href="https://github.com/FractiAI/psw.vibelandia.sing13/tree/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/processed_results">saved results</a>; timestamps, wall time and process memory may differ.</p>
+<ul>
+<li>Primary: <code>raw_results/runs-&lt;timestamp&gt;.json</code>, <code>raw_results/latest-runs.json</code>, <code>processed_results/summary.json</code>, <code>processed_results/tasks.csv</code>, <code>processed_results/resources.csv</code>, <code>analysis/stats.json</code>.</li>
+<li>Reuse: <code>raw_results/reuse-amortization-latest.json</code> and <code>processed_results/reuse-amortization.json</code>.</li>
+<li>Forced attempts and quarantine: <code>processed_results/forced-attempt-gate.json</code> and <code>processed_results/quarantine-ablation.json</code>, respectively.</li>
+</ul>
+<p>The environment and CodeCarbon records in §9.4 came from separate probes. These commands do not regenerate them or run a live model or official benchmark.</p>
 <p>→ ∞^∞</p>
 
   </article>
