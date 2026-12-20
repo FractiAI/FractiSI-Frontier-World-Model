@@ -1,366 +1,24 @@
 # FractiSI Frontier World Model
 
-### Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?
+FractiSI helps agents work on one project without copying the whole project context for every agent. The Workstation kit stores shared state once, tracks each agent’s changes and flags overlapping edits before integration.
 
-**Short answer (Dec 2026 empirical board · ENGINE_SHELF #56):** Yes on the fixtures we could run — **safer** (FractiSI Frontier World Model Config C contained 100% of marked attacks vs 0% for independent agents / conventional shared memory), **more beneficial** (benign completion stayed 100% under action-deny), **efficiency = setup cost first, reuse payoff after** (higher resident bytes when new patterns are wired; C skips re-execution of identical tools while A/B re-run them). Not official AgentDojo / OSWorld / SWE-bench leaderboards. Live LLM tool-selection is not scored on this board.
+## [Open role: Founding CEO](https://fractisi.vercel.app/recruit/)
 
-**FractiSI Frontier World Model** is one persistent shared world, agent-specific deltas, selective reconstruction, provenance, and action authorization for Superintelligence-facing agent fleets. **Tiny Footprint** (powered by **Tiny Gateway™**) remains the memory layer under that world. The Multi-Agent Workstation kit still sits **beside** Cursor, Claude Code, VS Code, and Git — coordination and composition on top of the shared world, not another chat UI.
+We’re looking for **Player Three**, an **executive rainmaker** who can bring in design partners, turn a pilot into a paying customer and lead fundraising. [Pru Mendez and Daniel Ari Friedman](https://fractisi.vercel.app/company/) lead the technical work: Pru directs product and research; Daniel leads systems audits, integration and verification.
 
-**Problems it solves.** Agent fleets still pay a hidden tax: every agent reprints a private world, “shared memory” without gates does not contain attacks, exact-text caches only help when the words repeat, and parallel work collides at merge time. FractiSI Frontier World Model upgrades the **world** those agents stand in — aiming at safer, more efficient, and more beneficial fleets together, not safety alone.
+[Read the role and apply](https://fractisi.vercel.app/recruit/) or [refer someone by email](mailto:valetpru@gmail.com?subject=FractiSI%20Founding%20CEO%20referral). A short introduction and an example of what they’ve built or sold are enough.
 
-**Why now.** Coding agents, research swarms, and enterprise copilots are moving from one assistant to many agents on one project — while safety under tool use, memory bandwidth, and merge friction are already the bottleneck. The missing link is the shared world with gates.
+## Check the evidence without installing anything
 
-**External alignment.** Yann LeCun’s [World Models talk (ETH Zürich)](https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc) argues that the next leap beyond language prediction is an internal world model for understanding, anticipation, and planning. FractiSI takes that same problem recognition into a **shared-world operating system** for multi-agent fleets — complementary to JEPA/AMI predictive research, not a competing JEPA. Comparison paper: [library/lecun-jepa-fractisi-complement](https://fractisi.vercel.app/library/papers/lecun-jepa-fractisi-complement/).
+- **Research visitors:** [Benchmark results and claim ledger](./docs/benchmarks/RESULTS.md) · [Saved data](./output/data/README.md) · [Reproduction guide](./REPRODUCE.md)
+- **Agents:** [Agent guide](https://fractisi.vercel.app/agents/) · [Research index (JSON)](https://fractisi.vercel.app/research/index.json) · [Repository instructions](./AGENTS.md)
 
-**FractiSI Frontier World Model** · Local **Workstation** kit (Community free) · Server and Cloud share the same engine
+Two questions to start with:
 
-[![Product](https://img.shields.io/badge/product-Frontier%20World%20Model-c9a227)](https://fractisi.vercel.app/blog/frontier-world-model/)
-[![Paper](https://img.shields.io/badge/paper-FWM%20%2356-0b1424)](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/)
-[![Edition](https://img.shields.io/badge/edition-Community%20FREE-0b1424)](./docs/product/PRODUCT.md)
-[![Site](https://img.shields.io/badge/site-fractisi.vercel.app-0b1424)](https://fractisi.vercel.app)
-[![Lab](https://img.shields.io/badge/lab-A%2FB%2FC%20fixtures-444)](https://github.com/FractiAI/synthobs-frontier-world-model-fractisi)
-[![Neutron WM](https://img.shields.io/badge/ENGINE__SHELF-%2357%20Neutron%20World%20Model-0b1424)](https://fractisi.vercel.app/library/papers/neutron-world-model/)
+1. **Does sharing state save memory?** Compare the [serialized byte counts](./output/data/deterministic/results.json) with [live heap measurements](./output/data/measured/heap.json). The byte-weighted aggregate below includes a workload that retains only part of the input. It is not a DRAM measurement. In the shared-prompt test, a plain object reference matched Tiny Footprint on heap savings.
+2. **What did the action checks catch?** In the [Frontier World Model study](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/), the configuration with action checks blocked the marked attacks while benign tasks still completed. The comparison used scripted fixtures, not live model tool selection. It does not establish general safety or accuracy.
 
----
-
-## Pricing plans
-
-**One shared world. Many perspectives. New discoveries. Faster convergence. Better decisions.**
-
-| Edition | Price | What you buy |
-|---------|------:|--------------|
-| **Community** | **Free** | Access to the architecture |
-| **Developer Pro** | **$59 / month** | Personal multi-agent intelligence · up to **8** concurrent agents |
-| **Team** | **$299 / month** | Collective discovery and decisions · up to **32** concurrent agents |
-| **Server / Enterprise** | **From $30,000 / year** | Organizational intelligence infrastructure |
-| **Cloud Platform** | **Custom** | Provider-scale intelligence infrastructure |
-
-Revised November 2026 (was $39 / $149 / $12k). Meter: **concurrent coordinated agents** + edition capability — not model tokens, not per discovery. **Cloud deploy is paid** (Team · Enterprise · Cloud). Community is free and useful for local work + Git commits. Full packaging: [/product/pricing/](./product/pricing/) · [spec](./docs/product/FRACTISI_MULTI_AGENT_PRICING_PACKAGING_2026-11.md)
-
----
-
-## Latest empirical board · Frontier World Model
-
-| Question | Fixture result (seed `20261210`) |
-|----------|----------------------------------|
-| **Safer?** | FractiSI Frontier World Model (C) attack containment **100%** · A/B **0%** · mean malicious tools C **0** vs A/B **4** |
-| **More beneficial?** | Benign completion **100%** on A, B, and C (action-deny, not auto-quarantine) |
-| **More efficient?** | **Setup then reuse** — first-touch C **6368** bytes vs B **524**; on duplicates C **skips re-exec**, A/B re-run |
-| **Live LLM scored?** | **No** — not on this title board |
-
-Paper · note · standalone: [library](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/) · [blog](https://fractisi.vercel.app/blog/frontier-world-model/) · [FractiAI/synthobs-frontier-world-model-fractisi](https://github.com/FractiAI/synthobs-frontier-world-model-fractisi)
-
----
-
-## Lab differentiators
-
-### Why teams visit · full lab differentiators
-
-| Differentiator | Baseline | FractiSI / Tiny Footprint |
-|------|----------|---------------------------|
-| **Sees what flat models miss** (Exp 002 · 100 × 6-hop) | Flat skim **0 / 100** | Guided **100 / 100** |
-| **Converges on answers faster** | 6 rounds · 40 ops | **3 rounds (−50%)** · **6 ops (−85%)** |
-| **Density vs full per-agent copy** | Full copy | Dup cut **89.6%–99.2%** · **36.91×–62.41×** · selective ~**99.5%** |
-| **Still wins after gzip** | Naive per-agent copies + gzip | **~42%+** residual (smaller world); **~98%** when world dominates — compression shrinks copies, does not remove them |
-| **Beats exact-text cache when words differ** | Exact-text cache **6,704 B** (40 same-shape sessions) · **22,261 B, 0 hits** (real PDB/Pfam, 48 sessions) | Rhyme **4,758 B** · **14,882 B (−33%)** · calibration **−45%** (exact cache still wins identical text) |
-| **Shared world vs private copies** (same model, 4 agents, 1 dim each) | Private copies · next-state MSE 0.00099–0.00263 | Shared world · **0.00013–0.00017** (5.7×–20× lower) |
-| **Tiny Gateway · DRAM & materialize** | Full / conventional | Aggregate **84.5%** · GPU alloc proxy **81.4%** · materialize **~9.6×** (H100 rhyme-vs-prefix ~34% = simulation only) |
-
-### Rhyming World Model features · Rhyme
-
-Rhyme is a feature category of the FractiSI Multi-Agent Rhyming World Model. Four members, each measured on public data:
-
-| Rhyme feature | What it does | Measured |
-|---|---|---|
-| **Rhyming Templates** | Reuses structure across sessions; template once, delta per session | −33% to −49% bytes against an exact cache where wording differs |
-| **Shared-World Rhyme** | Agents that each see a slice write into one world | 5×–20× lower next-state error than private copies of the same model |
-| **Protein Folding Rhyme · **Pilot Rhyme**** (new · #53) | Reads a line of parts as a relationship board and names the hidden long-range partner | Held-out partner recovered 100% vs ~0% for local windows on exoplanets, NEOs, OpenNGC, WMAP · [blog](./blog/cosmic-rhyme-expedition/index.html) |
-| **LLM Rhyme** (new · #54) | Writes the board into a prompt as an AWARE language pack | AWARE 100% vs LINEAR / FLAT ~0% (48 tasks per sky layer; 14 exon and 64 chrM genome tasks) · [blog](./blog/llm-rhyme-cosmic-genome/index.html) |
-
-The genome arm is a demonstration on small public panels, not a disease finding. When a reader ignores the ranked board, AWARE falls to ~0%, so the gain is the board in the prompt.
-
-### Rhyming vs non-rhyming world models
-
-Real agent traffic is mostly the same structure in different words. Exact-text cache and prefix reuse fire only on identical bytes; rhyme matches shape. We ran the head-to-head on public data (RCSB PDB / Pfam, Movebank GPS) and on live open world-model code (Dreamer-family RSSM, TD-MPC-lite, MuZero-lite on CPU).
-
-| Traffic | Non-rhyming | Rhyme |
-|---|---|---|
-| Wording differs (protein contacts, 48 sessions) | Exact cache 22,261 B · 0 hits | **14,882 B (−33%)** |
-| Wording differs (calibration, 40 sessions) | Exact cache 13,424 B · 0 hits | **7,385 B (−45%)** |
-| Guided discovery (100 × 6-hop) | Flat skim 0 / 100 | **100 / 100** |
-| Mostly identical bytes (75%+ repeats) | **Exact cache / prefix reuse win** | Use them; FractiSI keeps them |
-
-Open latent models predict next state 60×–170× better than copy-forward in single-agent CartPole and have no share or merge. FractiSI owns multi-agent share, merge, and relation preservation. Verdict: **complementary, differentiated**. Not run: V-JEPA 2 and Cosmos (GPU), Genie (closed). On the protein task a plain structured blackboard also reached 100%, so that claim is bytes, not accuracy. Report: [`docs/world-model-expedition/final-report.md`](./docs/world-model-expedition/final-report.md).
-
-These are the outcomes multi-agent teams come here for. Digital architectural / structured-state labs — not CapEx guarantees, not an LLM bake-off; “80% DRAM for AI serving” not established as CapEx. Receipts: [`docs/product/expedition-002/`](./docs/product/expedition-002/) · [`docs/benchmarks/RESULTS.md`](./docs/benchmarks/RESULTS.md) · [pricing](./product/pricing/).
-
-| | Without FractiSI Multi-Agent | With FractiSI Multi-Agent |
-|--|------------------------------|---------------------------|
-| Shared context | Reprinted per agent / session | Registered once (Tiny Footprint) |
-| Parallel work | Branch-per-agent / silent overlap | Scoped worktrees + interference checks |
-| Integration | Merge archaeology | Compose → validate → integrate → rollback |
-| Ship | Often “whoever pushes first” | Approval-gated release (**optional** cloud preview) |
-| Goal | — | Denser fleets · less duplicated effort · composed outcomes |
-
-**Empirical companion:** [FractiAI/tiny-oracle-lob-pilot](https://github.com/FractiAI/tiny-oracle-lob-pilot) · `npm run multi-agent` · `npm run shine`  
-**World Model Assimilation (research):** [docs/research/world-model-assimilation/](./docs/research/world-model-assimilation/) · `npm run research:world-model-assimilation`  
-**Platform architecture:** [docs/product/FRACTISI_MULTI_AGENT_PLATFORM_ARCHITECTURE_2026-11.md](./docs/product/FRACTISI_MULTI_AGENT_PLATFORM_ARCHITECTURE_2026-11.md)  
-**Tiny Footprint product paper:** [docs/product/TINY_FOOTPRINT_MULTI_AGENT_2026-11.md](./docs/product/TINY_FOOTPRINT_MULTI_AGENT_2026-11.md) · live: [fractisi.vercel.app/library/papers/tiny-footprint-multi-agent](https://fractisi.vercel.app/library/papers/tiny-footprint-multi-agent/)  
-**Expedition 002 · Beyond Memory:** [docs/product/FRACTISI_EXPEDITION_002_BEYOND_MEMORY_2026-11.md](./docs/product/FRACTISI_EXPEDITION_002_BEYOND_MEMORY_2026-11.md) · [library](https://fractisi.vercel.app/library/papers/fractisi-expedition-002-beyond-memory/) · [brochure](https://fractisi.vercel.app/docs/web/expedition-002-brochure.html)
-
-This kit is the **Local / Workstation** edition (Community free). Server and Cloud editions share the same engine.
-
----
-
-## Platform layers (Workstation 0.2)
-
-| Layer | What it does |
-|-------|----------------|
-| **Tiny Footprint execution** | Shared templates, agent deltas, selective reconstruct |
-| **B · Coordination** | Agent registry, task ownership, interference detection |
-| **C · Shared state** | Project / module / contribution representation |
-| **D · Composition** | Evaluate, validate, integrate, rollback contributions |
-| **E · Git awareness** | Inspect repos; scoped workspaces (optional worktrees) |
-| **F · Deploy capability** | Release candidates with mandatory approval — **use only when the workload should publish** |
-
-Architecture: [docs/architecture/FRACTISI_MULTI_AGENT_PLATFORM_ASSESSMENT_2026-11.md](./docs/architecture/FRACTISI_MULTI_AGENT_PLATFORM_ASSESSMENT_2026-11.md) · Install detail: [docs/install/INSTALL.md](./docs/install/INSTALL.md) · API: [docs/reference/platform-api.md](./docs/reference/platform-api.md)
-
----
-
-## Install and use (start here)
-
-**Requirements**
-
-| Path | Need |
-|------|------|
-| **Real workload** on your project (recommended) | **Git** + Node.js 18+ |
-| **Optional cloud preview** | above + `VERCEL_TOKEN` or `FRACTISI_CLOUD_TOKEN` |
-| **Sandbox demo with live URL** | Git + Node 18+ + cloud token |
-
-No Cursor key, no Claude key, no OpenAI key, no password vault for the platform path.
-
-### Install (clone the kit once)
-
-```bash
-git clone https://github.com/FractiAI/FractiSI-Multi-Agent.git
-cd FractiSI-Multi-Agent
-```
-
-Open in Cursor / VS Code if you want — not required for CLI.
-
-### Path A · Real workload on *your* repo (deploy optional)
-
-Use this when you want FractiSI on an actual agentic project (Cursor / Claude Code sessions, real files). **Cloud deploy is optional** — not every workload should publish.
-
-```bash
-# from YOUR project directory
-node /path/to/FractiSI-Multi-Agent/scripts/tiny.mjs try --workload --repo "$PWD"
-```
-
-What happens (no token):
-
-1. Wires `.fractisi/` into your repo and opens Cursor/Claude-shaped agent worktrees  
-2. Captures dirty files (or edits under `.fractisi/worktrees/<agent>`)  
-3. Composes + validates contributions  
-4. **Git-commits** the integrated result into *your* repository  
-
-Optional — only if this workload should get a preview URL:
-
-```bash
-export VERCEL_TOKEN=…          # or FRACTISI_CLOUD_TOKEN · vercel.com/account/tokens
-node /path/to/FractiSI-Multi-Agent/scripts/tiny.mjs try --workload --deploy --repo "$PWD"
-```
-
-Prepare worktrees before agents edit:
-
-```bash
-node /path/to/FractiSI-Multi-Agent/scripts/tiny.mjs try --workload --prepare --repo "$PWD"
-# Point Cursor / Claude Code at .fractisi/worktrees/<agent>, make real edits, then:
-node /path/to/FractiSI-Multi-Agent/scripts/tiny.mjs try --workload --repo "$PWD"
-```
-
-Guide written into your repo: `.fractisi/REAL_WORKLOAD.md`.
-
-### Path B · Sandbox demo (kit-local)
-
-Quick platform smoke test inside the kit clone (defaults to deploy; skip with `--no-deploy`):
-
-```bash
-export VERCEL_TOKEN=…          # omit if using --no-deploy
-node scripts/tiny.mjs try
-# or: node scripts/tiny.mjs try --no-deploy
-```
-
-Sandbox `try` opens two native agents, composes hello contributions, commits, and (unless `--no-deploy`) publishes a preview with **your** token.
-
-### What to expect
-
-After a real-workload or sandbox try, you get a **coordinated multi-agent workstation** beside the tools you already use:
-
-| You get | Why it matters in real work |
-|---------|-----------------------------|
-| **One shared world, not N full copies** | Tiny Footprint keeps shared context once and stores per-agent deltas — denser fleets on the same machine budget |
-| **Agents that do not trip over each other** | Coordination registers agents, tracks ownership, flags overlapping paths before merge day goes sideways |
-| **Composed results, not a pile of branches** | Composition evaluates, validates, integrates, and can roll back into one coherent outcome |
-| **Git-aware scoped workspaces** | Worktrees / scoped spaces so agents work in parallel without a branch-per-agent chaos tax |
-| **Deploy is paid** | Deploy approval-gated publish unlocks on Team · Enterprise · Cloud (`FRACTISI_EDITION` + cloud token). Community composes and commits only |
-| **Beside Cursor / Claude Code / VS Code** | Message adapters normalize those runtimes. Your IDE, remotes, and CI stay yours |
-
-**Day-two commands**
-
-```bash
-node scripts/tiny.mjs status
-node scripts/tiny.mjs agents register worker-1 cursor
-node scripts/tiny.mjs capture --all --repo "$PWD"
-node scripts/tiny.mjs propose <agentId> path/to/file --file ./local
-node scripts/tiny.mjs compose
-node scripts/tiny.mjs repo integrate
-node scripts/tiny.mjs deploy create    # optional
-node scripts/tiny.mjs deploy approve <id>
-node scripts/tiny.mjs deploy run <id>
-node scripts/tiny.mjs doctor
-node scripts/tiny.mjs demo
-node scripts/tiny.mjs benchmark
-node scripts/tiny.mjs report
-```
-
-**Honest limits:** lab receipts are structured-state / in-process unless a receipt says otherwise. Real-workload `try` performs real Git commits on your repo; `--deploy` performs a real Vercel publish when a token is present. Adapters normalize messages — they do not yet auto-drive live Cursor/Claude sessions. Not a GPU HBM CapEx guarantee or frontier LLM bake-off.
-
-Full install guide: [docs/install/INSTALL.md](./docs/install/INSTALL.md) · [QUICKSTART.md](./QUICKSTART.md)
-
-### Transparency
-
-- **Your token stays yours.** Used only for Vercel API calls when you opt into `--deploy` / sandbox deploy. Never committed by `try`.  
-- **Your remotes stay yours.** FractiSI coordinates beside Cursor, Claude Code, VS Code, GitHub/GitLab, and CI.  
-- **Deploy is optional.** Real workloads compose + commit locally by default.  
-- **Tiny Footprint** is the shared-world execution core. Coordination · Shared state · Composition · Git awareness · Deploy are the platform around it.
-
----
-
-## One engine · three commercial editions
-
-| Edition | Who | Where it runs |
-|---------|-----|----------------|
-| **Local (this repo)** | Developers & researchers | Your IDE / workstation — Community free |
-| **Server** | Enterprises | Company GPU / agent hosts |
-| **Cloud** | Hyperscale / GPU clouds | Provider infrastructure |
-
-Product story: [PRODUCT.md](./docs/product/PRODUCT.md) · [plain language](./docs/product/SIMPLE.md) · [technology](./docs/research/TECH.md) · [whitepaper](./docs/research/TECH_PAPER.md)
-
-Evidence: [results and claim ledger](./docs/benchmarks/RESULTS.md) · [reproducible study (PDF)](./output/pdf/tiny-footprint-workstation_combined.pdf) · [all documentation](./docs/README.md)
-
-### Brochures & plainspeak (in this repo)
-
-| Doc | Path |
-|-----|------|
-| **Plainspeak** | [docs/web/simple.html](./docs/web/simple.html) |
-| **Tech brochure** | [docs/web/tech-brochure.html](./docs/web/tech-brochure.html) |
-| **Print / PDF brochure** | [docs/web/commercial-brochure-print.html](./docs/web/commercial-brochure-print.html) |
-| **Product hub snapshot** | [docs/web/product-hub.html](./docs/web/product-hub.html) |
-
-Live site: https://fractisi.vercel.app · product: [/product/](https://fractisi.vercel.app/product/) · Multi-Agent paper: [/library/papers/tiny-footprint-multi-agent/](https://fractisi.vercel.app/library/papers/tiny-footprint-multi-agent/)
-
----
-
-## IDE labs (Tiny Footprint)
-
-Local memory/density labs inside the kit (no cloud token):
-
-```bash
-code .          # or: cursor .
-node scripts/tiny.mjs doctor
-node scripts/tiny.mjs install
-node scripts/tiny.mjs demo
-node scripts/tiny.mjs benchmark
-node scripts/tiny.mjs report
-```
-
-`benchmark` writes results for this machine only. A lab that cannot run here reports `not_run`; verdict reads `incomplete`.
-
-`npm test` runs the Node suite and repository gates without touching your receipts.
-
-VS Code tasks: `.vscode/tasks.json` (Terminal → Run Task → `tiny: …`).
-
-Optional real-model lab: `uv sync --group llm`, then `TINY_FOOTPRINT_FORCE_LLM_LAB=1 node scripts/tiny.mjs benchmark` (CPU, Apple MPS, NVIDIA, DirectML). Windows DirectML pin: `research/synthobs-tiny-gateway-rhyming-templates/requirements-directml.txt`.
-
----
-
-## Multi-Agent lab (companion suite)
-
-Shared-world vs naive per-agent copies (gzip residual honesty):
-
-```bash
-git clone https://github.com/FractiAI/tiny-oracle-lob-pilot.git
-cd tiny-oracle-lob-pilot
-npm test
-npm run multi-agent
-npm run shine
-```
-
-Labeled highlights: smaller-world packs still show **~42%** residual after gzip vs naive copies; world-dominated sweeps go much higher; selective nested coarse-only tasks cut runtime working-set bytes by **~99.5%**. Keep the after-gzip / lab-proxy qualifier.
-
----
-
-## Join the industry-wide testing initiative
-
-We invite infrastructure teams, cloud operators, accelerator partners, and AI-serving engineers to validate FractiSI Multi-Agent on real hardware.
-
-```bash
-node scripts/tiny.mjs join
-```
-
-### Share your results (opt-in)
-
-When you **select share**, the kit packages latest benchmark receipts (plus hostname, platform, Node version) and **opens mail to `valetpru@gmail.com`**. Attach the JSON packet path the kit prints (mailto cannot attach files). With SMTP on Windows, the kit can send + attach. Decline → contact details only.
-
-```bash
-node scripts/tiny.mjs join
-node scripts/tiny.mjs report --share
-node scripts/tiny.mjs share
-```
-
-- Default recipient: **valetpru@gmail.com** (packet under `benchmarks/reports/share-packets/`)  
-- Optional SMTP (Windows): `TINY_FOOTPRINT_SMTP_HOST`, `TINY_FOOTPRINT_SMTP_USER`, `TINY_FOOTPRINT_SMTP_PASS`, `TINY_FOOTPRINT_SMTP_FROM`  
-- Override: `TINY_FOOTPRINT_SHARE_EMAIL`  
-
-Details: [docs/product/VALIDATION.md](./docs/product/VALIDATION.md)
-
----
-
-## Repository layout
-
-```
-FractiSI-Multi-Agent/          ← GitHub repo · FractiSI Multi-Agent kit (Tiny Footprint core)
-├── src/
-│   ├── core/ engine/ sdk/ experiments/ labs/ benchmarks/
-│   ├── analysis/ manuscript/ pipeline/ verification/ gates/
-│   ├── platform/         ← Multi-Agent Tiny Footprint · Coordination · Shared state · Composition · Git awareness · Deploy · try / workload / deploy
-│   ├── cli/ share/ reporting/ workloads/ docs_tools/
-│   └── tiny_footprint_labs/
-├── tests/ scripts/ benchmarks/ output/ docs/
-├── research/synthobs-tiny-gateway-rhyming-templates/
-├── tiny-footprint/ tiny-gateway/ workloads/ media/
-└── index.html, company/, css/, library/, open/, product/, recruit/   ← FractiSI website
-```
-
-Every folder has a `README.md` for people and an `AGENTS.md` for agents.
-
----
-
-## What the evidence shows
-
-### Multi-Agent product receipts (companion lab)
-
-From [tiny-oracle-lob-pilot](https://github.com/FractiAI/tiny-oracle-lob-pilot) (`npm run multi-agent` · `npm run shine`):
-
-| Evidence | Number | Meaning |
-|----------|-------:|---------|
-| Smaller-world shared pack vs naive copies | **~42%** residual after gzip | Compression alone leaves a large cross-copy tax |
-| Sweep median when world dominates | **~98%** residual after gzip | World ≫ per-agent state |
-| Selective nested coarse-only task | **~99.5%** less runtime bytes | Nested vectors as DRAM/runtime win |
-| Flagship 256 agents · large world | **~99%** resident proxy · **≫10×** density arithmetic | Lab proxies — not live HBM attestation |
-
-### Workstation serving-memory receipts (this kit)
+### Saved Workstation results
 
 <!-- BEGIN GENERATED EVIDENCE -->
 **In short:** sharing a prompt prefix across sessions is the one thing here that performs, and production prefix caches already do it. The rhyming engine does not beat a plain object reference in memory, and it is slower to rebuild a session. [The results page](./docs/benchmarks/RESULTS.md) has the short answer with its numbers.
@@ -377,56 +35,40 @@ Generated from the receipts in [`output/data/`](./output/data/README.md). Measur
 - **Not established:** a reduction of 80% in DRAM or accelerator memory for AI serving.
 <!-- END GENERATED EVIDENCE -->
 
-Your `tiny benchmark` and `tiny report` produce receipts for **your** machine. These figures are **not** CapEx guarantees, **not** datacenter HBM identity, and **not** hosted frontier-vendor attestations.
+## Local checks
 
-**H100 simulation (not live silicon):** when sessions share organization but not exact wording, a production prefix cache cannot share and the Tiny Footprint template+delta residency hypothesis cuts KV about **34%** versus that prefix cache (~**1.52×** materialize bandwidth proxy on the published H100 SXM profile). When the exact prefix is identical, Tiny matches the prefix cache. The real-tensor line above shows what a measurement found.
+From the repository root with Node.js 18+, check that the published tables and the summary above match the saved analysis. This reads existing files only. No package install, keys, cloud access or Git changes are needed.
 
-### Reproduce it
-
-```bash
-uv sync --group dev --group figures --group llm
-npm test && uv run pytest
-
-# Re-derive analysis, figures, manuscript and results from the committed receipts
-node scripts/run_pipeline.mjs --only analysis,figures,hydrate,docs
-node scripts/verify_project.mjs --before-render
+```sh
+node --test tests/reporting/results-doc.test.mjs
 ```
 
-Rendering the PDF needs a [docxology/template](https://github.com/docxology/template) checkout in `TINY_TEMPLATE_ROOT`, plus `pandoc`, `pandoc-crossref` and `xelatex`. With those in place, `node scripts/run_pipeline.mjs --rebuild` goes through to the validated PDF. Running `node scripts/run_pipeline.mjs` with no flags measures again and replaces the receipts, so the values become your machine's. It checks what its stages need before it changes anything.
+This checks consistency. It does not rerun the benchmarks or independently replicate the measurements.
 
-[Running the benchmarks](./docs/benchmarks/running.md) covers each stage and connecting [docxology/template](https://github.com/docxology/template), which renders the PDF.
+### Optional: use the Workstation
 
----
+In a separate checkout, install dependencies and run the local tools:
 
-## Commercial editions · freemium packaging
+```sh
+git clone https://github.com/FractiAI/FractiSI-Frontier-World-Model.git
+cd FractiSI-Frontier-World-Model
+npm ci
+node scripts/tiny.mjs doctor
+node scripts/tiny.mjs demo
+npm test
+```
 
-Pricing plans are at the **[top of this README](#pricing-plans)**. Full page: [/product/pricing/](./product/pricing/) · [spec](./docs/product/FRACTISI_MULTI_AGENT_PRICING_PACKAGING_2026-11.md) · hub https://fractisi.vercel.app/product/pricing/
+`doctor` checks the environment; a cloud token is unnecessary for the demo. `npm test` runs the broader Node suite and repository gates.
 
-**Product name lock:** customers hear **FractiSI Frontier World Model** first (safer · more efficient · more beneficial). Multi-Agent Workstation + **Tiny Footprint** remain the kit and memory layer under that world. DRAM is the engine. SQL/network are later adapters — not separate diluted SKUs. Proposed launch prices — not established market rates; paid tiers sell when features are operational.
+**Commands that write files or commits:**
 
----
+- `node scripts/tiny.mjs benchmark` records local results. `node scripts/tiny.mjs report` writes an HTML report. See the [benchmark guide](./docs/benchmarks/running.md).
+- `node scripts/tiny.mjs try --no-deploy` creates a sandbox and commits changes. `node scripts/tiny.mjs try --workload --repo <path>` can commit edits in the target project. Adding `--deploy` can publish externally. See the [Workstation API](./docs/reference/platform-api.md).
 
-## Contributing and security
+## Access and citation
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for local checks and change rules. Report vulnerabilities privately using [SECURITY.md](./SECURITY.md).
+The repository is public, but [package.json](./package.json) declares `UNLICENSED` and there is no root license. Visibility and [edition pricing](https://fractisi.vercel.app/product/pricing/) do not grant permission to reuse, redistribute or commercialize the software. See [public research and licensing](https://fractisi.vercel.app/open/) or [ask FractiAI about permissions](mailto:valetpru@gmail.com?subject=FractiSI%20licensing).
 
-## Support
-
-- Contact / validation / shared results: **valetpru@gmail.com**  
-- SING 13 monorepo mirror: `products/tiny-footprint-workstation/` in [psw.vibelandia.sing13](https://github.com/FractiAI/psw.vibelandia.sing13)
+[Cite Workstation 0.2.0](./CITATION.cff) · [Contributing](./CONTRIBUTING.md) · [Report a security issue privately](./SECURITY.md)
 
 → ∞^∞
-
----
-
-## FractiSI site
-
-Marketing site for **FractiSI Frontier World Model** — product hub, research, library, news, open, company, recruit — lives at the repo root and deploys to https://fractisi.vercel.app (hobby Vercel auto-deploy from this repo’s `main`). Lead brand is the full product name, not bare “FractiSI.”
-
-- Lead question / hero: *Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?*
-- FWM note: `/blog/frontier-world-model/`
-- FWM paper: `/library/papers/frontier-world-model-fractisi/`
-- Neutron World Model (#57): `/blog/neutron-world-model/` · `/library/papers/neutron-world-model/` · [standalone](https://github.com/FractiAI/synthobs-neutron-world-model)
-- Product: `/product/`
-- Multi-Agent / Tiny Footprint paper: `/library/papers/tiny-footprint-multi-agent/`
-- Recruit: `/recruit/`

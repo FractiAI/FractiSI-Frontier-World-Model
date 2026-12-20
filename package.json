@@ -3,13 +3,13 @@
   "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "FractiSI Multi-Agent — Tiny Footprint execution + coordination/composition platform (Workstation kit)",
+  "description": "FractiSI Frontier World Model — Workstation kit for coordinating agents through shared project state and per-agent changes, with Tiny Footprint benchmarks.",
   "license": "UNLICENSED",
   "author": "FractiAI",
-  "homepage": "https://fractisi.vercel.app",
+  "homepage": "https://fractisi.vercel.app/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/FractiAI/FractiSI-Multi-Agent.git"
+    "url": "git+https://github.com/FractiAI/FractiSI-Frontier-World-Model.git"
   },
   "engines": {
     "node": ">=18"
