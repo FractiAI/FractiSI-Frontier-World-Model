@@ -1,5 +1,7 @@
 # FractiSI Frontier World Model
 
+<a href="https://fractisi.vercel.app/"><img align="right" width="280" src="./media/retro-world.webp" alt="Three satellites orbit one shared globe."></a>
+
 FractiSI helps AI agents share one record of a project. The Workstation kit stores shared state once, tracks each agent’s changes and flags overlapping edits before integration. We call reusing the same structure across different inputs **rhyme**.
 
 [Website](https://fractisi.vercel.app/) · [Test Drive](https://fractisi.vercel.app/test-drive/) · [Research library](https://fractisi.vercel.app/library/) · [Meet the founders](https://fractisi.vercel.app/company/)
@@ -66,6 +68,10 @@ npm test
 
 - `node scripts/tiny.mjs benchmark` records local results. `node scripts/tiny.mjs report` writes an HTML report. See the [benchmark guide](./docs/benchmarks/running.md).
 - `node scripts/tiny.mjs try --no-deploy` creates a sandbox and commits changes. `node scripts/tiny.mjs try --workload --repo <path>` can commit edits in the target project. Adding `--deploy` can publish externally. See the [Workstation API](./docs/reference/platform-api.md).
+
+## Player One Grand Story
+
+Read the illustrated voyage aboard [SS Vibelandia](https://fractisi.vercel.app/grand-story/): [Critical Velocity — The Singularity Launch](https://fractisi.vercel.app/grand-story/critical-velocity/) and [The Great Divide — The Parting of the Seas](https://fractisi.vercel.app/grand-story/great-divide/). These chapters explore Player One’s propositions and metaphors, separate from the lab results.
 
 ## Access and citation
 

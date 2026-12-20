@@ -2,6 +2,10 @@
 
 Canonical marketing visuals for **FractiSI Multi-Agent** (Tiny Footprint = shared-world execution core).
 
+The generated `retro-*.webp` series illustrates FractiSI technology in 1960s space-age pop style. The eight motifs are world, workstation, memory, signal, geometry, lab, lens and rhyme. [Topic selection](../src/docs_tools/site-illustrations.mjs) runs when building papers and briefs; these illustrations are not experimental figures. For Player One’s voyage use [Grimm frontier plates](grand-story/README.md).
+
+## Reference and legacy assets
+
 | File | Role |
 |------|------|
 | `fractisi-hero.jpg` | Home / product hero — Fractal Holographic Goldilocks Rhyming World Model |

@@ -160,7 +160,7 @@ h2, h3 { font-family: var(--sans); text-wrap: balance; }
   grid-template-columns: 1.15fr 1fr;
   align-items: center;
   padding: clamp(3rem, 5vw, 5rem) max(5vw, (100vw - 75rem) / 2);
-  background: #09241e;
+  background: #00152a;
   color: var(--on-night);
 }
 .stage-copy {
@@ -178,7 +178,7 @@ h2, h3 { font-family: var(--sans); text-wrap: balance; }
 .stage-copy strong { color: #fff; }
 .stage-links { display: flex; gap: .65rem 1.4rem; flex-wrap: wrap; margin: 1.4rem 0 0; font-size: .92rem; }
 .stage-links a { color: #b7e7d3; text-decoration-color: #5f9483; }
-.stage-visual { width: 100%; }
+.stage-visual { width: 100%; mix-blend-mode: lighten; }
 .stage :focus-visible, .invite :focus-visible, .site-footer :focus-visible { outline-color: #f6cb80; }
 .feature.founders { padding-block: clamp(2.5rem, 5vw, 5rem); gap: clamp(1.5rem, 4vw, 4rem); }
 .founders h2 { line-height: 1.15; font-size: clamp(1.8rem, 3vw, 2.45rem); }
@@ -562,6 +562,11 @@ pre {
 .doc { min-width: 0; max-width: 44rem; overflow-wrap: anywhere; margin: 0 auto; padding: clamp(2.5rem, 6vw, 4.5rem) 0 3rem; }
 .doc-layout { display: block; }
 .doc-head { padding-bottom: 1.6rem; margin-bottom: 2rem; border-bottom: 1px solid var(--line); }
+.editorial-plate {
+  display: block; width: min(100%, 42rem); height: auto; margin: 2rem auto;
+  border-radius: var(--radius-sm);
+}
+@media print { .editorial-plate { display: none; } }
 .doc-head h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.07; letter-spacing: -0.04em; }
 .dek { margin: 1.15rem 0 0; font-size: clamp(1.1rem, 1.7vw, 1.28rem); line-height: 1.5; color: var(--ink-2); letter-spacing: -0.01em; max-width: 40rem; }
 .doc-meta { display: flex; flex-wrap: wrap; gap: 0.9rem 2.2rem; margin: 1.5rem 0 0; padding: 0; }
@@ -719,6 +724,15 @@ body:has(.news-ticker) {
   color: var(--ink-2);
   font-size: 1.12rem;
   max-width: 42rem;
+}
+@media (min-width: 900px) {
+  .nr-dashboard .nr-hero, .index-page .index-head {
+    display: grid; grid-template-columns: 1.35fr 1fr; column-gap: 3rem;
+    max-width: none; align-content: center;
+  }
+  :is(.nr-hero, .index-head) .editorial-plate {
+    grid-column: 2; grid-row: 1 / 4; margin: 0; align-self: center;
+  }
 }
 .nr-section-title {
   font-family: var(--mono);
