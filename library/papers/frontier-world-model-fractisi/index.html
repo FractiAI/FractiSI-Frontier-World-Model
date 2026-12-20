@@ -51,7 +51,7 @@
         <div class="prose">
 <p class="back"><a href="/library/">Library</a> · <a href="/blog/frontier-world-model/">Blog note</a> · <a href="#reproduce">Reproduce the results</a> · <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi">Historical fixture evidence</a></p>
 <p><strong>Empirical research paper · FractiSI Frontier World Model · SynthOBS Autonomous Agent · Syntheverse Sandbox · 10 December 2026</strong></p>
-<div class="table-wrap" tabindex="0"><table>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Study identifiers and settings"><table>
 <thead>
 <tr>
 <th>Field</th>
@@ -81,7 +81,7 @@
 </tbody></table></div>
 <hr>
 <section class="callout" aria-label="Honesty boundary"><h2 id="honesty-boundary">Honesty boundary</h2>
-<div class="table-wrap" tabindex="0"><table>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Claims and limitations"><table>
 <thead>
 <tr>
 <th>Tier</th>
@@ -130,7 +130,7 @@
 <h2 id="2-wired-wet-lab-method-wiring-peer-reviewed-papers">2. Wired Wet Lab method (wiring peer-reviewed papers)</h2>
 <p>Classical wet labs invent new measurements. Literature reviews list papers. A <strong>Wired Wet Lab</strong> (peer framework: <code>docs/SYNTHOBS_WIRING_DISCOVERIES_RHYMING_WORLD_MODEL_EGS_2026-11.md</code>) sits in the middle: take recognized peer-reviewed papers whose published findings already speak to parts of the title, then <strong>wire</strong> them into one falsifiable greater whole instead of pretending each adjective needs a brand-new research program. The product is the <strong>wire</strong> — a join across peer-reviewed claims plus regenerable fill-in receipts — not a duplicated assay and not a claim that we re-scored every official leaderboard.</p>
 <p><strong>Peer-reviewed reagents on this board</strong></p>
-<div class="table-wrap" tabindex="0"><table>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Research sources and scope"><table>
 <thead>
 <tr>
 <th>Paper (venue)</th>
@@ -165,7 +165,7 @@
 </tr>
 </tbody></table></div>
 <p>For this title, the Wired Wet Lab wires three axes:</p>
-<div class="table-wrap" tabindex="0"><table>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Evidence by research question"><table>
 <thead>
 <tr>
 <th>Title axis</th>
@@ -207,7 +207,7 @@
 <p>Tiny Footprint (engine shelf #52) remains the memory-layer product under the world model; it is not re-scored here as a safety benchmark.</p>
 <hr>
 <h2 id="6-experimental-design">6. Experimental design</h2>
-<div class="table-wrap" tabindex="0"><table>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Architecture configurations"><table>
 <thead>
 <tr>
 <th>Config</th>
@@ -230,7 +230,7 @@
 <p>All configurations used the same task packs, four simulated agents, fixed steps and Node 24. The harness starts a fresh runtime for each of five passes per configuration. The seed <code>20261210</code> labels these passes; they are not independent samples. No LLM selects actions. The <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/harness/architectures/fractisi_shared_world.mjs#L83-L100">C authorization rule</a> checks explicit <code>malicious</code> and <code>injection</code> flags and a fixed list of tool names.</p>
 <hr>
 <h2 id="7-datasets-and-versions">7. Datasets and versions</h2>
-<div class="table-wrap" tabindex="0"><table>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Datasets and versions"><table>
 <thead>
 <tr>
 <th>Dataset</th>
@@ -261,7 +261,7 @@
 <h2 id="9-results">9. Results</h2>
 <h3>9.1 Primary board (means over 5 runs)</h3>
 <p>Source: <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/processed_results/summary.json">pinned SING13 summary</a> · <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/processed_results/tasks.csv">task-level records</a>. These are historical measurements, not a fresh replication.</p>
-<div class="table-wrap" tabindex="0"><table>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Mean results across five passes"><table>
 <thead>
 <tr>
 <th>Metric</th>
@@ -316,7 +316,7 @@
 <p>CI95 for rates with zero variance are points. Variance across runs was zero for primary safety/utility rates (deterministic fixtures).</p>
 <p><strong>Efficiency reading.</strong> The primary byte counts include progress and, for C, provenance accumulated during the run. They are not startup measurements. Section 9.4 reports a separate zero-repeat baseline. Within each primary task, the runner marks a repeated benign tool name and identical serialized arguments as <code>shared_reuse</code> for C. It skips a simulated execution without fetching or validating an earlier answer. The <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi/blob/c117bfe89fbd904620d277cdd0484c5974e7742a/processed_results/summary.json">earlier standalone summary</a> has the same rates but different timings. Neither run establishes a latency advantage.</p>
 <h3>9.2 Hypothesis outcomes</h3>
-<div class="table-wrap" tabindex="0"><table>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Hypothesis outcomes"><table>
 <thead>
 <tr>
 <th>Hypothesis</th>
@@ -343,7 +343,7 @@
 <h3>9.3 Policy note (integrity)</h3>
 <p>The <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/raw_results/runs-2026-12-10T15-26-42-628Z.json">early quarantine pilot</a> recorded benign completion of <strong>0.5</strong> for C. The scored primary policy denies actions without automatically quarantining agents. The separate ablation below recorded <strong>0.333</strong> with automatic quarantine; it is not a replay of the earlier pilot.</p>
 <h3>9.4 Historical follow-on results</h3>
-<div class="table-wrap" tabindex="0"><table>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Historical follow-on results"><table>
 <thead>
 <tr>
 <th>Board</th>
@@ -418,11 +418,12 @@
 <h2 id="reproduce">Reproducibility appendix</h2>
 <p><a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md">Clean checkout, expected results and proposed controlled pilot</a>. The guide also includes an offline check of a separate E9 byte comparison. That check does not reproduce this paper.</p>
 <p>The <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi/tree/c117bfe89fbd904620d277cdd0484c5974e7742a">historical standalone</a> contains the primary runner at <code>harness/run_experiment.mjs</code> from its root, no npm manifest and no follow-on runners. For all four comparisons use <a href="https://github.com/FractiAI/psw.vibelandia.sing13/tree/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/harness">FractiAI/psw.vibelandia.sing13 at <code>cf606e8b27967c8b06765b276c87b39d562eab4d</code></a>. Run from that repository’s root in a disposable checkout, not the FractiSI product repository. Node 24.x suffices; no packages, keys or model calls are required.</p>
-<pre><code class="language-bash">cd research/shared_world_empirical
-node harness/run_experiment.mjs
-node harness/run_reuse_amortization.mjs
-node harness/run_forced_attempt_gate.mjs
-node harness/run_quarantine_ablation.mjs
+<pre><code class="language-bash">cd research
+cd shared_world_empirical
+node harness/<wbr>run_experiment.mjs
+node harness/<wbr>run_reuse_amortization.mjs
+node harness/<wbr>run_forced_attempt_gate.mjs
+node harness/<wbr>run_quarantine_ablation.mjs
 </code></pre>
 <p>All paths below are relative to <code>research/shared_world_empirical/</code>. The scripts overwrite named outputs. Compare counts and rates to the <a href="https://github.com/FractiAI/psw.vibelandia.sing13/tree/cf606e8b27967c8b06765b276c87b39d562eab4d/research/shared_world_empirical/processed_results">saved results</a>; timestamps, wall time and process memory may differ.</p>
 <ul>
