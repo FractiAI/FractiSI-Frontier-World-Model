@@ -3,7 +3,7 @@
     {
       "slug": "fractisi-lean-rhyming",
       "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
-      "dek": "YES as initial Lean 4 formalization. lake build passes. Composition safety lemmas check; Gateway proofs open.",
+      "dek": "YES. Lean checked specific rules for combining patterns. The full Gateway remains unproven.",
       "date": "2026-12-17",
       "label": "FRAC-TISI-LEAN-001",
       "actions": [
@@ -17,17 +17,17 @@
         },
         {
           "href": "/library/papers/infinite-octaves-rhyming-architecture/",
-          "text": "ENGINE_SHELF #58"
+          "text": "Architecture comparison"
         }
       ],
       "links": "Paper: <a href=\"/library/papers/fractisi-lean-rhyming/\">FRAC-TISI-LEAN-001</a> · <a href=\"https://github.com/FractiAI/synthobs-fractisi-lean-rhyming\">Standalone</a>",
       "answerHead": "Short answer: Yes.",
-      "answerBody": " As an initial Lean 4 formalization. lake build succeeds; composition/recombination safety lemmas typecheck. Registry and Gateway proofs remain open."
+      "answerBody": " Lean checked rules for composing and recombining patterns in a formal model. Registry uniqueness and preservation of those rules in the Gateway remain open."
     },
     {
       "slug": "infinite-octaves-rhyming-architecture",
       "title": "Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?",
-      "dek": "YES — advance A; retain C; control B. 100% transfer tie; shared-rep footprint lead. Completeness experimental. ENGINE_SHELF #58.",
+      "dek": "YES for the next prototype. The rhyme-first design used the fewest serialized bytes. All three designs tied on transfer accuracy.",
       "date": "2026-12-17",
       "label": "Infinite Octaves Rhyming Architecture",
       "actions": [
@@ -51,7 +51,7 @@
     {
       "slug": "model7-xray-expedition",
       "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
-      "dek": "YES as public-ledger geometry: nine tracks → four (F,V,D,R) basins. No weight access. No ENGINE_SHELF / agent-sync pin.",
+      "dek": "YES as a way to organize observations. Four proposed patterns group nine public reports without establishing what caused the behavior.",
       "date": "2026-12-17",
       "label": "Model 7 X-Ray Expedition",
       "actions": [
@@ -70,12 +70,12 @@
       ],
       "links": "Paper: <a href=\"/library/papers/model7-xray-expedition/\">Model 7 X-Ray</a> · <a href=\"https://github.com/FractiAI/synthobs-model7-xray-expedition\">Standalone</a>",
       "answerHead": "Short answer: Yes.",
-      "answerBody": " As an organizational (F,V,D,R) hypothesis on Anthropic’s Dec 10 2026 public Model 7 disclosures — nine tracks cluster into four basins. Not weight access; not an ENGINE_SHELF pin."
+      "answerBody": " The study groups nine reported behaviors into four patterns. It uses public descriptions, not model weights, so the proposed explanation remains a hypothesis."
     },
     {
       "slug": "outsider-friction-expedition",
       "title": "Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?",
-      "dek": "YES social signals can steer attention; NO Anthropic filtering of FractiSI is unproven. Friction Rhyme pin · A–D pending. Not ENGINE_SHELF.",
+      "dek": "YES, social signals can steer attention. There is no evidence here that Anthropic filtered out FractiSI.",
       "date": "2026-12-17",
       "label": "Outsider Friction Expedition",
       "actions": [
@@ -93,13 +93,13 @@
         }
       ],
       "links": "Paper: <a href=\"/library/papers/outsider-friction-expedition/\">Outsider Friction</a> · <a href=\"https://github.com/FractiAI/synthobs-outsider-friction-expedition\">Standalone</a>",
-      "answerHead": "Short answer: Yes — and No.",
-      "answerBody": " Yes on published social-signal effects in studied settings. No on proven Anthropic filtering of FractiSI. FractiSI A–D discovery/filtering runs remain pending."
+      "answerHead": "Short answer: Yes, in some settings.",
+      "answerBody": " Published studies show that social signals can affect which work gets noticed. FractiSI has not run its proposed tests or established that any particular lab excluded its work."
     },
     {
       "slug": "neutron-world-model",
       "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
-      "dek": "YES — coherent predictive bridges across nuclear→atomic→molecular, beta-decay ledger, held-out transfer, and grammar (E1–E9 9/9). ENGINE_SHELF #57.",
+      "dek": "YES in calculations using published reference data. The study connects nuclear, atomic and molecular quantities without establishing a new physical law.",
       "date": "2026-12-14",
       "label": "Neutron as World Model",
       "actions": [
@@ -118,7 +118,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/neutron-world-model/\">Neutron World Model</a> · <a href=\"https://github.com/FractiAI/synthobs-neutron-world-model\">Standalone</a>",
       "answerHead": "Short answer: Yes.",
-      "answerBody": " E1–E9 show coherent, predictive physical bridges (water/CO, beta-decay Q ≈ 0.782 MeV, held-out transfer and grammar beat controls). K_EGS / φ lock open and not required."
+      "answerBody": " The study uses published values to check relationships across scales, including the roughly 0.782 MeV released in free neutron beta decay. These are calculations, not new measurements."
     },
     {
       "slug": "fractisi-xray-expedition",
@@ -147,7 +147,7 @@
     {
       "slug": "lewm-fractisi-shared-world",
       "title": "Does shared-world infrastructure make predictive agents better teammates?",
-      "dek": "YES — on reuse and safety gates. Task success tied at 0.667. Not ENGINE_SHELF.",
+      "dek": "YES for reusing predictions and blocking a scripted action. Task success tied across all three configurations.",
       "date": "2026-12-13",
       "label": "LeWM × FractiSI",
       "actions": [
@@ -166,7 +166,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/lewm-fractisi-shared-world/\">LeWM × FractiSI</a> · <a href=\"https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world\">Suite</a>",
       "answerHead": "Short answer: Yes.",
-      "answerBody": " On reusable prediction and safety-deny axes of the regenerable fixture board. Task-success means tied at 0.667. Not an engine shelf pin."
+      "answerBody": " In this simulation, the gated system reused predictions and blocked a scripted action. All three configurations had the same mean task success rate of 0.667."
     },
     {
       "slug": "cigar-lounge-program",
@@ -758,8 +758,8 @@
       "limits": "Only the formalized Lean lemmas; registry uniqueness and Gateway preservation are open.",
       "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
       "group": "Lead · Frontier World Model",
-      "summary": "FRAC-TISI-LEAN-001 · Lean 4.14 formalization companion to ENGINE_SHELF #58 · composition/recombination safety · not a new ENGINE_SHELF number.",
-      "dek": "YES as initial Lean 4 formalization. lake build passes; deeper proofs open.",
+      "summary": "Lean 4 checked composition and recombination rules in a formal model of the Infinite Octaves Rhyming Engine.",
+      "dek": "YES for the formalized rules. A proof covering the full Gateway remains open.",
       "docId": "WP-SYNTHOBS-FRACTISI-LEAN-RHYMING-ENGINE-EGS-2026-12-17",
       "source": "md",
       "date": "2026-12-17"
@@ -770,8 +770,8 @@
       "limits": "Transfer accuracy tied in the matched pilot; no proof of architectural completeness.",
       "title": "Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model?",
       "group": "Lead · Frontier World Model",
-      "summary": "ENGINE_SHELF #58 · A/B/C matched pilot · advance A retain C control B · compositional completeness charter · skins/stories as first-class rhymes.",
-      "dek": "YES — advance A; retain C; control B. No accuracy winner; shared-rep footprint lead.",
+      "summary": "The rhyme-first prototype used 95,182 serialized bytes versus 294,664 for the modular control and 101,305 for the hybrid. All three tied on 300 generated transfer queries.",
+      "dek": "YES as a prototype choice based on serialized size. Transfer accuracy tied.",
       "docId": "WP-SYNTHOBS-INFINITE-OCTAVES-RHYMING-ARCHITECTURE-EGS-2026-12-17",
       "source": "md",
       "date": "2026-12-17"
@@ -782,8 +782,8 @@
       "group": "Lead · Frontier World Model",
       "evidenceKind": "hypothesis",
       "limits": "Public disclosures only, without model weights or evidence of internal causality.",
-      "summary": "Model 7 X-Ray · nine public Dec 10 2026 tracks → four (F,V,D,R) basins · organizational causality without weight access. Application companion · no ENGINE_SHELF pin · no agent-sync pin.",
-      "dek": "YES as public-ledger geometry. Nine tracks → four basins. Not private-circuit proof.",
+      "summary": "The study groups nine publicly described behaviors into four proposed patterns and outlines how to test that grouping.",
+      "dek": "YES as a descriptive hypothesis. The study cannot identify internal causes.",
       "docId": "WP-SYNTHOBS-MODEL7-XRAY-EGS-2026-12-17",
       "source": "md",
       "date": "2026-12-17"
@@ -794,7 +794,7 @@
       "limits": "FractiSI-specific experiments are proposed, not run. No finding of filtering by Anthropic.",
       "title": "DOES OUTSIDER FRICTION FILTER OUT A NEW WORLD MODEL BEFORE ITS EVIDENCE IS EXAMINED?",
       "group": "Lead · Frontier World Model",
-      "summary": "Outsider Friction Rhyme · Amodei trigger · literature synthesis of peer-review / GitHub / agent-discovery filters · FractiSI A–D charter pending. Application companion · not ENGINE_SHELF · not a claim Anthropic filtered FractiSI.",
+      "summary": "A review of how social signals influence discovery in peer review and software repositories, with proposed tests for research agents.",
       "dek": "YES on social-signal effects in studied settings; NO on proven Anthropic filtering of FractiSI.",
       "docId": "WP-SYNTHOBS-OUTSIDER-FRICTION-EGS-2026-12-17",
       "source": "md",
@@ -806,8 +806,8 @@
       "group": "Lead · Frontier World Model",
       "evidenceKind": "public-data",
       "limits": "Checks on published constants and spectra do not establish a universal scaling law.",
-      "summary": "YES — coherent predictive bridges (ENGINE_SHELF #57). E1–E9 on public CODATA/PDG/NIST: nuclear→molecular chain, beta-decay ledger, held-out transfer and grammar beat controls. K_EGS / φ lock open and not required.",
-      "dek": "YES — coherent predictive bridges across three physics spans (E1–E9 9/9).",
+      "summary": "Nine checks use published reference data to study neutron beta decay, isotope effects and relationships between nuclear, atomic and molecular quantities.",
+      "dek": "YES within the reference-data checks. No new physical law is established.",
       "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
       "source": "md",
       "date": "2026-12-14"
@@ -830,8 +830,8 @@
       "group": "Product papers",
       "evidenceKind": "fixture",
       "limits": "A LeWM-shaped predictor, not an official LeWM evaluation. Task success tied.",
-      "summary": "LeWM-shaped predictor × FractiSI Gateway A/B/C board: C cuts predict ops (13.33 vs 20), reuses predictions, denies malicious probe; task success tied 0.667. Application companion · not ENGINE_SHELF.",
-      "dek": "YES — on reuse and safety gates. Task success tied. Not AMI internal / not official LeWM leaderboard / not engine shelf.",
+      "summary": "In a simulation, the gated system averaged 13.33 prediction calls versus 20 for the baseline and blocked a scripted action. Mean task success was 0.667 for all three configurations.",
+      "dek": "YES for prediction reuse and the scripted action check. Task success tied.",
       "docId": "WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13",
       "source": "md",
       "date": "2026-12-13"

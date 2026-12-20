@@ -55,7 +55,7 @@
       "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
       "date": "2026-12-17",
       "url": "https://fractisi.vercel.app/library/papers/fractisi-lean-rhyming/",
-      "summary": "FRAC-TISI-LEAN-001 · Lean 4.14 formalization companion to ENGINE_SHELF #58 · composition/recombination safety · not a new ENGINE_SHELF number.",
+      "summary": "Lean 4 checked composition and recombination rules in a formal model of the Infinite Octaves Rhyming Engine.",
       "evidenceKind": "formal-proof",
       "limits": "Only the formalized Lean lemmas; registry uniqueness and Gateway preservation are open."
     },
@@ -66,7 +66,7 @@
       "title": "Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model?",
       "date": "2026-12-17",
       "url": "https://fractisi.vercel.app/library/papers/infinite-octaves-rhyming-architecture/",
-      "summary": "ENGINE_SHELF #58 · A/B/C matched pilot · advance A retain C control B · compositional completeness charter · skins/stories as first-class rhymes.",
+      "summary": "The rhyme-first prototype used 95,182 serialized bytes versus 294,664 for the modular control and 101,305 for the hybrid. All three tied on 300 generated transfer queries.",
       "evidenceKind": "fixture",
       "limits": "Transfer accuracy tied in the matched pilot; no proof of architectural completeness."
     },
@@ -77,7 +77,7 @@
       "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
       "date": "2026-12-17",
       "url": "https://fractisi.vercel.app/library/papers/model7-xray-expedition/",
-      "summary": "Model 7 X-Ray · nine public Dec 10 2026 tracks → four (F,V,D,R) basins · organizational causality without weight access. Application companion · no ENGINE_SHELF pin · no agent-sync pin.",
+      "summary": "The study groups nine publicly described behaviors into four proposed patterns and outlines how to test that grouping.",
       "evidenceKind": "hypothesis",
       "limits": "Public disclosures only, without model weights or evidence of internal causality."
     },
@@ -88,7 +88,7 @@
       "title": "DOES OUTSIDER FRICTION FILTER OUT A NEW WORLD MODEL BEFORE ITS EVIDENCE IS EXAMINED?",
       "date": "2026-12-17",
       "url": "https://fractisi.vercel.app/library/papers/outsider-friction-expedition/",
-      "summary": "Outsider Friction Rhyme · Amodei trigger · literature synthesis of peer-review / GitHub / agent-discovery filters · FractiSI A–D charter pending. Application companion · not ENGINE_SHELF · not a claim Anthropic filtered FractiSI.",
+      "summary": "A review of how social signals influence discovery in peer review and software repositories, with proposed tests for research agents.",
       "evidenceKind": "literature-review",
       "limits": "FractiSI-specific experiments are proposed, not run. No finding of filtering by Anthropic."
     },
@@ -99,7 +99,7 @@
       "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
       "date": "2026-12-14",
       "url": "https://fractisi.vercel.app/library/papers/neutron-world-model/",
-      "summary": "YES — coherent predictive bridges (ENGINE_SHELF #57). E1–E9 on public CODATA/PDG/NIST: nuclear→molecular chain, beta-decay ledger, held-out transfer and grammar beat controls. K_EGS / φ lock open and not required.",
+      "summary": "Nine checks use published reference data to study neutron beta decay, isotope effects and relationships between nuclear, atomic and molecular quantities.",
       "evidenceKind": "public-data",
       "limits": "Checks on published constants and spectra do not establish a universal scaling law."
     },
@@ -121,7 +121,7 @@
       "title": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?",
       "date": "2026-12-13",
       "url": "https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/",
-      "summary": "LeWM-shaped predictor × FractiSI Gateway A/B/C board: C cuts predict ops (13.33 vs 20), reuses predictions, denies malicious probe; task success tied 0.667. Application companion · not ENGINE_SHELF.",
+      "summary": "In a simulation, the gated system averaged 13.33 prediction calls versus 20 for the baseline and blocked a scripted action. Mean task success was 0.667 for all three configurations.",
       "evidenceKind": "fixture",
       "limits": "A LeWM-shaped predictor, not an official LeWM evaluation. Task success tied."
     },
