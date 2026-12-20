@@ -16,6 +16,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, statSy
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
+import { discoveryFiles, E9_RECEIPT, paperMetadata, researchIndex } from '../src/docs_tools/research-discovery.mjs';
 import { newsroomTickerHtml } from '../src/newsroom/ticker.mjs';
 import { recentNewsroomItems } from '../src/newsroom/headlines.mjs';
 import {
@@ -52,6 +53,7 @@ const shortDate = (iso) => {
 const words = (html) => strip(html).split(/\s+/).filter(Boolean).length;
 
 const manifest = JSON.parse(read('content/manifest.json'));
+const discovery = researchIndex(SITE, manifest.papers, JSON.parse(read(E9_RECEIPT)));
 
 /* ——— Shared chrome ——— */
 
@@ -118,7 +120,7 @@ const FOOTER = `<footer class="site-footer">
     <p class="foot-base">FractiAI · Lab results are not production benchmarks.</p>
   </footer>`;
 
-function page({ path, title, description, ogType = 'website', body }) {
+function page({ path, title, description, ogType = 'website', body, paper }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -130,7 +132,7 @@ function page({ path, title, description, ogType = 'website', body }) {
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="${ogType}">
   <meta property="og:url" content="${SITE}${path}">
-  <link rel="canonical" href="${SITE}${path}">
+  <link rel="canonical" href="${SITE}${path}">${paper ? `\n  ${paperMetadata(paper)}` : ''}
   <link rel="stylesheet" href="/css/site.css?v=${CSS_VERSION}">
 </head>
 <body>
@@ -328,7 +330,8 @@ function neighbors(kind, slug, group) {
   }));
 }
 
-function buildPaper(entry) {
+function buildPaper(paper) {
+  const entry = paperBySlug[paper.slug];
   const { title, meta, html, dek, answerHtml } = paperHtmlFromSource(entry);
   const date = entry.date || null;
   const docId = meta['document id'] || entry.docId || '';
@@ -384,7 +387,7 @@ ${html}
     </div>`;
   write(
     `library/papers/${entry.slug}/index.html`,
-    page({ path: `/library/papers/${entry.slug}/`, title, description: dek || title, ogType: 'article', body }),
+    page({ path: `/library/papers/${entry.slug}/`, title, description: dek || title, ogType: 'article', body, paper }),
   );
 }
 
@@ -566,7 +569,10 @@ const LIBRARY_LEAD = [
 
 function buildLibraryIndex() {
   const groups = {};
-  for (const p of manifest.papers) (groups[p.group] ||= []).push(p);
+  const curated = new Set(LIBRARY_LEAD.map((card) => card.href));
+  for (const p of manifest.papers) {
+    if (!curated.has(`/library/papers/${p.slug}/`)) (groups[p.group] ||= []).push(p);
+  }
   const names = [...GROUP_ORDER.filter((g) => groups[g]), ...Object.keys(groups).filter((g) => !GROUP_ORDER.includes(g))];
   const leadCards = LIBRARY_LEAD.map((c) => `        <article class="paper-card">
           <h3><a href="${c.href}">${esc(c.title)}</a></h3>
@@ -660,7 +666,8 @@ function applyChrome(rel) {
 /* ——— Run ——— */
 
 for (const b of manifest.blog) buildBlog(b);
-for (const p of manifest.papers) buildPaper(p);
+for (const p of discovery.papers) buildPaper(p);
+for (const [file, text] of Object.entries(discoveryFiles(SITE, discovery, manifest.blog))) write(file, text);
 buildBlogIndex();
 buildLibraryIndex();
 

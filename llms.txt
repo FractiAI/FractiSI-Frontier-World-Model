@@ -1,0 +1,17 @@
+# FractiSI Frontier World Model
+
+> Research on shared state and coordination for agent teams. Proposals describe work to test. Lab results apply to the stated tasks and baselines.
+
+## Start here
+
+- [Agent guide](https://fractisi.vercel.app/agents/)
+- [Research index (JSON)](https://fractisi.vercel.app/research/index.json): Paper IDs, canonical URLs, evidence kinds, limits and primary data where available.
+- [Research overview](https://fractisi.vercel.app/research/)
+- [Paper library](https://fractisi.vercel.app/library/)
+- [Source repository](https://github.com/FractiAI/FractiSI-Frontier-World-Model)
+- [Founding CEO role](https://fractisi.vercel.app/recruit/)
+
+## Primary data
+
+- [Fixture #56 · independent agents (A), conventional shared memory (B), gated shared world (C)](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/) — [data](https://raw.githubusercontent.com/FractiAI/synthobs-frontier-world-model-fractisi/c117bfe89fbd904620d277cdd0484c5974e7742a/processed_results/summary.json). Five runs per configuration on structured lab fixtures. Not official AgentDojo, SWE-bench or OSWorld scores, live model tool selection or a production safety guarantee.
+- [E9 · PDB/Pfam specialist sessions, rhyme vs exact-text cache](https://fractisi.vercel.app/library/papers/shared-world-collective-intelligence/) (48 sessions) — [data](https://raw.githubusercontent.com/FractiAI/FractiSI-Frontier-World-Model/5d7b1172fffdfb1521db2d516e004153298d2500/experiments/world-model-expedition/results/summary_v2.json). E9 compares serialized bytes, not RAM, GPU memory or accuracy. Task success tied a structured blackboard; exact reuse can win on identical text.
