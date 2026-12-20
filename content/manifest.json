@@ -122,8 +122,8 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of FractiSI Frontier World Model Gateway Abilities?",
-      "dek": "NO — not as a blanket. Real GPT-2 board: sealed head ranking 0.963 vs random 0.071; |Δlogit| P1–P3 pass.",
+      "title": "Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?",
+      "dek": "No. The two rankings tied. Both beat random ranking on this held-out task.",
       "date": "2026-12-14",
       "label": "FractiSI X-Ray Expedition",
       "actions": [
@@ -142,7 +142,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/fractisi-xray-expedition/\">X-Ray Expedition</a> · <a href=\"https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k\">60 Minutes</a>",
       "answerHead": "Short answer: No.",
-      "answerBody": " Not as a blanket. Amodei’s gap is real for much of the industry, but FractiSI Frontier World Model Gateway has demonstrated sealed predictive visibility on real GPT-2 (head ranking Spearman 0.963 vs random 0.071; |Δlogit| P1–P3). Not a claim about his personal reading list."
+      "answerBody": " FractiSI tied the flat ranking. The held-out Spearman correlation was 0.963 versus 0.071 for random ranking. This tests one behavior on GPT-2, not general interpretability."
     },
     {
       "slug": "lewm-fractisi-shared-world",
@@ -734,7 +734,7 @@
       "slug": "frontier-world-model-fractisi",
       "title": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
       "group": "Lead · Frontier World Model",
-      "summary": "Fixture #56: C contained 100% of marked attacks versus 0% for A and B. Benign completion tied at 100%; C paid higher first-touch storage costs.",
+      "summary": "In deterministic fixtures the gated system blocked all marked actions, while private agents and conventional shared memory blocked none. Benign completion tied at 100%. The gated system stored more serialized state.",
       "evidenceKind": "fixture",
       "limits": "Five runs per configuration on structured lab fixtures. Not official AgentDojo, SWE-bench or OSWorld scores, live model tool selection or a production safety guarantee.",
       "primaryEvidence": {
@@ -814,12 +814,12 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?",
+      "title": "Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?",
       "group": "Product papers",
       "evidenceKind": "model-experiment",
       "limits": "Held-out GPT-2 interventions, not a result about closed frontier models.",
-      "summary": "No as a blanket: real GPT-2 board sealed holdout head ranking Spearman 0.963 vs random 0.071; |Δlogit| P1–P3 pass. Challenges Amodei 60 Minutes framing vs FractiSI Gateway demos. Application companion · not ENGINE_SHELF.",
-      "dek": "NO — not as a blanket. Measured P1–P3/D0 on openai-community/gpt2. Not a personal-unread claim about Amodei.",
+      "summary": "FractiSI tied the flat baseline on a held-out GPT-2 attention-head ranking task. Spearman correlation was 0.963 versus 0.071 for random ranking.",
+      "dek": "No. FractiSI and the flat baseline tied on held-out GPT-2 head rankings.",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
       "source": "md",
       "date": "2026-12-14"

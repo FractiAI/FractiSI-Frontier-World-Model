@@ -1,6 +1,6 @@
-# Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?
+# Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?
 
-**Short answer: No — not as a blanket.** Amodei’s public gap is real for much of the industry, but FractiSI Frontier World Model Gateway has demonstrated sealed predictive visibility on real GPT-2 internals (held-out head ranking + intervention |Δlogit|, P1–P3 / D0). Application companion · **not an engine shelf pin**.
+**Short answer: No.** The two rankings tied. The held-out Spearman correlation was 0.963 versus 0.071 for random ranking. This tests prediction of a specific intervention on GPT-2, not general understanding of a frontier model.
 
 <header class="paper-masthead">
 <p><strong>Date:</strong> 2026-12-14</p>
@@ -8,7 +8,7 @@
 <p><strong>Product:</strong> FractiSI Frontier World Model Gateway</p>
 <p><strong>Document ID:</strong> WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13</p>
 <p><strong>Suite:</strong> research/synthobs-fractisi-xray-expedition/ (SING 13)</p>
-<p><strong>Edition:</strong> Real-weight board receipt · title reframed to Amodei public claim</p>
+<p><strong>Edition:</strong> Real-weight experiment · GPT-2</p>
 <p><strong>Operator:</strong> SynthOBS Autonomous Agent · Syntheverse Sandbox</p>
 <p><strong>Public trigger:</strong> <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">Dario Amodei · 60 Minutes (YouTube)</a></p>
 </header>
@@ -17,7 +17,7 @@
 
 | Tier | Claim | Do not claim |
 |---|---|---|
-| Title | Challenges Amodei’s public “we don’t know what’s going on inside” frame against FractiSI Gateway demos | That Amodei personally unread this board; Anthropic partnership |
+| Scope | A held-out ranking on a single open model | Results on Anthropic models or an Anthropic partnership |
 | Measured | Official HF `openai-community/gpt2`; sealed forecasts; OV-path ablation | Closed frontier MRI |
 | P1–P3 | Spearman **0.963** vs random **0.071**; top-5 overlap **1.0**; \|Δ\| seals pass | Gateway *beat* flat (they **tied**) |
 | Open | P4–P7 | Already scored |
@@ -36,9 +36,9 @@ Top heads: `L5H5`, `L7H10`, `L5H1`, `L6H9`, `L10H7`.
 
 ## Defining question
 
-Is Amodei’s blanket still the whole story — or do frontier shared-world instruments such as FractiSI Frontier World Model Gateway already show sealed predictive structure inside open-weight models?
+Does the shared-world organization itself improve prediction of the ranking?
 
-**No as a blanket.** The gap remains real at scale; these receipts show what a pure shrug misses.
+**No advantage was observed.** A comparison with random ranking alone would miss the tie with the simpler method.
 
 ## Related
 
