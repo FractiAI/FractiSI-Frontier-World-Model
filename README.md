@@ -1,10 +1,12 @@
 # FractiSI Frontier World Model
 
-FractiSI helps agents work on one project without copying the whole project context for every agent. The Workstation kit stores shared state once, tracks each agent’s changes and flags overlapping edits before integration.
+FractiSI helps AI agents share one record of a project. The Workstation kit stores shared state once, tracks each agent’s changes and flags overlapping edits before integration. We call reusing the same structure across different inputs **rhyme**.
+
+[Website](https://fractisi.vercel.app/) · [Test Drive](https://fractisi.vercel.app/test-drive/) · [Research library](https://fractisi.vercel.app/library/) · [Meet the founders](https://fractisi.vercel.app/company/)
 
 ## [Open role: Founding CEO](https://fractisi.vercel.app/recruit/)
 
-We’re looking for **Player Three**, an **executive rainmaker** who can bring in design partners, turn a pilot into a paying customer and lead fundraising. [Pru Mendez and Daniel Ari Friedman](https://fractisi.vercel.app/company/) lead the technical work: Pru directs product and research; Daniel leads systems audits, integration and verification.
+We’re pre-revenue and looking for **Player Three**, an **executive rainmaker** who can bring in design partners, turn a pilot into a paying customer and lead fundraising. Pru Mendez (Player One) directs product and research. Daniel Ari Friedman (Player Two) leads systems audits, integration and verification.
 
 [Read the role and apply](https://fractisi.vercel.app/recruit/) or [refer someone by email](mailto:valetpru@gmail.com?subject=FractiSI%20Founding%20CEO%20referral). A short introduction and an example of what they’ve built or sold are enough.
 
@@ -13,7 +15,7 @@ We’re looking for **Player Three**, an **executive rainmaker** who can bring i
 - **Research visitors:** [Benchmark results and claim ledger](./docs/benchmarks/RESULTS.md) · [Saved data](./output/data/README.md) · [Reproduction guide](./REPRODUCE.md)
 - **Agents:** [Agent guide](https://fractisi.vercel.app/agents/) · [Research index (JSON)](https://fractisi.vercel.app/research/index.json) · [Repository instructions](./AGENTS.md)
 
-Two questions to start with:
+**Start here:** In a [48-session batch](./experiments/world-model-expedition/results/summary_v2.json#L212-L245) with no exact-text hits, rhyme used 14,882 serialized bytes versus 22,261 for an exact cache (33.1% less). Task success tied a structured shared baseline. [Check those bytes offline](./REPRODUCE.md) or [propose a partner evaluation](https://fractisi.vercel.app/research/#open-evaluation).
 
 1. **Does sharing state save memory?** Compare the [serialized byte counts](./output/data/deterministic/results.json) with [live heap measurements](./output/data/measured/heap.json). The byte-weighted aggregate below includes a workload that retains only part of the input. It is not a DRAM measurement. In the shared-prompt test, a plain object reference matched Tiny Footprint on heap savings.
 2. **What did the action checks catch?** In the [Frontier World Model study](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/), the configuration with action checks blocked the marked attacks while benign tasks still completed. The comparison used scripted fixtures, not live model tool selection. It does not establish general safety or accuracy.

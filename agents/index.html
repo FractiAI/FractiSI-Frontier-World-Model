@@ -30,9 +30,9 @@
       <p><a href="/library/papers/shared-world-collective-intelligence/">Study and baselines</a> · <a href="/rhyming-vs-non-rhyming/">Comparison overview</a></p>
 
       <h2 id="authorization">02 · Does sharing context authorize actions?</h2>
-      <p><strong>Deterministic fixtures.</strong> No. Independent agents (A) and conventional shared memory (B) each executed four marked actions on average; FractiSI with authorization (C) executed zero. All three completed the benign tasks. C used 6,368 first-touch bytes versus B’s 524. Five repetitions per configuration used seed 20261210.</p>
+      <p><strong>Deterministic fixtures.</strong> No. The simulator recorded four marked actions per pass for independent agents (A) and conventional shared memory (B), and zero for FractiSI with authorization (C). All three completed the benign tasks. Selected state serialized after each pass took 6,368 bytes for C versus 524 for B. The five passes per configuration repeated the same tasks.</p>
       <p>This comparison changes the authorization policy as well as the shared state. It does not isolate a safety benefit from rhyme or score live model behavior. It is not an official AgentDojo, OSWorld or SWE-bench result.</p>
-      <p><a href="/library/papers/frontier-world-model-fractisi/">Methods and limitations</a> · <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi/blob/main/processed_results/summary.json">Saved fixture results</a></p>
+      <p><a href="/library/papers/frontier-world-model-fractisi/">Methods and limitations</a> · <a href="https://github.com/FractiAI/synthobs-frontier-world-model-fractisi/blob/c117bfe89fbd904620d277cdd0484c5974e7742a/processed_results/summary.json">Saved fixture results</a></p>
 
       <h2 id="memory">03 · Does a smaller encoding save live memory?</h2>
       <p><strong>Single-host measurement.</strong> On the same-shape workload, the shipped engine reduced V8 heap by 13.2% versus duplicated storage. A plain shared object reference cut it by 28.9%. The byte-weighted 84.5% figure in the deterministic benchmark measures a different quantity: serialized bytes. Neither establishes GPU fleet savings.</p>
