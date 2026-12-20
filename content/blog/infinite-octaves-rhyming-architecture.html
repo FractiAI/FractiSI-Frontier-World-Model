@@ -1,21 +1,22 @@
 <section data-brief="birds-eye">
-<p>Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model — and can the entire World Model be built from rhymes?</p>
-<p>Yes as the leading organizing candidate. A matched A/B/C pilot tied at 100% transfer accuracy; shared-representation A used the least serialized storage in this implementation. Completeness of skins and stories as first-class rhymes is the MVP construction rule, not yet a universal coverage proof.</p>
+<p>Three competing designs for FractiSI’s World Model got every one of 300 matching questions right. The reason researchers recommended building the Infinite Octaves design first came down to how much information the prototype had to store to get those answers.</p>
+<p>In the December 16 pilot, a single shared description of each pattern took about two-thirds fewer bytes to store than separate descriptions for biology, software and infrastructure. A hybrid design came close enough that the team wants to keep testing it alongside the front-runner.</p>
 </section>
 <section data-brief="synthesis">
-<p>Architecture A organizes the World Model through Infinite Octaves rhyming. B keeps independent specialized shelves. C keeps a common rhyme store with specialized engines. Three hundred generated graphs across biological, software, and infrastructure skins produced a perfect accuracy tie. Prototype bytes favored A (95,182) and C (101,305) over B (294,664). Domain laws zeroed for all three when the same inverse-resistance rule was supplied.</p>
-<p>The combined charter treats skins and stories as compound rhymes, not decorative layers, and publishes a nested catalog plus an LLM configuration rhyme (FRAC-TISI-LLM-001) for engine behavior.</p>
+<p>Imagine two networks whose branches connect in exactly the same way. One diagram describes software dependencies, the other a physical distribution system. A computer can reuse the pattern of connections, even though it would need different rules to predict what happens if a branch fails. FractiSI calls that shared pattern, with the differences recorded, a rhyme.</p>
+<p>Researchers generated 300 networks and changed the labels to represent each domain. Design A stored each pattern once and referred back to it. Design B kept separate networks and records linking them. Design C paired a common store with specialized tools for each domain. All three used the same exact check to verify the connections.</p>
 </section>
 <section data-brief="insights">
-<div data-signal="experimental"><p>Seed 20261216 · transfer 300/300/300 · screening 96.85% · domain-law MSE 0 when law supplied · ENGINE_SHELF #58.</p></div>
-<div data-signal="fact"><p>Generated-data pilot. Not NoRA certification. Not physical Wiring Wet Lab. Not production FractiSI.</p></div>
-<div data-signal="interpretation"><p>Advance A, retain C, keep B as control. Organization showed up in footprint first — not in accuracy.</p></div>
+<div data-signal="experimental"><p>The published prototype used 95,182 bytes for A, 294,664 for B and 101,305 for C when written out for storage. Median retrieval times over ten runs ranged from 0.253 to 0.262 seconds, too close for the researchers to name a speed winner.</p></div>
+<div data-signal="experimental"><p>A separate shortcut in the original pilot compared how many connections each point had. It classified 246 of 254 pairs correctly but mistook eight different networks for matches. A second test gave all three designs the same rule for dividing current among branches according to resistance. All three then solved all 500 generated cases exactly.</p></div>
+<div data-signal="interpretation"><p>The storage ranking depends on how the team encodes the data. In a separate run recorded alongside the pilot, the hybrid used the fewest bytes. Both shared designs still took less space than the modular one. Removing duplicates from the modular store could narrow that gap.</p></div>
 </section>
 <section data-brief="implications">
-<p>Teams that duplicate world copies across domains pay sync and storage tax. A shared rhyme grammar can cut that tax if differences and mechanisms stay explicit. Next boards must test ambiguity, causality, recombination, and multi-agent coordination.</p>
+<p>For an engineering team, the case for sharing is strongest where many applications repeat the same structure. The eight false matches explain why a quick resemblance check alone would be a poor basis for combining their records.</p>
+<p>The harder design question is whether the same approach can represent an entire story, including who acted, when and why. Matching networks with different labels leaves that question unanswered.</p>
 </section>
 <section data-brief="orientation">
-<p>Reproduce: <code>npm run research:synthobs-infinite-octaves-rhyming-architecture</code>.</p>
-<p><a href="/library/papers/infinite-octaves-rhyming-architecture/">Paper</a> · <a href="https://github.com/FractiAI/synthobs-infinite-octaves-rhyming-architecture">Standalone</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
+<p>The researchers propose keeping B as the comparison and asking all three designs to reconstruct more complex cases. A useful test would give them similar sequences of events with different causes and check whether each preserves the distinction.</p>
+<p><a href="/library/papers/infinite-octaves-rhyming-architecture/">Architecture paper</a> · <a href="https://github.com/FractiAI/synthobs-infinite-octaves-rhyming-architecture">Experiment and results</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
 </section>
-<p class="honesty">ENGINE_SHELF #58 · matched A/B/C generated-graph pilot · no accuracy winner · footprint favors shared-rep A/C in this implementation · compositional completeness remains experimental · Φ_EGS catalog nesting only.</p>
+<p class="honesty">The pilot used generated data. Serialized bytes measure the size of saved records, not working memory or production costs. The researchers supplied the physical rule; no design had to discover it.</p>
