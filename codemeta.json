@@ -1,10 +1,11 @@
 {
   "@context": "https://w3id.org/codemeta/3.0",
   "@type": "SoftwareSourceCode",
-  "name": "FractiSI Multi-Agent Workstation",
-  "description": "FractiSI Multi-Agent workstation kit \u2014 shared-world intelligence and convergence for agent fleets; Tiny Footprint Layer A core; reproducible benchmarks.",
-  "version": "0.1.0",
-  "codeRepository": "https://github.com/FractiAI/FractiSI-Multi-Agent",
+  "name": "FractiSI Frontier World Model",
+  "description": "Workstation kit for coordinating agents through shared project state and per-agent changes, with Tiny Footprint benchmarks and saved results.",
+  "version": "0.2.0",
+  "url": "https://fractisi.vercel.app/",
+  "codeRepository": "https://github.com/FractiAI/FractiSI-Frontier-World-Model",
   "programmingLanguage": [
     "JavaScript",
     "Python"

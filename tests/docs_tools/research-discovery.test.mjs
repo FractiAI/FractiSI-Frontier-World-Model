@@ -12,6 +12,20 @@ const receipt = JSON.parse(read(E9_RECEIPT));
 const index = researchIndex(site, manifest.papers, receipt);
 const bySlug = (slug) => index.papers.find((p) => p.slug === slug);
 const flagship = bySlug('frontier-world-model-fractisi');
+
+test('software citation, CodeMeta, package and research index agree on project identity', () => {
+  const software = JSON.parse(read('codemeta.json'));
+  const pkg = JSON.parse(read('package.json'));
+  const citation = read('CITATION.cff').split(/\r?\n/);
+  assert.equal(software.version, pkg.version);
+  assert.equal(software.url, pkg.homepage);
+  assert.equal(software.name, index.project);
+  assert.equal(software.codeRepository, index.links.repository);
+  assert.equal(pkg.repository.url, `git+${software.codeRepository}.git`);
+  assert.ok(citation.includes(`title: ${software.name}`));
+  assert.ok(citation.includes(`version: ${software.version}`));
+  assert.ok(citation.includes(`repository-code: ${software.codeRepository}`));
+});
 const jsonLd = (html) => JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]);
 
 test('the public index includes unique document IDs and distinguishes proposals from results', () => {
