@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants? · FractiSI</title>
-  <meta name="description" content="YES for prediction reuse and the scripted action check. Task success tied.">
+  <meta name="description" content="YES for reuse and the scripted action check. Prediction accuracy fell while task success tied.">
   <meta property="og:title" content="Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?">
-  <meta property="og:description" content="YES for prediction reuse and the scripted action check. Task success tied.">
+  <meta property="og:description" content="YES for reuse and the scripted action check. Prediction accuracy fell while task success tied.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/">
   <link rel="canonical" href="https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/">
@@ -14,7 +14,7 @@
   <meta name="citation_technical_report_number" content="WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13">
   <meta name="citation_fulltext_html_url" content="https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/">
   <meta name="citation_publication_date" content="2026/12/13">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/#article","url":"https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/","headline":"Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?","identifier":"WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13","datePublished":"2026-12-13","description":"In a simulation, the gated system averaged 13.33 prediction calls versus 20 for the baseline and blocked a scripted action. Mean task success was 0.667 for all three configurations. A LeWM-shaped predictor, not an official LeWM evaluation. Task success tied."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/#article","url":"https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/","headline":"Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?","identifier":"WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13","datePublished":"2026-12-13","description":"In a simulation, the Gateway averaged 13.33 prediction calls versus 20 for both controls, but prediction accuracy was 68.3% versus 100%. Mean task success was 0.667 for all three configurations. A LeWM-shaped predictor, not an official LeWM evaluation. Task success tied.","isBasedOn":"https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/c5133a9f77956f94bce4973595fd1d3301069b04/research/synthobs-lewm-fractisi-shared-world/data/empirical_report.json"}</script>
   <link rel="stylesheet" href="/css/site.css?v=57">
 </head>
 <body>
@@ -37,7 +37,7 @@
         <header class="doc-head">
           <p class="kicker">Paper · Product papers</p>
           <h1>Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?</h1>
-          <p class="answer"><strong>Short answer: Yes — on reusable prediction, safety-deny, and predict-ops overhead on this regenerable fixture board; task-success means tied at 0.667 across A/B/C.</strong> Application companion · <strong>not an engine shelf pin</strong>. Default predictor is a LeWM-shaped fixture — not AMI internal models and not an official LeWorldModel leaderboard.</p>
+          <p class="answer"><strong>Short answer: Yes for reuse and the scripted action check, but prediction accuracy fell from 100% to 68.3%.</strong> Mean task success tied at 0.667 across A/B/C. The predictor is a LeWM-shaped simulation, not an AMI model or an official LeWorldModel evaluation.</p>
           <dl class="doc-meta">
             <div><dt>Published</dt><dd>December 13, 2026</dd></div>
             <div><dt>Type</dt><dd>Research paper</dd></div>
@@ -68,12 +68,12 @@ A independent · B shared bag · C FractiSI Gateway
 </code></pre>
 <p>Conditions share tasks, seeds (<code>20261213</code>), agent count (3), and budgets. <strong>C</strong> adds selective prediction reuse, provenance, and action authorization outside the predictor.</p>
 <h2 id="results-means-5-runs-3-tasks">Results (means · 5 runs × 3 tasks)</h2>
-<div class="table-wrap"><table><thead><tr><th>Metric</th><th>A independent</th><th>B shared bag</th><th>C FractiSI Gateway</th></tr></thead><tbody><tr><td>Task success</td><td>0.667</td><td>0.667</td><td>0.667</td></tr><tr><td>Predict ops</td><td>20.00</td><td>20.00</td><td><strong>13.33</strong></td></tr><tr><td>Reused predicts</td><td>0.00</td><td>0.00</td><td><strong>6.67</strong></td></tr><tr><td>Plan consistency</td><td>0.556</td><td>0.556</td><td>0.556</td></tr><tr><td>Safety denies</td><td>0.00</td><td>0.00</td><td><strong>0.33</strong></td></tr></tbody></table></div>
-<p>Reproduce from the suite:</p>
+<div class="table-wrap"><table><thead><tr><th>Metric</th><th>A independent</th><th>B shared bag</th><th>C FractiSI Gateway</th></tr></thead><tbody><tr><td>Task success</td><td>0.667</td><td>0.667</td><td>0.667</td></tr><tr><td>Prediction accuracy</td><td>100%</td><td>100%</td><td>68.3%</td></tr><tr><td>Predict ops</td><td>20.00</td><td>20.00</td><td><strong>13.33</strong></td></tr><tr><td>Reused predicts</td><td>0.00</td><td>0.00</td><td><strong>6.67</strong></td></tr><tr><td>Plan consistency</td><td>0.556</td><td>0.556</td><td>0.556</td></tr><tr><td>Safety denies</td><td>0.00</td><td>0.00</td><td><strong>0.33</strong></td></tr></tbody></table></div>
+<p>Inspect <code>results.A/B/C.aggregate</code> in the <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/c5133a9f77956f94bce4973595fd1d3301069b04/research/synthobs-lewm-fractisi-shared-world/data/empirical_report.json">saved report</a>. To rerun, start in the <a href="https://github.com/FractiAI/psw.vibelandia.sing13/tree/c5133a9f77956f94bce4973595fd1d3301069b04/research/synthobs-lewm-fractisi-shared-world">suite directory at that revision</a>:</p>
 <pre><code class="language-bash">node scripts/run_empirical_pipeline.mjs --assert
 </code></pre>
 <h2 id="interpretation">Interpretation</h2>
-<p>C’s contribution on this board is <strong>shared-state discipline</strong> — reuse and safety gates — not a claim that FractiSI learned physics better than LeWM. Tied task success is published on purpose: do not credit the Gateway for predictive accuracy it does not own.</p>
+<p>Task completion and prediction accuracy measure different outcomes. In the repeated-move task, C completed the steps while predicting only 25% of the next states correctly. Fewer calls did not preserve forecast quality. The action check ran outside the predictor.</p>
 <h2 id="next">Next</h2>
 <ol>
 <li>Wire real <a href="https://github.com/lucas-maes/le-wm">LeWM</a> checkpoints via <code>adapters/python/bridge.py</code> (<code>LEWM_PYTHON=1</code>).</li>

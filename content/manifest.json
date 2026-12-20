@@ -147,7 +147,7 @@
     {
       "slug": "lewm-fractisi-shared-world",
       "title": "Does shared-world infrastructure make predictive agents better teammates?",
-      "dek": "YES for reusing predictions and blocking a scripted action. Task success tied across all three configurations.",
+      "dek": "YES for reuse, but prediction accuracy fell to 68.3% from 100% in the simulation. Task success tied.",
       "date": "2026-12-13",
       "label": "LeWM × FractiSI",
       "actions": [
@@ -166,7 +166,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/lewm-fractisi-shared-world/\">LeWM × FractiSI</a> · <a href=\"https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world\">Suite</a>",
       "answerHead": "Short answer: Yes.",
-      "answerBody": " In this simulation, the gated system reused predictions and blocked a scripted action. All three configurations had the same mean task success rate of 0.667."
+      "answerBody": " The gated system reused predictions and blocked a scripted action. Mean prediction accuracy was 68.3% versus 100% for both controls. All three configurations had the same mean task success rate of 0.667."
     },
     {
       "slug": "cigar-lounge-program",
@@ -830,8 +830,19 @@
       "group": "Product papers",
       "evidenceKind": "fixture",
       "limits": "A LeWM-shaped predictor, not an official LeWM evaluation. Task success tied.",
-      "summary": "In a simulation, the gated system averaged 13.33 prediction calls versus 20 for the baseline and blocked a scripted action. Mean task success was 0.667 for all three configurations.",
-      "dek": "YES for prediction reuse and the scripted action check. Task success tied.",
+      "summary": "In a simulation, the Gateway averaged 13.33 prediction calls versus 20 for both controls, but prediction accuracy was 68.3% versus 100%. Mean task success was 0.667 for all three configurations.",
+      "dek": "YES for reuse and the scripted action check. Prediction accuracy fell while task success tied.",
+      "primaryEvidence": {
+        "label": "LeWM-shaped fixture · fewer prediction calls, lower accuracy and unchanged task success",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/c5133a9f77956f94bce4973595fd1d3301069b04/research/synthobs-lewm-fractisi-shared-world/data/empirical_report.json",
+        "jsonPointers": [
+          "/predictorDefault",
+          "/conditions",
+          "/results/A/aggregate",
+          "/results/B/aggregate",
+          "/results/C/aggregate"
+        ]
+      },
       "docId": "WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13",
       "source": "md",
       "date": "2026-12-13"

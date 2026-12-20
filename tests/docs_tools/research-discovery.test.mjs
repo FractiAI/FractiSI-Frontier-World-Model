@@ -73,6 +73,19 @@ test('fixture #56 links to the pinned A/B/C summary, separately from live model 
   }
 });
 
+test('the prediction-reuse fixture reports the accuracy loss alongside fewer calls', () => {
+  const paper = bySlug('lewm-fractisi-shared-world');
+  assert.equal(paper.evidenceKind, 'fixture');
+  assert.match(paper.primaryEvidence.url, /\/[0-9a-f]{40}\/research\/synthobs-lewm-fractisi-shared-world\/data\/empirical_report\.json$/);
+  for (const config of ['A', 'B', 'C']) {
+    assert.ok(paper.primaryEvidence.jsonPointers.includes(`/results/${config}/aggregate`));
+  }
+  assert.match(paper.summary, /13\.33.*20.*68\.3%.*100%/);
+  for (const dir of ['blog', 'library/papers']) {
+    assert.match(read(`${dir}/${paper.slug}/index.html`), /68\.3%/);
+  }
+});
+
 test('the migrated flagship keeps the appendix and appears only once as a library card', () => {
   const library = read('library/index.html');
   const cards = [...library.matchAll(/<article class="paper-card">[\s\S]*?<\/article>/g)];

@@ -121,9 +121,20 @@
       "title": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?",
       "date": "2026-12-13",
       "url": "https://fractisi.vercel.app/library/papers/lewm-fractisi-shared-world/",
-      "summary": "In a simulation, the gated system averaged 13.33 prediction calls versus 20 for the baseline and blocked a scripted action. Mean task success was 0.667 for all three configurations.",
+      "summary": "In a simulation, the Gateway averaged 13.33 prediction calls versus 20 for both controls, but prediction accuracy was 68.3% versus 100%. Mean task success was 0.667 for all three configurations.",
       "evidenceKind": "fixture",
-      "limits": "A LeWM-shaped predictor, not an official LeWM evaluation. Task success tied."
+      "limits": "A LeWM-shaped predictor, not an official LeWM evaluation. Task success tied.",
+      "primaryEvidence": {
+        "label": "LeWM-shaped fixture · fewer prediction calls, lower accuracy and unchanged task success",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/c5133a9f77956f94bce4973595fd1d3301069b04/research/synthobs-lewm-fractisi-shared-world/data/empirical_report.json",
+        "jsonPointers": [
+          "/predictorDefault",
+          "/conditions",
+          "/results/A/aggregate",
+          "/results/B/aggregate",
+          "/results/C/aggregate"
+        ]
+      }
     },
     {
       "id": "lecun-jepa-fractisi-complement",

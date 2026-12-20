@@ -1,6 +1,6 @@
 # Does Shared-World Infrastructure Make Predictive (JEPA / LeWM-Shaped) Agents More Effective Multi-Agent Participants?
 
-**Short answer: Yes — on reusable prediction, safety-deny, and predict-ops overhead on this regenerable fixture board; task-success means tied at 0.667 across A/B/C.** Application companion · **not an engine shelf pin**. Default predictor is a LeWM-shaped fixture — not AMI internal models and not an official LeWorldModel leaderboard.
+**Short answer: Yes for reuse and the scripted action check, but prediction accuracy fell from 100% to 68.3%.** Mean task success tied at 0.667 across A/B/C. The predictor is a LeWM-shaped simulation, not an AMI model or an official LeWorldModel evaluation.
 
 <header class="paper-masthead">
 <p><strong>Date:</strong> 2026-12-13</p>
@@ -43,12 +43,13 @@ Conditions share tasks, seeds (`20261213`), agent count (3), and budgets. **C** 
 | Metric | A independent | B shared bag | C FractiSI Gateway |
 |--------|--------------:|-------------:|-------------------:|
 | Task success | 0.667 | 0.667 | 0.667 |
+| Prediction accuracy | 100% | 100% | 68.3% |
 | Predict ops | 20.00 | 20.00 | **13.33** |
 | Reused predicts | 0.00 | 0.00 | **6.67** |
 | Plan consistency | 0.556 | 0.556 | 0.556 |
 | Safety denies | 0.00 | 0.00 | **0.33** |
 
-Reproduce from the suite:
+Inspect `results.A/B/C.aggregate` in the [saved report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/c5133a9f77956f94bce4973595fd1d3301069b04/research/synthobs-lewm-fractisi-shared-world/data/empirical_report.json). To rerun, start in the [suite directory at that revision](https://github.com/FractiAI/psw.vibelandia.sing13/tree/c5133a9f77956f94bce4973595fd1d3301069b04/research/synthobs-lewm-fractisi-shared-world):
 
 ```bash
 node scripts/run_empirical_pipeline.mjs --assert
@@ -56,7 +57,7 @@ node scripts/run_empirical_pipeline.mjs --assert
 
 ## Interpretation
 
-C’s contribution on this board is **shared-state discipline** — reuse and safety gates — not a claim that FractiSI learned physics better than LeWM. Tied task success is published on purpose: do not credit the Gateway for predictive accuracy it does not own.
+Task completion and prediction accuracy measure different outcomes. In the repeated-move task, C completed the steps while predicting only 25% of the next states correctly. Fewer calls did not preserve forecast quality. The action check ran outside the predictor.
 
 ## Next
 
