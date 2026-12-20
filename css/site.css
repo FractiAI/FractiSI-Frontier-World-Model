@@ -178,7 +178,12 @@ h2, h3 { font-family: var(--sans); text-wrap: balance; }
 .stage-copy strong { color: #fff; }
 .stage-links { display: flex; gap: .65rem 1.4rem; flex-wrap: wrap; margin: 1.4rem 0 0; font-size: .92rem; }
 .stage-links a { color: #b7e7d3; text-decoration-color: #5f9483; }
-.stage-visual { width: 100%; mix-blend-mode: lighten; }
+.stage-visual {
+  width: 100%;
+  mask-image: linear-gradient(to right, transparent, black 4% 96%, transparent),
+              linear-gradient(to bottom, transparent, black 6% 94%, transparent);
+  mask-composite: intersect;
+}
 .stage :focus-visible, .invite :focus-visible, .site-footer :focus-visible { outline-color: #f6cb80; }
 .feature.founders { padding-block: clamp(2.5rem, 5vw, 5rem); gap: clamp(1.5rem, 4vw, 4rem); }
 .founders h2 { line-height: 1.15; font-size: clamp(1.8rem, 3vw, 2.45rem); }
