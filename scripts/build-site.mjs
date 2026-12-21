@@ -30,7 +30,7 @@ import {
 } from '../src/newsroom/executive-brief.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const CSS_VERSION = '59';
+const CSS_VERSION = '60';
 const SITE = 'https://fractisi.vercel.app';
 
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
@@ -59,6 +59,7 @@ const discovery = researchIndex(SITE, manifest.papers, JSON.parse(read(E9_RECEIP
 /* ——— Shared chrome ——— */
 
 const NAV = [
+  ['/#inside-ai', 'Inside AI demo'],
   ['/research/', 'Research'],
   ['/library/', 'Library'],
   ['/agents/', 'Agent guide'],
@@ -90,7 +91,7 @@ const FOOTER = `<footer class="site-footer">
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="wordmark" href="/">FractiSI</a>
-        <p>FractiSI Frontier World Model<br>Shared state for teams of AI agents.</p>
+        <p>FractiSI Frontier World Model<br>Inside AI models and the teams that study them.</p>
       </div>
       <nav aria-label="Product">
         <h2>Product</h2>
@@ -101,6 +102,7 @@ const FOOTER = `<footer class="site-footer">
       </nav>
       <nav aria-label="Research">
         <h2>Research</h2>
+        <a href="/#inside-ai">Inside AI demo</a>
         <a href="/research/">Overview</a>
         <a href="/library/">Library</a>
         <a href="/blog/">News</a>
@@ -610,13 +612,13 @@ ${cards}
       <header class="index-head">
         <p class="kicker">Library</p>
         <h1>Papers</h1>
-        <p class="dek">FractiSI Frontier World Model research includes experiments, simulations, formal work and proposals. Start with the <a href="/agents/">evidence guide</a> or browse the <a href="/research/index.json">machine-readable index</a>.</p>
+        <p class="dek">Start with the <a href="/#inside-ai">Qwen3 layer demo</a> and the <a href="/library/papers/fractisi-xray-expedition/">GPT-2 attention study</a>. For other experiments, simulations and proposals, see the <a href="/agents/">evidence guide</a> or <a href="/research/index.json">machine-readable index</a>.</p>
         ${editorialPlate('library')}
       </header>
 ${leadSection}
 ${sections}
     </section>`;
-  write('library/index.html', page({ path: '/library/', title: 'Library', description: 'Papers behind FractiSI Frontier World Model Gateway: shared-world research, wiring wet lab, Tiny Gateway labs, and architecture.', body }));
+  write('library/index.html', page({ path: '/library/', title: 'Library', description: 'FractiSI research on model interpretability, shared state for AI agents and the experiments behind the Gateway.', body }));
 }
 
 /* ——— Apply chrome to hand-written pages ——— */

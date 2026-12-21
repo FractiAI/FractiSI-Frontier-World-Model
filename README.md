@@ -1,23 +1,28 @@
 # FractiSI Frontier World Model
 
-<a href="https://fractisi.vercel.app/"><img align="right" width="280" src="./media/retro-world.webp" alt="Three satellites orbit one shared globe."></a>
+<a href="https://fractisi.vercel.app/#inside-ai"><img align="right" width="280" src="./media/retro-lens.webp" alt="An observer looks through a telescope. Open the Inside AI demo."></a>
 
-FractiSI helps AI agents share one record of a project. The Workstation kit stores shared state once, tracks each agent’s changes and flags overlapping edits before integration. We call reusing the same structure across different inputs **rhyme**.
+**What happens inside today’s AI models?** For “The capital of Italy is”, Qwen3-0.6B-Base ranked “Rome” first. When we skipped layer 22, “Milan” took its place.
 
-[Website](https://fractisi.vercel.app/) · [Test Drive](https://fractisi.vercel.app/test-drive/) · [Research library](https://fractisi.vercel.app/library/) · [Meet the founders](https://fractisi.vercel.app/company/)
+[**Try the Inside AI demo →**](https://fractisi.vercel.app/#inside-ai) Choose a prompt, skip a layer or inspect a projection of its internal state. The demo replays [three measured examples](./research/inside-ai.json), not live inference. [Reproduce the traces](./REPRODUCE.md) · [Research library](https://fractisi.vercel.app/library/) · [Meet the founders](https://fractisi.vercel.app/company/)
 
 ## [Open role: Founding CEO](https://fractisi.vercel.app/recruit/)
 
-We’re pre-revenue and looking for **Player Three**, an **executive rainmaker** who can bring in design partners, turn a pilot into a paying customer and lead fundraising. Pru Mendez (Player One) directs product and research. Daniel Ari Friedman (Player Two) leads systems audits, integration and verification.
+We’re pre-revenue and looking for **Player Three**, an **executive rainmaker** who can take the demo to an AI lab, win a pilot, close the first customer and lead fundraising. Pru Mendez (Player One) directs product and research. Daniel Ari Friedman (Player Two) leads systems audits, integration and verification.
 
 [Read the role and apply](https://fractisi.vercel.app/recruit/) or [refer someone by email](mailto:valetpru@gmail.com?subject=FractiSI%20Founding%20CEO%20referral). A short introduction and an example of what they’ve built or sold are enough.
 
 ## Check the evidence without installing anything
 
+- **Model interpretability:** [Qwen3 layer measurements](./research/inside-ai.json) · [GPT-2 X-Ray study](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/). FractiSI tied the simpler method on held-out attention rankings. The study separately tested three heads by intervention. Neither experiment explains a closed model.
 - **Research visitors:** [Benchmark results and claim ledger](./docs/benchmarks/RESULTS.md) · [Saved data](./output/data/README.md) · [Reproduction guide](./REPRODUCE.md)
 - **Agents:** [Agent guide](https://fractisi.vercel.app/agents/) · [Research index (JSON)](https://fractisi.vercel.app/research/index.json) · [Repository instructions](./AGENTS.md)
 
-**Start here:** In a [48-session batch](./experiments/world-model-expedition/results/summary_v2.json#L212-L245) with no exact-text hits, rhyme used 14,882 serialized bytes versus 22,261 for an exact cache (33.1% less). Task success tied a structured shared baseline. [Check those bytes offline](./REPRODUCE.md) or [propose a partner evaluation](https://fractisi.vercel.app/research/#open-evaluation).
+## Shared state for agent teams
+
+The Workstation kit stores shared state once, tracks each agent’s changes and flags overlapping edits before integration. We call reusing the same structure across different inputs **rhyme**. [Take the multi-agent Test Drive](https://fractisi.vercel.app/test-drive/).
+
+In a [48-session batch](./experiments/world-model-expedition/results/summary_v2.json#L212-L245) with no exact-text hits, rhyme used 14,882 serialized bytes versus 22,261 for an exact cache (33.1% less). Task success tied a structured shared baseline. [Check those bytes offline](./REPRODUCE.md) or [propose a partner evaluation](https://fractisi.vercel.app/research/#open-evaluation).
 
 1. **Does sharing state save memory?** Compare the [serialized byte counts](./output/data/deterministic/results.json) with [live heap measurements](./output/data/measured/heap.json). The byte-weighted aggregate below includes a workload that retains only part of the input. It is not a DRAM measurement. In the shared-prompt test, a plain object reference matched Tiny Footprint on heap savings.
 2. **What did the action checks catch?** In the [Frontier World Model study](https://fractisi.vercel.app/library/papers/frontier-world-model-fractisi/), the configuration with action checks blocked the marked attacks while benign tasks still completed. The comparison used scripted fixtures, not live model tool selection. It does not establish general safety or accuracy.

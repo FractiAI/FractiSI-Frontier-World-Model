@@ -817,7 +817,12 @@
       "title": "Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?",
       "group": "Product papers",
       "evidenceKind": "model-experiment",
-      "limits": "Held-out GPT-2 interventions, not a result about closed frontier models.",
+      "limits": "Attention rankings on 24 held-out GPT-2 prompts; three heads tested separately on 12 of them. Not a result about closed frontier models.",
+      "primaryEvidence": {
+        "label": "GPT-2 · attention rankings and three head interventions",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/47e6ee0e03f1bccc7904ff99d6914bda8ef7a2bd/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json",
+        "jsonPointers": ["/P1", "/P2", "/P3"]
+      },
       "summary": "FractiSI tied the flat baseline on a held-out GPT-2 attention-head ranking task. Spearman correlation was 0.963 versus 0.071 for random ranking.",
       "dek": "No. FractiSI and the flat baseline tied on held-out GPT-2 head rankings.",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
