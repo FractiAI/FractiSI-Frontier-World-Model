@@ -5,7 +5,7 @@ export function percent(value) {
 
 export function tokenLabel(token) {
   if (token === ' ') return '[space]';
-  if (/^_+$/.test(token.trim())) return `“${token.trim()}”`;
+  if (/^_+$/.test(token.trim())) return `${token.trim().length} underscores`;
   return token.trim();
 }
 

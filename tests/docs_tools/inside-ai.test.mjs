@@ -33,7 +33,7 @@ test('both views map each layer to its measured readout for all country choices'
     assert.equal(readLayer(trace, 'lens', 28).changed, trace.final.topToken.trim());
   }
   assert.equal(tokenLabel(' '), '[space]');
-  assert.equal(tokenLabel(' ____'), '“____”');
+  assert.equal(tokenLabel('____'), '4 underscores');
   assert.equal(percent(1e-7), '<0.05%');
 });
 
