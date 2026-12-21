@@ -115,7 +115,7 @@ export function discoveryFiles(site, index, blog) {
 ## Start here
 
 - [Inside AI demo](${links.demo}): [Qwen3-0.6B-Base traces](${links.traces}) from three prompts. Compare the unmodified next token with single-layer skips and logit-lens projections. Recorded measurements, not live inference or private reasoning.
-- [GPT-2 see-inside study](${site}/library/papers/fractisi-xray-expedition/): On real book text, the flat causal forecast scored 0.809 and FractiSI scored 0.808. The leading heads were measured by ablation.
+- [GPT-2 visibility study](${site}/library/papers/fractisi-xray-expedition/): On later book chapters, a causal map from earlier chapters scored 0.551 against 0.140 for attention. FractiSI scored 0.553 and did not beat that carry-forward.
 - [Agent guide](${links.agents})
 - [Research index (JSON)](${indexUrl}): Paper IDs, canonical URLs, evidence kinds, limits and primary data where available.
 - [Research overview](${links.research})

@@ -122,8 +122,8 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Can We See Better Inside GPT-2 Using FractiSI?",
-      "dek": "NO. On real book text, the flat causal forecast scored 0.809 and FractiSI scored 0.808.",
+      "title": "Can We See GPT-2 Head Effects Beyond Today's Attention View?",
+      "dek": "YES beyond attention. A causal map from earlier chapters scored 0.551 on later chapters, against 0.140 for attention. FractiSI did not beat that carry-forward.",
       "date": "2026-12-21",
       "label": "FractiSI X-Ray Expedition",
       "actions": [
@@ -141,8 +141,8 @@
         }
       ],
       "links": "Paper: <a href=\"/library/papers/fractisi-xray-expedition/\">X-Ray Expedition</a> · <a href=\"https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k\">60 Minutes</a>",
-      "answerHead": "Short answer: No.",
-      "answerBody": " We can see which GPT-2 heads move the next-token score on real book text. The flat causal forecast scored 0.809 and FractiSI scored 0.808. This is one open model, not a closed frontier system."
+      "answerHead": "Short answer: Yes.",
+      "answerBody": " Beyond attention. A causal map from earlier chapters matched later GPT-2 head effects at 0.551, against 0.140 for attention on those chapters. FractiSI scored 0.553 and did not beat that carry-forward. This is one open model, not a closed frontier system."
     },
     {
       "slug": "lewm-fractisi-shared-world",
@@ -814,17 +814,17 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Can We See Better Inside GPT-2 Using FractiSI?",
+      "title": "Can We See GPT-2 Head Effects Beyond Today's Attention View?",
       "group": "Product papers",
       "evidenceKind": "model-experiment",
-      "limits": "Full-head causal maps on 24 held-out windows of Pride and Prejudice, after forecasts were sealed from 24 earlier windows. Not a result about closed frontier models.",
+      "limits": "Chapter-shift causal maps on 32 later windows of Pride and Prejudice, after forecasts were sealed from 32 opening windows. Not a result about closed frontier models.",
       "primaryEvidence": {
-        "label": "GPT-2 · causal head maps on real book text",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/a4da108c6b0380b22667a95e67b6937bc8264ec8/research/synthobs-fractisi-xray-expedition/data/see_inside_report.json",
-        "jsonPointers": ["/seeing", "/comparison"]
+        "label": "GPT-2 · visibility beyond attention on later book chapters",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/00aeb2e25110bb47e170c42fde40e96218b091d6/research/synthobs-fractisi-xray-expedition/data/visibility_report.json",
+        "jsonPointers": ["/today", "/forecast", "/reconstruction", "/where"]
       },
-      "summary": "On real Pride and Prejudice text, the flat causal forecast scored 0.809 and FractiSI scored 0.808. Random ranking scored −0.021.",
-      "dek": "No. FractiSI did not predict the GPT-2 causal map better than a flat forecast.",
+      "summary": "On later Pride and Prejudice chapters, a causal map from earlier chapters scored 0.551 against 0.140 for attention. FractiSI scored 0.553 and did not beat that carry-forward.",
+      "dek": "Beyond attention, yes. FractiSI did not beat the flat causal carry-forward.",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
       "source": "md",
       "date": "2026-12-21"

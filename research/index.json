@@ -109,18 +109,20 @@
       "id": "fractisi-xray-expedition",
       "slug": "fractisi-xray-expedition",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
-      "title": "Can We See Better Inside GPT-2 Using FractiSI?",
+      "title": "Can We See GPT-2 Head Effects Beyond Today's Attention View?",
       "date": "2026-12-21",
       "url": "https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/",
-      "summary": "On real Pride and Prejudice text, the flat causal forecast scored 0.809 and FractiSI scored 0.808. Random ranking scored −0.021.",
+      "summary": "On later Pride and Prejudice chapters, a causal map from earlier chapters scored 0.551 against 0.140 for attention. FractiSI scored 0.553 and did not beat that carry-forward.",
       "evidenceKind": "model-experiment",
-      "limits": "Full-head causal maps on 24 held-out windows of Pride and Prejudice, after forecasts were sealed from 24 earlier windows. Not a result about closed frontier models.",
+      "limits": "Chapter-shift causal maps on 32 later windows of Pride and Prejudice, after forecasts were sealed from 32 opening windows. Not a result about closed frontier models.",
       "primaryEvidence": {
-        "label": "GPT-2 · causal head maps on real book text",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/a4da108c6b0380b22667a95e67b6937bc8264ec8/research/synthobs-fractisi-xray-expedition/data/see_inside_report.json",
+        "label": "GPT-2 · visibility beyond attention on later book chapters",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/00aeb2e25110bb47e170c42fde40e96218b091d6/research/synthobs-fractisi-xray-expedition/data/visibility_report.json",
         "jsonPointers": [
-          "/seeing",
-          "/comparison"
+          "/today",
+          "/forecast",
+          "/reconstruction",
+          "/where"
         ]
       }
     },

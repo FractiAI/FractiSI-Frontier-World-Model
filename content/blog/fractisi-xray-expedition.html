@@ -1,21 +1,21 @@
 <section data-brief="birds-eye">
-<p>The earlier GPT-2 tests ranked attention heads on generated prompts. Seeing inside a model means knowing which heads change the next-token score. This board asks that question on real text from <em>Pride and Prejudice</em>, using official GPT-2 weights.</p>
-<p>The public background is a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The measured question here is narrower: whether FractiSI predicts a causal head map better than a flat average of the same measurements.</p>
+<p>Today’s cheap view of GPT-2 is attention on the text in front of the model. The fuller view switches each head off and measures the next-token score. This board asks where a sealed forecast can see that causal map on later chapters better than reading attention on those chapters. The text is <em>Pride and Prejudice</em>. The weights are official GPT-2.</p>
+<p>The public background is a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The measured question here is narrower: where visibility goes past today’s attention view, and whether FractiSI adds to a simpler causal carry-forward.</p>
 </section>
 <section data-brief="synthesis">
-<p>Each window is 32 tokens of the novel. The model reads 31 tokens, and the target is the book’s next token. Zeroing one of GPT-2’s 144 heads changes that token’s logit. Forecasts were sealed from 24 earlier windows before 24 later windows were measured. The flat forecast averages the training windows. FractiSI keeps a nest for narration and a nest for dialogue.</p>
+<p>Training used 32 windows from the opening half of the novel. Holdout used 32 windows from the second half. Forecasts and masks that hid 72 of 144 heads were sealed before the later windows were measured. The flat forecast carries the mean causal map from the opening windows. FractiSI keeps a nest for narration and a nest for dialogue. Attention is read on the later window itself, because that is the cheap view available today.</p>
 </section>
 <section data-brief="insights">
-<div data-signal="experimental"><p>On the held-out windows, the largest mean causal scores were L0H0 at 54.25, L5H1 at 28.20, and L0H10 at 26.75. Previous-token attention named a different leader, L4H11, and correlated with the causal map at 0.287. The flat forecast predicted the held-out causal map at Spearman 0.809. FractiSI scored 0.808. A random ranking scored −0.021. The window-level difference was −0.0001, with an interval from −0.0036 to 0.0036.</p></div>
-<div data-signal="fact"><p>Both forecasts named the same five leading heads. A live recompute of the first held-out window matched the saved receipt. No private model was tested.</p></div>
-<div data-signal="interpretation"><p>The causal map was visible and predictable from earlier real text. FractiSI’s grouping did not improve that prediction.</p></div>
+<div data-signal="experimental"><p>On the later windows, attention matched the causal map at Spearman 0.140. The flat carry-forward matched at 0.551. The gain was 0.411, with an interval from 0.382 to 0.439. FractiSI matched at 0.553. Its difference from the flat carry-forward was 0.003, and the interval crossed zero. In layers 0–3, attention correlated at −0.114 while the flat carry-forward correlated at 0.505.</p></div>
+<div data-signal="fact"><p>Half the heads stayed hidden. Filling those heads from the opening-chapter mean scored 0.550. Filling them from later-window attention scored 0.166. FractiSI scored 0.551 on the hidden heads, and that difference from the mean crossed zero. A live recompute of the first later window matched the saved receipt.</p></div>
+<div data-signal="interpretation"><p>Visibility beyond today’s attention view showed up in the carried-forward causal map. FractiSI did not add to that map on the full set of later windows.</p></div>
 </section>
 <section data-brief="implications">
-<p>Public GPT-2 weights, readable attention, and head ablation are established methods. This board adds a sealed comparison of FractiSI against a flat causal forecast on real book text. On these windows, the simpler forecast did as well.</p>
-<p>The same comparison still has to be run on another open model and another real text before the result can travel.</p>
+<p>Public GPT-2 weights, readable attention, and head ablation are established methods. This board adds a sealed test across a chapter shift. A new method has to beat the view already available, and it has to beat the simpler use of the same causal measurements.</p>
+<p>The same sealed chapter shift still has to be run on another open model and another real text before the result can travel.</p>
 </section>
 <section data-brief="orientation">
-<p>The paper lists the family scores and the known-versus-new split. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer, not a single attention head.</p>
+<p>The paper lists the family scores, the layer bands, and the known-versus-new split. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer, not a single attention head.</p>
 <p><a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
 </section>
-<p class="honesty">GPT-2 only. Real Project Gutenberg text. FractiSI did not beat the flat causal forecast. The interview is background, not an endorsement or partnership.</p>
+<p class="honesty">GPT-2 only. Real Project Gutenberg text. The flat carry-forward saw later head effects better than attention. FractiSI did not beat that carry-forward. The interview is background, not an endorsement or partnership.</p>
