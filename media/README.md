@@ -2,7 +2,7 @@
 
 Canonical marketing visuals for **FractiSI Multi-Agent** (Tiny Footprint = shared-world execution core).
 
-The generated `retro-*.webp` series illustrates FractiSI technology in 1960s space-age pop style. The eight motifs are world, workstation, memory, signal, geometry, lab, lens and rhyme. [Topic selection](../src/docs_tools/site-illustrations.mjs) runs when building papers and briefs; these illustrations are not experimental figures. For Player One’s voyage use [Grimm frontier plates](grand-story/README.md).
+The generated `retro-*.webp` series illustrates FractiSI technology in 1960s space-age pop style. Where a person appears, `retro-lens.webp` shows Pru Mendez and `retro-workstation.webp` shows Pru Mendez and Daniel Ari Friedman. The eight motifs are world, workstation, memory, signal, geometry, lab, lens and rhyme. [Topic selection](../src/docs_tools/site-illustrations.mjs) runs when building papers and briefs; these illustrations are not experimental figures. For Player One’s voyage use [Grimm frontier plates](grand-story/README.md).
 
 ## Reference and legacy assets
 
