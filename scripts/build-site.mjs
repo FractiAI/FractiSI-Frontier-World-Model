@@ -612,7 +612,7 @@ ${cards}
       <header class="index-head">
         <p class="kicker">Library</p>
         <h1>Papers</h1>
-        <p class="dek">Start with the <a href="/#inside-ai">Qwen3 layer demo</a> and the <a href="/library/papers/fractisi-xray-expedition/">GPT-2 attention study</a>. For other experiments, simulations and proposals, see the <a href="/agents/">evidence guide</a> or <a href="/research/index.json">machine-readable index</a>.</p>
+        <p class="dek">Start with the <a href="/#inside-ai">Qwen3 layer demo</a> and the <a href="/library/papers/fractisi-xray-expedition/">GPT-2 see-inside study</a>. For other experiments, simulations and proposals, see the <a href="/agents/">evidence guide</a> or <a href="/research/index.json">machine-readable index</a>.</p>
         ${editorialPlate('library')}
       </header>
 ${leadSection}

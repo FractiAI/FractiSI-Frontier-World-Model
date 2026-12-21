@@ -15,7 +15,7 @@ The highest-ranked next token changes from ` Rome` to ` Milan`. Both probabiliti
 
 To rerun, use a separate checkout and the optional Python lab environment. `uv run --group llm python src/tiny_footprint_labs/inside_ai.py` downloads the pinned model (about 1.2 GB), runs on CPU and **replaces** `research/inside-ai.json`. No sampling, chat template, fine-tuning or remote inference. The [producer](./src/tiny_footprint_labs/inside_ai.py) records software versions and token IDs. Compare token IDs and probabilities with tolerances, not file hashes, across library versions and hardware. `uv run --group llm pytest tests/tiny_footprint_labs/test_inside_ai.py` checks the receipt and the intervention on a tiny local model.
 
-The [GPT-2 X-Ray study](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/) is separate. Compare `P1` (attention rankings) with `P2` and `P3` (three head interventions) in its [pinned report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/47e6ee0e03f1bccc7904ff99d6914bda8ef7a2bd/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json). Neither example measures a closed model.
+The [GPT-2 see-inside study](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/) is separate. Compare `seeing` (the held-out causal map) with `comparison` (flat versus FractiSI) in its [pinned report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/a4da108c6b0380b22667a95e67b6937bc8264ec8/research/synthobs-fractisi-xray-expedition/data/see_inside_report.json). Neither example measures a closed model.
 
 ## Shared-state studies
 

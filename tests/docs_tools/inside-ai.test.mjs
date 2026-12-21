@@ -45,7 +45,7 @@ test('research agents can find the demo and distinguish it from the GPT-2 paper'
   assert.ok(guide.includes(links.demo) && guide.includes(links.traces));
   const xray = papers.find((p) => p.slug === 'fractisi-xray-expedition');
   assert.match(xray.primaryEvidence.url, /\/[0-9a-f]{40}\/research\/synthobs-fractisi-xray-expedition\//);
-  assert.match(xray.summary, /flat baseline scored 0\.950 and FractiSI scored 0\.945/);
-  assert.match(xray.limits, /three heads/);
+  assert.match(xray.summary, /flat causal forecast scored 0\.809 and FractiSI scored 0\.808/);
+  assert.match(xray.limits, /Pride and Prejudice/);
   assert.ok(guide.includes(xray.primaryEvidence.url));
 });

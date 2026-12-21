@@ -109,19 +109,18 @@
       "id": "fractisi-xray-expedition",
       "slug": "fractisi-xray-expedition",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
-      "title": "Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?",
+      "title": "Can We See Better Inside GPT-2 Using FractiSI?",
       "date": "2026-12-21",
       "url": "https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/",
-      "summary": "On the repaired GPT-2 ranking board, the flat baseline scored 0.950 and FractiSI scored 0.945. Random ranking scored 0.091.",
+      "summary": "On real Pride and Prejudice text, the flat causal forecast scored 0.809 and FractiSI scored 0.808. Random ranking scored −0.021.",
       "evidenceKind": "model-experiment",
-      "limits": "Attention rankings on 48 held-out GPT-2 prompts across two families; three heads tested separately on 12 mixed holdout prompts. Not a result about closed frontier models.",
+      "limits": "Full-head causal maps on 24 held-out windows of Pride and Prejudice, after forecasts were sealed from 24 earlier windows. Not a result about closed frontier models.",
       "primaryEvidence": {
-        "label": "GPT-2 · attention rankings and three head interventions",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/3a35a5b02a61a1fda1b1736463c1d296d228d21d/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json",
+        "label": "GPT-2 · causal head maps on real book text",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/a4da108c6b0380b22667a95e67b6937bc8264ec8/research/synthobs-fractisi-xray-expedition/data/see_inside_report.json",
         "jsonPointers": [
-          "/P1",
-          "/P2",
-          "/P3"
+          "/seeing",
+          "/comparison"
         ]
       }
     },

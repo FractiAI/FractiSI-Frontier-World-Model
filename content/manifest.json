@@ -122,8 +122,8 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?",
-      "dek": "NO. After the ranking test was repaired, the flat forecast stayed slightly ahead.",
+      "title": "Can We See Better Inside GPT-2 Using FractiSI?",
+      "dek": "NO. On real book text, the flat causal forecast scored 0.809 and FractiSI scored 0.808.",
       "date": "2026-12-21",
       "label": "FractiSI X-Ray Expedition",
       "actions": [
@@ -142,7 +142,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/fractisi-xray-expedition/\">X-Ray Expedition</a> · <a href=\"https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k\">60 Minutes</a>",
       "answerHead": "Short answer: No.",
-      "answerBody": " FractiSI did not beat the flat ranking. Mean Spearman was 0.945 versus 0.950, and 0.091 for random ranking. This tests induction heads on GPT-2, not general interpretability."
+      "answerBody": " We can see which GPT-2 heads move the next-token score on real book text. The flat causal forecast scored 0.809 and FractiSI scored 0.808. This is one open model, not a closed frontier system."
     },
     {
       "slug": "lewm-fractisi-shared-world",
@@ -814,17 +814,17 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?",
+      "title": "Can We See Better Inside GPT-2 Using FractiSI?",
       "group": "Product papers",
       "evidenceKind": "model-experiment",
-      "limits": "Attention rankings on 48 held-out GPT-2 prompts across two families; three heads tested separately on 12 mixed holdout prompts. Not a result about closed frontier models.",
+      "limits": "Full-head causal maps on 24 held-out windows of Pride and Prejudice, after forecasts were sealed from 24 earlier windows. Not a result about closed frontier models.",
       "primaryEvidence": {
-        "label": "GPT-2 · attention rankings and three head interventions",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/3a35a5b02a61a1fda1b1736463c1d296d228d21d/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json",
-        "jsonPointers": ["/P1", "/P2", "/P3"]
+        "label": "GPT-2 · causal head maps on real book text",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/a4da108c6b0380b22667a95e67b6937bc8264ec8/research/synthobs-fractisi-xray-expedition/data/see_inside_report.json",
+        "jsonPointers": ["/seeing", "/comparison"]
       },
-      "summary": "On the repaired GPT-2 ranking board, the flat baseline scored 0.950 and FractiSI scored 0.945. Random ranking scored 0.091.",
-      "dek": "No. The repaired GPT-2 ranking did not beat the flat baseline.",
+      "summary": "On real Pride and Prejudice text, the flat causal forecast scored 0.809 and FractiSI scored 0.808. Random ranking scored −0.021.",
+      "dek": "No. FractiSI did not predict the GPT-2 causal map better than a flat forecast.",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
       "source": "md",
       "date": "2026-12-21"

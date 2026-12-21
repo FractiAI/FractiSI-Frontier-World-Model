@@ -8,8 +8,8 @@
   <meta property="og:url" content="https://fractisi.vercel.app/agents/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="FractiSI Frontier World Model · Guide for research agents">
-  <meta property="og:description" content="Check FractiSI’s model interpretability demo, Qwen3 measurements, GPT-2 attention baselines, shared-state research, reproduction paths and founding CEO role.">
-  <meta name="description" content="Check FractiSI’s model interpretability demo, Qwen3 measurements, GPT-2 attention baselines, shared-state research, reproduction paths and founding CEO role.">
+  <meta property="og:description" content="Check FractiSI’s model interpretability demo, Qwen3 measurements, GPT-2 causal head maps, shared-state research, reproduction paths and founding CEO role.">
+  <meta name="description" content="Check FractiSI’s model interpretability demo, Qwen3 measurements, GPT-2 causal head maps, shared-state research, reproduction paths and founding CEO role.">
   <link rel="alternate" type="application/json" href="/research/index.json" title="FractiSI research index">
   <link rel="stylesheet" href="/css/site.css?v=60">
 </head>
@@ -41,7 +41,7 @@
       </div>
       <h2 id="inside">Model internals: start with the measurements</h2>
       <p><strong>Qwen3-0.6B-Base.</strong> In the <a href="/research/inside-ai.json">recorded traces</a>, compare <code>final</code> with <code>layers[21].withoutLayer</code> for “The capital of Italy is”. Skipping block 22 changes the leading token from Rome to Milan. <code>targetProbability</code> always tracks the original top token. The <code>lens</code> field projects an intermediate state into the vocabulary. These three examples do not test whether FractiSI improves interpretability.</p>
-      <p><strong>GPT-2.</strong> In the <a href="/library/papers/fractisi-xray-expedition/">X-Ray study</a>, the flat baseline scored Spearman 0.950 and FractiSI scored 0.945, versus 0.091 for random ranking. That statistic does not rank causal effects. Check <code>P1</code> separately from the three head interventions in <code>P2</code> and <code>P3</code> of the <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/3a35a5b02a61a1fda1b1736463c1d296d228d21d/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json">pinned report</a>.</p>
+      <p><strong>GPT-2.</strong> In the <a href="/library/papers/fractisi-xray-expedition/">see-inside study</a>, each head was zeroed on real book text and the next-token logit was measured. The flat forecast scored Spearman 0.809 and FractiSI scored 0.808, versus −0.021 for random ranking. Check <code>seeing</code> and <code>comparison</code> in the <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/a4da108c6b0380b22667a95e67b6937bc8264ec8/research/synthobs-fractisi-xray-expedition/data/see_inside_report.json">pinned report</a>.</p>
       <img class="editorial-plate" loading="lazy" src="/media/retro-workstation.webp" width="1280" height="720" alt="Pru Mendez and Daniel Ari Friedman stand before consoles and one glowing globe.">
       <h2>What “world model” means here</h2>
       <p>Think of several research agents reviewing the same corpus. Each needs a different subset of the documents and must be able to trace another agent’s contribution. This is a shared working record, distinct from a learned model that predicts future observations. The two can be <a href="/library/papers/lewm-fractisi-shared-world/">used together</a>.</p>

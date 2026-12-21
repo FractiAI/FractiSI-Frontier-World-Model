@@ -14,7 +14,7 @@ We’re pre-revenue and looking for **Player Three**, an **executive rainmaker**
 
 ## Check the evidence without installing anything
 
-- **Model interpretability:** [Qwen3 layer measurements](./research/inside-ai.json) · [GPT-2 X-Ray study](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/). FractiSI tied the simpler method on held-out attention rankings. The study separately tested three heads by intervention. Neither experiment explains a closed model.
+- **Model interpretability:** [Qwen3 layer measurements](./research/inside-ai.json) · [GPT-2 see-inside study](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/). On real book text, FractiSI did not predict the causal head map better than a flat forecast. Neither experiment explains a closed model.
 - **Research visitors:** [Benchmark results and claim ledger](./docs/benchmarks/RESULTS.md) · [Saved data](./output/data/README.md) · [Reproduction guide](./REPRODUCE.md)
 - **Agents:** [Agent guide](https://fractisi.vercel.app/agents/) · [Research index (JSON)](https://fractisi.vercel.app/research/index.json) · [Repository instructions](./AGENTS.md)
 
