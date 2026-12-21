@@ -29,9 +29,10 @@ export function researchIndex(site, entries, receipt) {
   return {
     schemaVersion: 1,
     project: 'FractiSI Frontier World Model',
-    description: 'Shared state, provenance and action authorization for multi-agent AI systems.',
+    description: 'Explore what happens inside AI models, then examine how teams of agents share state and authorize actions.',
     foundingCEO: { status: 'open', role: 'Player Three', stage: 'pre-revenue' },
     links: {
+      demo: `${site}/#inside-ai`, traces: `${site}/research/inside-ai.json`,
       research: `${site}/research/`, library: `${site}/library/`,
       agents: `${site}/agents/`, recruit: `${site}/recruit/`,
       citations: `${site}/research/citations.bib`,
@@ -109,10 +110,12 @@ export function discoveryFiles(site, index, blog) {
     'robots.txt': `User-agent: *\nAllow: /\nSitemap: ${site}/sitemap.xml\n`,
     'llms.txt': `# FractiSI Frontier World Model
 
-> Research on shared state and coordination for agent teams. Proposals describe work to test. Lab results apply to the stated tasks and baselines.
+> FractiSI studies how AI models produce predictions and how teams of agents share evidence. Lab results apply to the stated tasks and baselines.
 
 ## Start here
 
+- [Inside AI demo](${links.demo}): [Qwen3-0.6B-Base traces](${links.traces}) from three prompts. Compare the unmodified next token with single-layer skips and logit-lens projections. Recorded measurements, not live inference or private reasoning.
+- [GPT-2 X-Ray study](${site}/library/papers/fractisi-xray-expedition/): FractiSI tied the flat attention ranking. Three heads were separately tested by intervention.
 - [Agent guide](${links.agents})
 - [Research index (JSON)](${indexUrl}): Paper IDs, canonical URLs, evidence kinds, limits and primary data where available.
 - [Research overview](${links.research})

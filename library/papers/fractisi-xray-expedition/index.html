@@ -14,13 +14,14 @@
   <meta name="citation_technical_report_number" content="WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13">
   <meta name="citation_fulltext_html_url" content="https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/">
   <meta name="citation_publication_date" content="2026/12/14">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/#article","url":"https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/","headline":"Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?","identifier":"WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13","datePublished":"2026-12-14","description":"FractiSI tied the flat baseline on a held-out GPT-2 attention-head ranking task. Spearman correlation was 0.963 versus 0.071 for random ranking. Held-out GPT-2 interventions, not a result about closed frontier models."}</script>
-  <link rel="stylesheet" href="/css/site.css?v=59">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/#article","url":"https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/","headline":"Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?","identifier":"WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13","datePublished":"2026-12-14","description":"FractiSI tied the flat baseline on a held-out GPT-2 attention-head ranking task. Spearman correlation was 0.963 versus 0.071 for random ranking. Attention rankings on 24 held-out GPT-2 prompts; three heads tested separately on 12 of them. Not a result about closed frontier models.","isBasedOn":"https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/47e6ee0e03f1bccc7904ff99d6914bda8ef7a2bd/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json"}</script>
+  <link rel="stylesheet" href="/css/site.css?v=60">
 </head>
 <body>
   <header class="nav">
     <a class="wordmark" href="/">FractiSI</a>
     <nav class="nav-links" aria-label="Primary">
+      <a href="/#inside-ai">Inside AI demo</a>
       <a href="/research/">Research</a>
       <a href="/library/" aria-current="page">Library</a>
       <a href="/agents/">Agent guide</a>
@@ -37,7 +38,7 @@
         <header class="doc-head">
           <p class="kicker">Paper · Product papers</p>
           <h1>Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?</h1>
-          <p class="answer"><strong>Short answer: No.</strong> The two rankings tied. The held-out Spearman correlation was 0.963 versus 0.071 for random ranking. This tests prediction of a specific intervention on GPT-2, not general understanding of a frontier model.</p>
+          <p class="answer"><strong>Short answer: No.</strong> The two forecasts tied at predicting attention rankings on held-out prompts. Spearman correlation was 0.963 versus 0.071 for random ranking. A separate intervention tested three heads, not the entire ranking.</p>
           <dl class="doc-meta">
             <div><dt>Published</dt><dd>December 14, 2026</dd></div>
             <div><dt>Type</dt><dd>Research paper</dd></div>
@@ -55,13 +56,15 @@
 <div class="table-wrap"><table><thead><tr><th>Tier</th><th>Claim</th><th>Do not claim</th></tr></thead><tbody><tr><td>Scope</td><td>A held-out ranking on a single open model</td><td>Results on Anthropic models or an Anthropic partnership</td></tr><tr><td>Measured</td><td>Official HF <code>openai-community/gpt2</code>; sealed forecasts; OV-path ablation</td><td>Closed frontier MRI</td></tr><tr><td>P1–P3</td><td>Spearman <strong>0.963</strong> vs random <strong>0.071</strong>; top-5 overlap <strong>1.0</strong>; |Δ| seals pass</td><td>Gateway <em>beat</em> flat (they <strong>tied</strong>)</td></tr><tr><td>Open</td><td>P4–P7</td><td>Already scored</td></tr><tr><td>Shelf</td><td>Application companion</td><td>Engine shelf pin</td></tr></tbody></table></div>
 </section>
 <h2 id="measured-receipt-seed-20261214">Measured receipt (seed 20261214)</h2>
+<p>We gave GPT-2 a six-token sequence followed by the first five tokens again. Which heads looked back to the missing sixth token? We ranked 144 heads by attention to that position on 24 examples, then checked the ranking on 24 new examples. With just one training family, the FractiSI weighting scaled all scores by the same factor. It could not change their order.</p>
+<p>For the first 12 held-out examples, we blocked one head’s contribution to the attention output at a time. The numbers below are the absolute values of the <strong>mean change in the expected token’s logit</strong> (its raw score), not changes in accuracy or probability. See the <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/47e6ee0e03f1bccc7904ff99d6914bda8ef7a2bd/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json">saved report</a> and <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/47e6ee0e03f1bccc7904ff99d6914bda8ef7a2bd/research/synthobs-fractisi-xray-expedition/scripts/run_real_xray_board.py">experiment code</a>.</p>
 <div class="table-wrap"><table><thead><tr><th>Proof</th><th>Result</th><th>Pass</th></tr></thead><tbody><tr><td><strong>P1</strong></td><td>Spearman 0.9628 (random 0.071) · top-5 overlap 1.0</td><td>YES</td></tr><tr><td><strong>P2</strong></td><td>|Δ| top <code>L5H5</code> <strong>12.42</strong> vs bottom <code>L4H11</code> <strong>2.72</strong></td><td>YES</td></tr><tr><td><strong>P3</strong></td><td>Contested <code>L5H5</code> → measured <code>L5H5</code> (12.42 vs 0.34)</td><td>YES</td></tr><tr><td><strong>D0</strong></td><td>Hold induction accuracy <strong>0.958</strong></td><td>YES</td></tr></tbody></table></div>
 <p>Top heads: <code>L5H5</code>, <code>L7H10</code>, <code>L5H1</code>, <code>L6H9</code>, <code>L10H7</code>.</p>
 <h2 id="defining-question">Defining question</h2>
 <p>Does the shared-world organization itself improve prediction of the ranking?</p>
 <p><strong>No advantage was observed.</strong> A comparison with random ranking alone would miss the tie with the simpler method.</p>
 <h2 id="related">Related</h2>
-<div class="table-wrap"><table><thead><tr><th>Surface</th><th>Role</th></tr></thead><tbody><tr><td><a href="/library/papers/frontier-world-model-fractisi/">Frontier World Model</a></td><td>Shared-world A/B/C</td></tr><tr><td><a href="/library/papers/lewm-fractisi-shared-world/">LeWM × FractiSI</a></td><td>Real predictor × Gateway</td></tr><tr><td><a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">Amodei · 60 Minutes</a></td><td>Public trigger</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Surface</th><th>Role</th></tr></thead><tbody><tr><td><a href="/#inside-ai">Inside AI demo</a></td><td>A separate Qwen3 experiment that skips whole layers</td></tr><tr><td><a href="/library/papers/frontier-world-model-fractisi/">Frontier World Model</a></td><td>Shared-world A/B/C</td></tr><tr><td><a href="/library/papers/lewm-fractisi-shared-world/">LeWM × FractiSI</a></td><td>Real predictor × Gateway</td></tr><tr><td><a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">Amodei · 60 Minutes</a></td><td>Public trigger</td></tr></tbody></table></div>
 
         </div>
         <section class="related" aria-label="Related">
@@ -81,7 +84,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="wordmark" href="/">FractiSI</a>
-        <p>FractiSI Frontier World Model<br>Shared state for teams of AI agents.</p>
+        <p>FractiSI Frontier World Model<br>Inside AI models and the teams that study them.</p>
       </div>
       <nav aria-label="Product">
         <h2>Product</h2>
@@ -92,6 +95,7 @@
       </nav>
       <nav aria-label="Research">
         <h2>Research</h2>
+        <a href="/#inside-ai">Inside AI demo</a>
         <a href="/research/">Overview</a>
         <a href="/library/">Library</a>
         <a href="/blog/">News</a>

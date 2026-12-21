@@ -3,20 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Multi-agent shared state and action authorization · FractiSI research</title>
+  <title>Inside AI models · FractiSI research</title>
   <link rel="canonical" href="https://fractisi.vercel.app/research/">
   <meta property="og:url" content="https://fractisi.vercel.app/research/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Multi-agent shared state and action authorization · FractiSI research">
-  <meta property="og:description" content="Compare FractiSI with exact caching, private copies and conventional shared memory. Inspect saved results, limitations and replication instructions or propose an evaluation.">
-  <meta name="description" content="Compare FractiSI with exact caching, private copies and conventional shared memory. Inspect saved results, limitations and replication instructions or propose an evaluation.">
+  <meta property="og:title" content="Inside AI models · FractiSI research">
+  <meta property="og:description" content="Inspect Qwen3 layer by layer, compare GPT-2 attention rankings with interventions, and explore FractiSI research on shared state for agent teams.">
+  <meta name="description" content="Inspect Qwen3 layer by layer, compare GPT-2 attention rankings with interventions, and explore FractiSI research on shared state for agent teams.">
   <link rel="alternate" type="application/json" href="/research/index.json" title="FractiSI research index">
-  <link rel="stylesheet" href="/css/site.css?v=59">
+  <link rel="stylesheet" href="/css/site.css?v=60">
 </head>
 <body>
   <header class="nav">
     <a class="wordmark" href="/">FractiSI</a>
     <nav class="nav-links" aria-label="Primary">
+      <a href="/#inside-ai">Inside AI demo</a>
       <a href="/research/" aria-current="page">Research</a>
       <a href="/library/">Library</a>
       <a href="/agents/">Agent guide</a>
@@ -30,16 +31,34 @@
   <main>
   <section class="wrap campus" aria-labelledby="research-hero-title">
     <p class="kicker">FractiSI Frontier World Model · Research</p>
-    <h1 id="research-hero-title">When should AI agents share state?</h1>
-    <p class="lede">We study what agents can reuse, how to trace changes and when a tool call should be allowed. Start with three comparisons and the limits of each.</p>
+    <h1 id="research-hero-title">Which parts of a model change its answer?</h1>
+    <p class="lede">Start with one prediction. We ran Qwen3 with all 28 layers, then skipped each layer in turn. Explore the recorded outputs and compare them with what we can read from inside the unmodified model.</p>
     <div class="cta-row">
-      <a class="btn-primary" href="/agents/">Check the evidence</a>
+      <a class="btn-primary" href="/#inside-ai">Explore the model</a>
+      <a href="/agents/">Check the evidence</a>
       <a class="btn-ghost" href="#open-evaluation">Propose a pilot</a>
       <a href="/research/index.json">JSON index</a>
       <a href="/library/">All papers</a>
       <a href="#expeditions">Lab directory</a>
     </div>
     <img class="editorial-plate" loading="lazy" src="/media/retro-lens.webp" width="1280" height="720" alt="An observer studies a field of planets through a telescope.">
+    <div class="campus-list">
+      <article>
+        <span class="num">01</span>
+        <div>
+          <h2><a href="/#inside-ai">Qwen3 · Reading a layer vs skipping it</a></h2>
+          <p>For “The capital of Italy is”, skipping layer 22 changed the first choice from Rome to Milan. Reading a layer through the model’s output projection asks a different question. <a href="/research/inside-ai.json">Three recorded prompts</a> illustrate the difference, not a general rule about geography.</p>
+        </div>
+      </article>
+      <article>
+        <span class="num">02</span>
+        <div>
+          <h2><a href="/library/papers/fractisi-xray-expedition/">GPT-2 · Attention vs intervention</a></h2>
+          <p>FractiSI and a simple average tied at predicting attention rankings on new prompts. The study separately tested what happened to a token’s score when it blocked one of three heads.</p>
+        </div>
+      </article>
+    </div>
+    <h2>How can teams of agents share work?</h2>
     <div class="campus-list">
       <article>
         <span class="num">01</span>
@@ -68,8 +87,8 @@
   <section class="invite" id="open-evaluation">
     <div class="wrap">
       <p class="kicker">Open evaluation</p>
-      <h2>Does sharing pay for itself on your workload?</h2>
-      <p class="lede">We’re seeking agent platforms and inference teams to compare FractiSI with the system they already run.</p>
+      <h2>What would you test on your model?</h2>
+      <p class="lede">Bring one behavior, a model you can inspect and a baseline. Can we predict which intervention will change the result on fresh prompts? We also welcome separate evaluations of shared agent infrastructure.</p>
       <div class="invite-grid">
         <div>
           <h3>Inspect the saved results first</h3>
@@ -87,7 +106,7 @@ node scripts/tiny.mjs report</code></pre>
         </div>
         <div>
           <h3>Propose a partner evaluation</h3>
-          <p>Keep the model, tasks and permissions fixed. Compare duplicate work, peak memory, latency and completion. Agree on a stopping rule before running. Proprietary weights stay in your environment.</p>
+          <p>Agree on a prediction and a stopping rule before running. For model studies, compare the predicted and observed effects. For infrastructure pilots, compare duplicate work, peak memory, latency and completion. Proprietary weights stay in your environment.</p>
           <noscript><a href="mailto:valetpru@gmail.com?subject=FractiSI%20partner%20evaluation">Email Pru about an evaluation</a></noscript>
           <form id="join-test" hidden>
             <label for="join-name">Name</label>
@@ -98,6 +117,7 @@ node scripts/tiny.mjs report</code></pre>
             <input id="join-org" name="org" required>
             <label for="join-role">Role</label>
             <select id="join-role" name="role">
+              <option>Model evaluation / interpretability</option>
               <option>Infrastructure / MLOps</option>
               <option>Cloud platform</option>
               <option>Accelerator vendor</option>
@@ -105,12 +125,14 @@ node scripts/tiny.mjs report</code></pre>
               <option>Research</option>
               <option>Other</option>
             </select>
-            <label for="join-hw">Hardware interest</label>
+            <label for="join-question">What would you like to test?</label>
+            <input id="join-question" name="question" placeholder="A public model and a behavior, or a workload" maxlength="400">
+            <label for="join-hw">Hardware interest (optional)</label>
             <input id="join-hw" name="hardware" placeholder="A100, H100, or a local GeForce">
             <button type="submit">Join open evaluation</button>
             <p class="fine" id="join-status">Opens a mail draft to valetpru@gmail.com. Nothing is stored on a FractiSI server.</p>
           </form>
-          <p class="fine">Already on the kit? <code>node scripts/tiny.mjs join</code> asks the same questions in the terminal.</p>
+          <p class="fine">Use only public examples. For infrastructure pilots you can also use <code>node scripts/tiny.mjs join</code> in the kit.</p>
         </div>
       </div>
     </div>
@@ -175,7 +197,7 @@ node scripts/tiny.mjs report</code></pre>
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="wordmark" href="/">FractiSI</a>
-        <p>FractiSI Frontier World Model<br>Shared state for teams of AI agents.</p>
+        <p>FractiSI Frontier World Model<br>Inside AI models and the teams that study them.</p>
       </div>
       <nav aria-label="Product">
         <h2>Product</h2>
@@ -186,6 +208,7 @@ node scripts/tiny.mjs report</code></pre>
       </nav>
       <nav aria-label="Research">
         <h2>Research</h2>
+        <a href="/#inside-ai">Inside AI demo</a>
         <a href="/research/">Overview</a>
         <a href="/library/">Library</a>
         <a href="/blog/">News</a>
@@ -215,19 +238,21 @@ node scripts/tiny.mjs report</code></pre>
         email: document.getElementById('join-email').value.trim(),
         org: document.getElementById('join-org').value.trim(),
         role: document.getElementById('join-role').value,
+        question: document.getElementById('join-question').value.trim(),
         hardware: document.getElementById('join-hw').value.trim()
       };
       var body = [
-        'FractiSI Multi-Agent Validation Initiative signup',
+        'FractiSI partner evaluation',
         'Name: ' + data.name,
         'Email: ' + data.email,
         'Org: ' + data.org,
         'Role: ' + data.role,
+        'Question: ' + data.question,
         'Hardware: ' + data.hardware
       ].join('\n');
       document.getElementById('join-status').textContent = 'Opening mail to valetpru@gmail.com…';
       window.location.href = 'mailto:valetpru@gmail.com?subject=' +
-        encodeURIComponent('Tiny Footprint Validation · ' + data.org) +
+        encodeURIComponent('FractiSI evaluation · ' + data.org) +
         '&body=' + encodeURIComponent(body);
     });
   </script>

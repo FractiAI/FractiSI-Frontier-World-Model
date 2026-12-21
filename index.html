@@ -3,20 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FractiSI Frontier World Model · Shared state for AI agents</title>
+  <title>Inside AI models · FractiSI Frontier World Model</title>
   <link rel="canonical" href="https://fractisi.vercel.app/">
   <meta property="og:url" content="https://fractisi.vercel.app/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="FractiSI Frontier World Model · Shared state for AI agents">
-  <meta property="og:description" content="Explore FractiAI’s research on shared state, provenance and action authorization for AI agents. Meet the founders or introduce Player Three, our founding CEO.">
-  <meta property="og:image" content="https://fractisi.vercel.app/media/retro-world.webp">
-  <meta name="description" content="Explore FractiAI’s research on shared state, provenance and action authorization for AI agents. Meet the founders or introduce Player Three, our founding CEO.">
-  <link rel="stylesheet" href="/css/site.css?v=59">
+  <meta property="og:title" content="Inside AI models · FractiSI Frontier World Model">
+  <meta property="og:description" content="Explore what happens inside an AI model. Skip one of Qwen3’s 28 layers and see how the next token changes. Meet Player One and Player Two, or join as founding CEO.">
+  <meta property="og:image" content="https://fractisi.vercel.app/media/retro-lens.webp">
+  <meta name="description" content="Explore what happens inside an AI model. Skip one of Qwen3’s 28 layers and see how the next token changes. Meet Player One and Player Two, or join as founding CEO.">
+  <script type="module" src="/src/docs_tools/inside-ai.mjs"></script>
+  <link rel="stylesheet" href="/css/site.css?v=60">
 </head>
 <body>
   <header class="nav">
     <a class="wordmark" href="/">FractiSI</a>
     <nav class="nav-links" aria-label="Primary">
+      <a href="/#inside-ai">Inside AI demo</a>
       <a href="/research/">Research</a>
       <a href="/library/">Library</a>
       <a href="/agents/">Agent guide</a>
@@ -31,25 +33,47 @@
     <section class="stage">
       <div class="stage-copy">
         <p class="kicker">FractiSI Frontier World Model</p>
-        <h1>One shared world<br>for a team of <em>AI agents.</em></h1>
-        <p class="lede">FractiSI lets agents share context, track what changed and check permissions before acting. We call reusing the same pattern across different inputs <strong>rhyme</strong>.</p>
-        <p class="stage-role">We’re looking for <strong>Player Three</strong>, a founding CEO who can turn a research result into a customer pilot and a business.</p>
+        <h1>What happens<br>inside today’s<br><em>AI models?</em></h1>
+        <p class="lede">Give Qwen3 “The capital of Italy is” and its first choice is <strong>Rome</strong>. Skip layer 22 and it’s <strong>Milan</strong>. Explore what changes, layer by layer.</p>
         <div class="cta-row">
-          <a class="btn-primary" href="/recruit/">Explore the CEO role <span aria-hidden="true">→</span></a>
-          <a class="btn-ghost" href="/research/">See the evidence</a>
+          <a class="btn-primary" href="#inside-ai">Try the demo <span aria-hidden="true">→</span></a>
+          <a class="btn-ghost" href="/recruit/">Founding CEO · Player Three</a>
         </div>
-        <p class="stage-links"><a href="/test-drive/">Run the Test Drive</a><a href="/agents/">Research agent guide</a></p>
+        <p class="stage-role">We’re recruiting a founding CEO to bring our first research partner aboard.</p>
       </div>
-      <img class="stage-visual" src="/media/retro-world.webp" width="1280" height="720" alt="Three satellites orbit one shared globe.">
+      <div class="scope" id="inside-ai" role="region" aria-label="Inside AI demo" tabindex="-1">
+        <p class="scope-label">Qwen3-0.6B-Base <span>Recorded runs</span></p>
+        <p id="trace-example">For “The capital of Italy is”, skipping layer 22 changed the top next token from Rome to Milan. The probability of Rome fell from 36.0% to 7.9%.</p>
+        <div id="trace-controls" hidden>
+          <label class="scope-prompt">The capital of
+            <select id="country" aria-label="Country"><option>Italy</option><option>France</option><option>Japan</option></select>
+            is …
+          </label>
+          <div class="scope-modes" role="group" aria-label="Experiment">
+            <button type="button" data-mode="withoutLayer" aria-pressed="true">Skip a layer</button>
+            <button type="button" data-mode="lens" aria-pressed="false">Look inside</button>
+          </div>
+          <div class="scope-results" aria-live="polite" aria-atomic="true">
+            <div>Full model<strong id="original"></strong></div>
+            <div><span id="condition"></span><strong id="changed"></strong></div>
+          </div>
+          <p class="scope-caption" id="probability" aria-live="polite"></p>
+          <div class="scope-plot" aria-hidden="true"></div>
+          <input type="range" min="1" max="28" value="22" id="layer" aria-label="Layer" aria-describedby="mode-note">
+          <div class="scope-axis"><span>1</span><label for="layer">Drag to change layer</label><span>28</span></div>
+          <p id="mode-note"></p>
+        </div>
+        <p class="stage-links"><a href="#method">How to read this</a><a href="/research/inside-ai.json">Raw data</a></p>
+      </div>
     </section>
 
     <div class="wrap">
       <section class="feature founders">
         <div>
           <p class="kicker">The open seat · Player Three</p>
-          <h2>Who can bring the first partner aboard?</h2>
-          <p>Pru Mendez leads invention and product. Daniel Ari Friedman leads integration and verification. We need an executive rainmaker who has earned the trust of AI infrastructure buyers.</p>
-          <p>FractiSI is pre-revenue. The first challenge is to win a design partner and test whether a shared world reduces repeated work on their own systems.</p>
+          <h2>Can you bring this experiment to an AI lab?</h2>
+          <p>Pru Mendez leads invention and product. Daniel Ari Friedman leads integration and verification. We’re looking for <strong>Player Three</strong>, the executive rainmaker who can turn a research partnership into a business.</p>
+          <p>FractiSI is pre-revenue. The first conversation starts with a question: which model behavior does your team struggle to explain?</p>
           <div class="cta-row">
             <a class="btn-primary" href="/recruit/">Read the role brief</a>
             <a href="/recruit/#introduce">Introduce a candidate</a>
@@ -62,24 +86,35 @@
           </figcaption>
         </figure>
       </section>
+      <section class="feature" id="method">
+        <img src="/media/retro-lens.webp" width="1280" height="720" loading="lazy" alt="An observer studies a field of planets through a telescope.">
+        <div>
+          <p class="kicker">Inside AI · How to read the demo</p>
+          <h2>What can one layer tell us?</h2>
+          <p>Each layer transforms the previous layer’s output. <strong>Skip a layer</strong> passes its input straight through. <strong>Look inside</strong> uses the model’s final word predictor to read an intermediate state. That projection is called a logit lens.</p>
+          <p>Each bar tracks the probability of the full model’s top token (a piece of text). The bars show three prompts, one at a time. These are saved measurements from one small open model, not a live chat or a view into private reasoning. A change doesn’t tell us where the model stores a fact.</p>
+          <p><a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md">Repeat the experiment</a> · <a href="/agents/">Research agent guide</a></p>
+        </div>
+      </section>
       <section class="grid" aria-label="Evaluate FractiSI">
         <article>
-          <h2>What changed?</h2>
+          <h2>Can we predict what matters?</h2>
+          <p>In a separate GPT-2 experiment, FractiSI tied a simple baseline at ranking attention heads. We tested the effect of switching off three of them, one at a time.</p>
+          <a class="more" href="/library/papers/fractisi-xray-expedition/">Read the X-Ray study →</a>
+        </article>
+        <article>
+          <h2>How do agents share results?</h2>
+          <p>Our Workstation lets agents share a record of their work. We call reusing a pattern across different inputs <strong>rhyme</strong>.</p>
+          <a class="more" href="/test-drive/">Take the multi-agent Test Drive →</a>
+        </article>
+        <article>
+          <h2>What does sharing save?</h2>
           <p>Across 48 sessions with no exact-text hits, rhyme used 14,882 serialized bytes versus 22,261 for the exact cache. That’s 33.1% less storage in this batch, not a GPU memory saving.</p>
           <a class="more" href="/agents/#reuse">Check the saved result →</a>
         </article>
-        <article>
-          <h2>What stayed the same?</h2>
-          <p>In deterministic tests, authorization blocked marked actions. All three configurations completed the benign tasks. These were lab fixtures, not a live model safety score.</p>
-          <a class="more" href="/library/papers/frontier-world-model-fractisi/">Read the experiment →</a>
-        </article>
-        <article>
-          <h2>Where does it break?</h2>
-          <p>Exact caching can win when the words repeat. Help us find out where sharing patterns pays for its setup cost on real workloads.</p>
-          <a class="more" href="/research/#open-evaluation">Propose an evaluation →</a>
-        </article>
       </section>
       <div class="cta-row">
+        <a class="btn-primary" href="/research/#open-evaluation">Propose an evaluation</a>
         <a class="btn-ghost" href="https://github.com/FractiAI/FractiSI-Frontier-World-Model">Explore GitHub</a>
         <a href="/library/">Research library</a>
         <a href="/product/">Product</a>
@@ -92,7 +127,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="wordmark" href="/">FractiSI</a>
-        <p>FractiSI Frontier World Model<br>Shared state for teams of AI agents.</p>
+        <p>FractiSI Frontier World Model<br>Inside AI models and the teams that study them.</p>
       </div>
       <nav aria-label="Product">
         <h2>Product</h2>
@@ -103,6 +138,7 @@
       </nav>
       <nav aria-label="Research">
         <h2>Research</h2>
+        <a href="/#inside-ai">Inside AI demo</a>
         <a href="/research/">Overview</a>
         <a href="/library/">Library</a>
         <a href="/blog/">News</a>

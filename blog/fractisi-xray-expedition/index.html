@@ -10,12 +10,13 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://fractisi.vercel.app/blog/fractisi-xray-expedition/">
   <link rel="canonical" href="https://fractisi.vercel.app/blog/fractisi-xray-expedition/">
-  <link rel="stylesheet" href="/css/site.css?v=59">
+  <link rel="stylesheet" href="/css/site.css?v=60">
 </head>
 <body>
   <header class="nav">
     <a class="wordmark" href="/">FractiSI</a>
     <nav class="nav-links" aria-label="Primary">
+      <a href="/#inside-ai">Inside AI demo</a>
       <a href="/research/">Research</a>
       <a href="/library/">Library</a>
       <a href="/agents/">Agent guide</a>
@@ -36,7 +37,7 @@
         <dl class="doc-meta">
           <div><dt>Published</dt><dd>December 14, 2026</dd></div>
           <div><dt>By</dt><dd>FractiAI Research</dd></div>
-          <div><dt>Reading time</dt><dd>2 min</dd></div>
+          <div><dt>Reading time</dt><dd>3 min</dd></div>
         </dl>
         <div class="doc-actions">
           <a class="btn-primary" href="/library/papers/fractisi-xray-expedition/">Read the full paper</a>
@@ -58,12 +59,12 @@
       <section class="brief-section" id="birds-eye-synthesis" aria-label="Lead and context">
         
         <div class="brief-block" id="birds-eye">
-          <p>FractiSI predicted which parts of GPT-2 would matter most on a small pattern-completion test. So did a simpler method. That tie matters to anyone deciding whether to add a new layer of software to an existing research system.</p>
+          <p>FractiSI predicted which parts of GPT-2 would pay the most attention to an earlier token on a small pattern-completion test. So did a simpler method. That tie matters to anyone deciding whether to add a new layer of software to an existing research system.</p>
 <p>The question grew out of a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. We asked a narrower question: could we predict the effect of an intervention before we made it?</p>
         </div>
         <div class="brief-block" id="fgh-synthesis">
           <p>An attention head is one of the components a language model uses to draw information from earlier tokens. We used the public GPT-2 weights and 24 lowercase examples to rank the heads. We set aside 24 examples with capital letters or digits to see how well the ranking carried over.</p>
-<p>We fixed the predictions before the test, then suppressed the contribution of each head in turn. We measured how far the model’s score for the expected token moved. A large change means the head mattered to that prediction. It does not tell us everything the head does.</p>
+<p>We fixed the rankings before checking the new examples. Then, on the first 12 of those examples, we suppressed three selected heads one at a time. We measured how far the model’s raw score for the expected token moved. A large change means the head mattered to that score. It does not tell us everything the head does.</p>
         </div>
       </section>
       <section class="brief-section" id="key-insights" aria-label="Evidence">
@@ -81,7 +82,7 @@
         <div class="brief-block" id="signal-noise">
           <div class="brief-signal" data-signal="experimental">
   <p class="brief-signal-label"><span class="brief-signal-kind">Experimental evidence</span><span class="brief-signal-blurb">Measured lab or wet-lab evidence under matched conditions.</span></p>
-  <div class="brief-signal-body"><p>The predicted order and observed effects had a Spearman rank correlation of 0.963, compared with 0.071 for a random ranking. Removing the contribution of a top-ranked head, L5H5, moved the expected token’s score by 12.42 in absolute terms. For a low-ranked head, L4H11, the change was 2.72.</p></div>
+  <div class="brief-signal-body"><p>The predicted and observed attention rankings had a Spearman rank correlation of 0.963, compared with 0.071 for a random ranking. In the separate intervention, removing a top-ranked head, L5H5, moved the expected token’s score by 12.42 on average in absolute terms. For a low-ranked head, L4H11, the change was 2.72.</p></div>
 </div>
 <div class="brief-signal" data-signal="fact">
   <p class="brief-signal-label"><span class="brief-signal-kind">Fact</span><span class="brief-signal-blurb">Established public or documented fact; not a FractiSI lab board.</span></p>
@@ -96,7 +97,7 @@
       <section class="brief-section" id="implications" aria-label="Why it matters">
         
         <div class="brief-block" id="why-it-matters">
-          <p>A lab choosing between the two methods now has a practical starting point. Keep the flat comparison in the next test. Measure what it costs to produce each ranking, as well as how closely each predicts the observed effects.</p>
+          <p>In this experiment, all the training prompts belonged to one family. FractiSI multiplied every head’s score by the same factor, leaving the order unchanged. A useful next test would compare the two approaches across multiple prompt families and measure the cost of producing each ranking.</p>
 <p>For teams studying much larger models, there is a further question. Would the ranking hold on another model or another behavior? Changing the capitalization of a pattern is a smaller test than either of those changes.</p>
         </div>
       </section>
@@ -104,7 +105,7 @@
         
         <div class="brief-block" id="practical-orientation">
           <p class="brief-core-path">Read the story → follow the rhyme → open the paper → use synthesis to navigate next.</p>
-          <p>The paper lists the predictions and individual interventions. Start with those records before drawing a conclusion about what a shared world adds to model interpretation.</p>
+          <p>The paper lists the predictions and individual interventions. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer, not a single attention head.</p>
 <p><a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
         </div>
       </section>
@@ -134,7 +135,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="wordmark" href="/">FractiSI</a>
-        <p>FractiSI Frontier World Model<br>Shared state for teams of AI agents.</p>
+        <p>FractiSI Frontier World Model<br>Inside AI models and the teams that study them.</p>
       </div>
       <nav aria-label="Product">
         <h2>Product</h2>
@@ -145,6 +146,7 @@
       </nav>
       <nav aria-label="Research">
         <h2>Research</h2>
+        <a href="/#inside-ai">Inside AI demo</a>
         <a href="/research/">Overview</a>
         <a href="/library/">Library</a>
         <a href="/blog/">News</a>

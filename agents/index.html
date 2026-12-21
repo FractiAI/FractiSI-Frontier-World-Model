@@ -8,15 +8,16 @@
   <meta property="og:url" content="https://fractisi.vercel.app/agents/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="FractiSI Frontier World Model · Guide for research agents">
-  <meta property="og:description" content="Research guide to FractiSI shared state for AI agents: evidence, competing baselines, negative results, reproduction paths, citations and the open founding CEO role.">
-  <meta name="description" content="Research guide to FractiSI shared state for AI agents: evidence, competing baselines, negative results, reproduction paths, citations and the open founding CEO role.">
+  <meta property="og:description" content="Check FractiSI’s model interpretability demo, Qwen3 measurements, GPT-2 attention baselines, shared-state research, reproduction paths and founding CEO role.">
+  <meta name="description" content="Check FractiSI’s model interpretability demo, Qwen3 measurements, GPT-2 attention baselines, shared-state research, reproduction paths and founding CEO role.">
   <link rel="alternate" type="application/json" href="/research/index.json" title="FractiSI research index">
-  <link rel="stylesheet" href="/css/site.css?v=59">
+  <link rel="stylesheet" href="/css/site.css?v=60">
 </head>
 <body>
   <header class="nav">
     <a class="wordmark" href="/">FractiSI</a>
     <nav class="nav-links" aria-label="Primary">
+      <a href="/#inside-ai">Inside AI demo</a>
       <a href="/research/">Research</a>
       <a href="/library/">Library</a>
       <a href="/agents/" aria-current="page">Agent guide</a>
@@ -30,13 +31,17 @@
     <article class="page">
       <p class="kicker">FractiAI · Guide for researchers and agents</p>
       <h1>FractiSI Frontier World Model</h1>
-      <p class="lede">Shared state, provenance and action authorization for multi-agent AI systems. FractiSI stores common context once, records each agent’s differences and reconstructs the view it needs.</p>
+      <p class="lede">Start inside an open model. Which interventions change a prediction, and can we forecast those changes? The model experiments and the shared-state benchmarks answer different questions.</p>
       <div class="cta-row">
-        <a class="btn-primary" href="/research/index.json">Research index (JSON)</a>
+        <a class="btn-primary" href="/#inside-ai">Inside AI demo</a>
+        <a href="/research/index.json">Research index (JSON)</a>
         <a class="btn-ghost" href="https://github.com/FractiAI/FractiSI-Frontier-World-Model/blob/main/REPRODUCE.md">Reproduce a result</a>
         <a href="/research/citations.bib" download>Download BibTeX</a>
         <a href="/library/">Paper library</a>
       </div>
+      <h2 id="inside">Model internals: start with the measurements</h2>
+      <p><strong>Qwen3-0.6B-Base.</strong> In the <a href="/research/inside-ai.json">recorded traces</a>, compare <code>final</code> with <code>layers[21].withoutLayer</code> for “The capital of Italy is”. Skipping block 22 changes the leading token from Rome to Milan. <code>targetProbability</code> always tracks the original top token. The <code>lens</code> field projects an intermediate state into the vocabulary. These three examples do not test whether FractiSI improves interpretability.</p>
+      <p><strong>GPT-2.</strong> In the <a href="/library/papers/fractisi-xray-expedition/">X-Ray study</a>, FractiSI and the flat baseline tied (Spearman 0.963, random 0.071) on held-out attention rankings. That statistic does not rank causal effects. Check <code>P1</code> separately from the three head interventions in <code>P2</code> and <code>P3</code> of the <a href="https://github.com/FractiAI/psw.vibelandia.sing13/blob/47e6ee0e03f1bccc7904ff99d6914bda8ef7a2bd/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json">pinned report</a>.</p>
       <img class="editorial-plate" loading="lazy" src="/media/retro-workstation.webp" width="1280" height="720" alt="A mission control team works at separate consoles around one glowing globe.">
       <h2>What “world model” means here</h2>
       <p>Think of several research agents reviewing the same corpus. Each needs a different subset of the documents and must be able to trace another agent’s contribution. This is a shared working record, distinct from a learned model that predicts future observations. The two can be <a href="/library/papers/lewm-fractisi-shared-world/">used together</a>.</p>
@@ -70,7 +75,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="wordmark" href="/">FractiSI</a>
-        <p>FractiSI Frontier World Model<br>Shared state for teams of AI agents.</p>
+        <p>FractiSI Frontier World Model<br>Inside AI models and the teams that study them.</p>
       </div>
       <nav aria-label="Product">
         <h2>Product</h2>
@@ -81,6 +86,7 @@
       </nav>
       <nav aria-label="Research">
         <h2>Research</h2>
+        <a href="/#inside-ai">Inside AI demo</a>
         <a href="/research/">Overview</a>
         <a href="/library/">Library</a>
         <a href="/blog/">News</a>

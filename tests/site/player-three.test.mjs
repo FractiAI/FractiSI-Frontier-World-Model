@@ -6,16 +6,22 @@ const read = (file) => readFileSync(new URL(`../../${file}`, import.meta.url), '
 const page = (path) => read(`${path}index.html`);
 
 test('the CEO invitation and evidence guide are available without running scripts', () => {
-  for (const path of ['', 'company/', 'research/', 'agents/', 'recruit/', 'library/']) {
+  for (const path of ['', 'company/', 'research/', 'agents/', 'recruit/', 'library/', 'product/']) {
     const html = page(path);
     const header = html.match(/<header class="nav">[\s\S]*?<\/header>/)[0];
     assert.match(header, /href="\/recruit\/"[^>]*>Founding CEO</);
     assert.match(header, /href="\/agents\/"/);
+    assert.match(header, /href="\/#inside-ai">Inside AI demo/);
+    assert.ok(header.indexOf('/#inside-ai') < header.indexOf('/test-drive/'));
+    for (const href of ['/test-drive/', '/research/']) assert.ok(header.includes(`href="${href}"`));
     assert.equal(html.match(/rel="canonical"/g).length, 1);
     assert.ok(html.includes(`rel="canonical" href="https://fractisi.vercel.app/${path}"`));
   }
   const hero = page('').match(/<section class="stage">[\s\S]*?<\/section>/)[0];
-  for (const path of ['recruit', 'agents', 'research', 'test-drive']) assert.ok(hero.includes(`href="/${path}/"`));
+  assert.match(hero, /class="btn-primary" href="#inside-ai"/);
+  assert.match(hero, /href="\/recruit\/">Founding CEO · Player Three/);
+  assert.match(hero, /id="inside-ai"/);
+  assert.match(page('recruit/'), /<main[\s\S]*href="\/#inside-ai"/);
   assert.match(read('README.md').split('## Check the evidence')[0], /Founding CEO.*https:\/\/fractisi.vercel.app\/recruit\//);
 });
 
