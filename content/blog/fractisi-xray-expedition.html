@@ -1,22 +1,22 @@
 <section data-brief="birds-eye">
-<p>FractiSI predicted which parts of GPT-2 would pay the most attention to an earlier token on a small pattern-completion test. So did a simpler method. That tie matters to anyone deciding whether to add a new layer of software to an existing research system.</p>
-<p>The question grew out of a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. We asked a narrower question: could we predict the effect of an intervention before we made it?</p>
+<p>The first GPT-2 ranking test could not show a FractiSI advantage. Every training prompt belonged to one family, so the FractiSI forecast scaled every head by the same factor and matched the flat ranking. The board was repaired so the two forecasts can differ, then rerun.</p>
+<p>The question grew out of a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The narrower question here is whether FractiSI’s nested organization predicts which attention heads will matter better than a flat average of the same training scores.</p>
 </section>
 <section data-brief="synthesis">
-<p>An attention head is one of the components a language model uses to draw information from earlier tokens. We used the public GPT-2 weights and 24 lowercase examples to rank the heads. We set aside 24 examples with capital letters or digits to see how well the ranking carried over.</p>
-<p>We fixed the rankings before checking the new examples. Then, on the first 12 of those examples, we suppressed three selected heads one at a time. We measured how far the model’s raw score for the expected token moved. A large change means the head mattered to that score. It does not tell us everything the head does.</p>
+<p>An attention head is one of the components a language model uses to draw information from earlier tokens. The repaired board trains on four induction families and seals a forecast for two holdout families before those prompts are scored. The flat forecast averages every training prompt. FractiSI keeps a nest for each training family and transfers by rhyme.</p>
+<p>We fixed the rankings before checking the holdout prompts. Then, on the first 12 mixed holdout examples, we suppressed three selected heads one at a time and measured how far the model’s raw score for the expected token moved.</p>
 </section>
 <section data-brief="insights">
-<div data-signal="experimental"><p>The predicted and observed attention rankings had a Spearman rank correlation of 0.963, compared with 0.071 for a random ranking. In the separate intervention, removing a top-ranked head, L5H5, moved the expected token’s score by 12.42 on average in absolute terms. For a low-ranked head, L4H11, the change was 2.72.</p></div>
-<div data-signal="fact"><p>The FractiSI approach organized the observations in a nested world. Its flat comparison did without that organization. Both produced the same ranking performance. No private model or Anthropic system was tested.</p></div>
-<div data-signal="interpretation"><p>For this task the predictions carried useful information, but we cannot credit the extra structure with making them better. The same comparison against random guesses alone would have made a much more dramatic headline.</p></div>
+<div data-signal="experimental"><p>Mean held-out Spearman correlation was 0.950 for the flat forecast and 0.945 for FractiSI, compared with 0.091 for a random ranking. Across 48 holdout prompts, the mean FractiSI-minus-flat difference was 0.001, with a bootstrap interval from −0.001 to 0.003. In the separate intervention, removing L5H5 moved the expected token’s score by 12.42. Removing L0H5 moved it by 8.15.</p></div>
+<div data-signal="fact"><p>The first board’s tie was a property of the setup. The rerun lets the forecasts differ. No private model or Anthropic system was tested.</p></div>
+<div data-signal="interpretation"><p>The repaired test still does not credit the extra structure with a better ranking. Both methods remain far more informative than a random ranking.</p></div>
 </section>
 <section data-brief="implications">
-<p>In this experiment, all the training prompts belonged to one family. FractiSI multiplied every head’s score by the same factor, leaving the order unchanged. A useful next test would compare the two approaches across multiple prompt families and measure the cost of producing each ranking.</p>
-<p>For teams studying much larger models, there is a further question. Would the ranking hold on another model or another behavior? Changing the capitalization of a pattern is a smaller test than either of those changes.</p>
+<p>A fair comparison has to give FractiSI a forecast that can differ from the flat mean. On this board, that repair did not produce a significant improvement. The flat average stayed slightly ahead on the family rankings.</p>
+<p>For teams studying much larger models, the ranking still has to be checked on another model or another behavior. This result is GPT-2 induction only.</p>
 </section>
 <section data-brief="orientation">
-<p>The paper lists the predictions and individual interventions. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer, not a single attention head.</p>
+<p>The paper lists the family scores and the individual interventions. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer, not a single attention head.</p>
 <p><a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
 </section>
-<p class="honesty">GPT-2 only. The first three predictions passed; the remaining four are open. The interview is background, not an endorsement or partnership.</p>
+<p class="honesty">GPT-2 only. The ranking comparison did not show a FractiSI improvement. The two intervention checks passed. The remaining four predictions are open. The interview is background, not an endorsement or partnership.</p>
