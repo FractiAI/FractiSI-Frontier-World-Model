@@ -1,0 +1,1153 @@
+{
+  "model": "Qwen/Qwen3-0.6B-Base",
+  "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "traces": [
+    {
+      "prompt": "The capital of France is",
+      "inputIds": [
+        785,
+        6722,
+        315,
+        9625,
+        374
+      ],
+      "final": {
+        "topId": 12095,
+        "topToken": " Paris",
+        "targetProbability": 0.34575486183166504
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "lens": {
+            "topId": 3545,
+            "topToken": " often",
+            "targetProbability": 6.675796360156028e-09
+          },
+          "withoutLayer": {
+            "topId": 126277,
+            "topToken": "وان",
+            "targetProbability": 5.163821015230496e-07
+          }
+        },
+        {
+          "layer": 2,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 1.7416976305639764e-08
+          },
+          "withoutLayer": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 2.854735157598043e-06
+          }
+        },
+        {
+          "layer": 3,
+          "lens": {
+            "topId": 537,
+            "topToken": " not",
+            "targetProbability": 1.6684744252870587e-08
+          },
+          "withoutLayer": {
+            "topId": 374,
+            "topToken": " is",
+            "targetProbability": 3.862414450850338e-05
+          }
+        },
+        {
+          "layer": 4,
+          "lens": {
+            "topId": 537,
+            "topToken": " not",
+            "targetProbability": 5.311338924229858e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.14627009630203247
+          }
+        },
+        {
+          "layer": 5,
+          "lens": {
+            "topId": 537,
+            "topToken": " not",
+            "targetProbability": 1.3857353486912416e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.13308227062225342
+          }
+        },
+        {
+          "layer": 6,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 4.7147711512707247e-08
+          },
+          "withoutLayer": {
+            "topId": 30743,
+            "topToken": " ____",
+            "targetProbability": 0.08480635285377502
+          }
+        },
+        {
+          "layer": 7,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 3.2835055208124686e-07
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.3040347993373871
+          }
+        },
+        {
+          "layer": 8,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 1.220891903130905e-07
+          },
+          "withoutLayer": {
+            "topId": 279,
+            "topToken": " the",
+            "targetProbability": 0.04727932810783386
+          }
+        },
+        {
+          "layer": 9,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 1.7150524911357934e-07
+          },
+          "withoutLayer": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 0.025765836238861084
+          }
+        },
+        {
+          "layer": 10,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 1.244709402214994e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.2990405857563019
+          }
+        },
+        {
+          "layer": 11,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 3.280571547747968e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.12929342687129974
+          }
+        },
+        {
+          "layer": 12,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 1.3568155488030698e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.48542746901512146
+          }
+        },
+        {
+          "layer": 13,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 9.820296753559887e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.10085102915763855
+          }
+        },
+        {
+          "layer": 14,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 8.103040016749219e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.4052782952785492
+          }
+        },
+        {
+          "layer": 15,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 2.011305610949421e-07
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.33966416120529175
+          }
+        },
+        {
+          "layer": 16,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 6.055323353848507e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.5902666449546814
+          }
+        },
+        {
+          "layer": 17,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 1.0914843073805969e-07
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.33312955498695374
+          }
+        },
+        {
+          "layer": 18,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 1.0674472417093739e-09
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.488761842250824
+          }
+        },
+        {
+          "layer": 19,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 6.446104805490904e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.17718231678009033
+          }
+        },
+        {
+          "layer": 20,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 4.312156676178347e-08
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.19494612514972687
+          }
+        },
+        {
+          "layer": 21,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 2.2278272808762267e-05
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.22785966098308563
+          }
+        },
+        {
+          "layer": 22,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 0.0025339131243526936
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.38928982615470886
+          }
+        },
+        {
+          "layer": 23,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 0.15629622340202332
+          },
+          "withoutLayer": {
+            "topId": 30743,
+            "topToken": " ____",
+            "targetProbability": 0.0950918048620224
+          }
+        },
+        {
+          "layer": 24,
+          "lens": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.47519242763519287
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.2314133197069168
+          }
+        },
+        {
+          "layer": 25,
+          "lens": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.8268466591835022
+          },
+          "withoutLayer": {
+            "topId": 1304,
+            "topToken": " __",
+            "targetProbability": 0.061498090624809265
+          }
+        },
+        {
+          "layer": 26,
+          "lens": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.9190966486930847
+          },
+          "withoutLayer": {
+            "topId": 30743,
+            "topToken": " ____",
+            "targetProbability": 0.0927349403500557
+          }
+        },
+        {
+          "layer": 27,
+          "lens": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.8351621031761169
+          },
+          "withoutLayer": {
+            "topId": 1304,
+            "topToken": " __",
+            "targetProbability": 0.2133331298828125
+          }
+        },
+        {
+          "layer": 28,
+          "lens": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.34575486183166504
+          },
+          "withoutLayer": {
+            "topId": 12095,
+            "topToken": " Paris",
+            "targetProbability": 0.8351621031761169
+          }
+        }
+      ]
+    },
+    {
+      "prompt": "The capital of Italy is",
+      "inputIds": [
+        785,
+        6722,
+        315,
+        15344,
+        374
+      ],
+      "final": {
+        "topId": 21718,
+        "topToken": " Rome",
+        "targetProbability": 0.3602166473865509
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "lens": {
+            "topId": 3545,
+            "topToken": " often",
+            "targetProbability": 1.4466822184644457e-10
+          },
+          "withoutLayer": {
+            "topId": 289,
+            "topToken": " w",
+            "targetProbability": 3.434897735132836e-06
+          }
+        },
+        {
+          "layer": 2,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 1.8714500782390786e-10
+          },
+          "withoutLayer": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 2.851174031093251e-05
+          }
+        },
+        {
+          "layer": 3,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 1.9723986333097798e-10
+          },
+          "withoutLayer": {
+            "topId": 374,
+            "topToken": " is",
+            "targetProbability": 9.148965182248503e-05
+          }
+        },
+        {
+          "layer": 4,
+          "lens": {
+            "topId": 537,
+            "topToken": " not",
+            "targetProbability": 9.876569562194959e-10
+          },
+          "withoutLayer": {
+            "topId": 1304,
+            "topToken": " __",
+            "targetProbability": 0.11052419245243073
+          }
+        },
+        {
+          "layer": 5,
+          "lens": {
+            "topId": 537,
+            "topToken": " not",
+            "targetProbability": 4.96538532512858e-10
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.15859666466712952
+          }
+        },
+        {
+          "layer": 6,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 1.7293387832850726e-09
+          },
+          "withoutLayer": {
+            "topId": 1304,
+            "topToken": " __",
+            "targetProbability": 0.042426884174346924
+          }
+        },
+        {
+          "layer": 7,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 2.469195958809678e-09
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.29061657190322876
+          }
+        },
+        {
+          "layer": 8,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 6.886583525655965e-10
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.15499110519886017
+          }
+        },
+        {
+          "layer": 9,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 3.213175836513926e-10
+          },
+          "withoutLayer": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 0.21267402172088623
+          }
+        },
+        {
+          "layer": 10,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 8.576704624285725e-11
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.2804069519042969
+          }
+        },
+        {
+          "layer": 11,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 6.768869020845614e-09
+          },
+          "withoutLayer": {
+            "topId": 2598,
+            "topToken": " called",
+            "targetProbability": 0.06994590908288956
+          }
+        },
+        {
+          "layer": 12,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 1.1179411174566667e-08
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.40334802865982056
+          }
+        },
+        {
+          "layer": 13,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 7.460924678071024e-08
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.1860818713903427
+          }
+        },
+        {
+          "layer": 14,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 9.546016599415452e-08
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.35107675194740295
+          }
+        },
+        {
+          "layer": 15,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 8.072044010987156e-08
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.30176398158073425
+          }
+        },
+        {
+          "layer": 16,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 7.320092976215165e-08
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.6664877533912659
+          }
+        },
+        {
+          "layer": 17,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 4.1876248246808245e-08
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.5863805413246155
+          }
+        },
+        {
+          "layer": 18,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 9.45558964460247e-10
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.6529190540313721
+          }
+        },
+        {
+          "layer": 19,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 1.1149084322426006e-08
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.37755313515663147
+          }
+        },
+        {
+          "layer": 20,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 4.700487998832159e-09
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.255441278219223
+          }
+        },
+        {
+          "layer": 21,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 1.8063924471789505e-06
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.1613706797361374
+          }
+        },
+        {
+          "layer": 22,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 3.0907402106095105e-05
+          },
+          "withoutLayer": {
+            "topId": 38755,
+            "topToken": " Milan",
+            "targetProbability": 0.07905963808298111
+          }
+        },
+        {
+          "layer": 23,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 0.028692569583654404
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.2195148766040802
+          }
+        },
+        {
+          "layer": 24,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 0.04497802257537842
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.3866444528102875
+          }
+        },
+        {
+          "layer": 25,
+          "lens": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.2974874973297119
+          },
+          "withoutLayer": {
+            "topId": 1304,
+            "topToken": " __",
+            "targetProbability": 0.05789396911859512
+          }
+        },
+        {
+          "layer": 26,
+          "lens": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.34985342621803284
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.3313961923122406
+          }
+        },
+        {
+          "layer": 27,
+          "lens": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.43055459856987
+          },
+          "withoutLayer": {
+            "topId": 1304,
+            "topToken": " __",
+            "targetProbability": 0.1257583498954773
+          }
+        },
+        {
+          "layer": 28,
+          "lens": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.3602166473865509
+          },
+          "withoutLayer": {
+            "topId": 21718,
+            "topToken": " Rome",
+            "targetProbability": 0.43055459856987
+          }
+        }
+      ]
+    },
+    {
+      "prompt": "The capital of Japan is",
+      "inputIds": [
+        785,
+        6722,
+        315,
+        6323,
+        374
+      ],
+      "final": {
+        "topId": 26194,
+        "topToken": " Tokyo",
+        "targetProbability": 0.47142213582992554
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "lens": {
+            "topId": 3545,
+            "topToken": " often",
+            "targetProbability": 1.9556161134914873e-09
+          },
+          "withoutLayer": {
+            "topId": 85198,
+            "topToken": "ibur",
+            "targetProbability": 3.325689590383263e-07
+          }
+        },
+        {
+          "layer": 2,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 1.8920481181794457e-08
+          },
+          "withoutLayer": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 4.520086349657504e-06
+          }
+        },
+        {
+          "layer": 3,
+          "lens": {
+            "topId": 537,
+            "topToken": " not",
+            "targetProbability": 9.230970654527937e-09
+          },
+          "withoutLayer": {
+            "topId": 374,
+            "topToken": " is",
+            "targetProbability": 0.0025087245739996433
+          }
+        },
+        {
+          "layer": 4,
+          "lens": {
+            "topId": 537,
+            "topToken": " not",
+            "targetProbability": 5.93975642004807e-08
+          },
+          "withoutLayer": {
+            "topId": 1304,
+            "topToken": " __",
+            "targetProbability": 0.1580163836479187
+          }
+        },
+        {
+          "layer": 5,
+          "lens": {
+            "topId": 537,
+            "topToken": " not",
+            "targetProbability": 2.3785915459484386e-09
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.08928461372852325
+          }
+        },
+        {
+          "layer": 6,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 6.641576733024124e-10
+          },
+          "withoutLayer": {
+            "topId": 1304,
+            "topToken": " __",
+            "targetProbability": 0.15624399483203888
+          }
+        },
+        {
+          "layer": 7,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 8.580651744694023e-10
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.33858683705329895
+          }
+        },
+        {
+          "layer": 8,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 7.896535647589076e-10
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.12076167017221451
+          }
+        },
+        {
+          "layer": 9,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 4.326491609418781e-09
+          },
+          "withoutLayer": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 0.10376139730215073
+          }
+        },
+        {
+          "layer": 10,
+          "lens": {
+            "topId": 11,
+            "topToken": ",",
+            "targetProbability": 4.1980534604135755e-09
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.4186111092567444
+          }
+        },
+        {
+          "layer": 11,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 9.996895755648438e-08
+          },
+          "withoutLayer": {
+            "topId": 7407,
+            "topToken": " located",
+            "targetProbability": 0.12079943716526031
+          }
+        },
+        {
+          "layer": 12,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 1.8264675816226372e-07
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.4878930151462555
+          }
+        },
+        {
+          "layer": 13,
+          "lens": {
+            "topId": 264,
+            "topToken": " a",
+            "targetProbability": 1.4477567447102047e-06
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.19529341161251068
+          }
+        },
+        {
+          "layer": 14,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 9.79474634732469e-07
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.46100929379463196
+          }
+        },
+        {
+          "layer": 15,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 8.494644276879626e-08
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.43776780366897583
+          }
+        },
+        {
+          "layer": 16,
+          "lens": {
+            "topId": 220,
+            "topToken": " ",
+            "targetProbability": 6.395665508307502e-08
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.6461350321769714
+          }
+        },
+        {
+          "layer": 17,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 8.964823194901328e-08
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.5092839002609253
+          }
+        },
+        {
+          "layer": 18,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 8.781920191047732e-10
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.6999017000198364
+          }
+        },
+        {
+          "layer": 19,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 2.365581952545881e-09
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.3158791959285736
+          }
+        },
+        {
+          "layer": 20,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 5.306097339285998e-09
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.23236800730228424
+          }
+        },
+        {
+          "layer": 21,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 1.813834205677267e-05
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.31546780467033386
+          }
+        },
+        {
+          "layer": 22,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 0.0006000603316351771
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.2474769949913025
+          }
+        },
+        {
+          "layer": 23,
+          "lens": {
+            "topId": 2130,
+            "topToken": "____",
+            "targetProbability": 0.14300090074539185
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.2907615005970001
+          }
+        },
+        {
+          "layer": 24,
+          "lens": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.6997698545455933
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.4118725061416626
+          }
+        },
+        {
+          "layer": 25,
+          "lens": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.5570201873779297
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.30284351110458374
+          }
+        },
+        {
+          "layer": 26,
+          "lens": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.5080487728118896
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.2778189480304718
+          }
+        },
+        {
+          "layer": 27,
+          "lens": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.8490694761276245
+          },
+          "withoutLayer": {
+            "topId": 1304,
+            "topToken": " __",
+            "targetProbability": 0.10413642972707748
+          }
+        },
+        {
+          "layer": 28,
+          "lens": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.47142213582992554
+          },
+          "withoutLayer": {
+            "topId": 26194,
+            "topToken": " Tokyo",
+            "targetProbability": 0.849069356918335
+          }
+        }
+      ]
+    }
+  ]
+}

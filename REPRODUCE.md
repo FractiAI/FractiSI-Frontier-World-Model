@@ -1,5 +1,24 @@
 # Reproduce the Frontier World Model evidence
 
+## Inside AI: inspect a next-token prediction
+
+The [homepage demo](https://fractisi.vercel.app/#inside-ai) replays [three recorded traces](./research/inside-ai.json) from [Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base/tree/da87bfb608c14b7cf20ba1ce41287e8de496c0cd). To check the Italy example offline:
+
+```sh
+node -e 'const t = require("./research/inside-ai.json").traces.find(t => t.prompt === "The capital of Italy is"); console.log(t.final, t.layers[21].withoutLayer)'
+```
+
+The highest-ranked next token changes from ` Rome` to ` Milan`. Both probabilities refer to the **original** token ` Rome`, including the leading space. This is a comparison of next-token distributions, not an accuracy score. A layer is one transformer block, numbered from 1.
+
+- **Skip a layer:** replace that block’s output with its input at all positions and run the remaining blocks normally. Each run skips only one block. A change shows sensitivity to that intervention, not where a fact is stored.
+- **Look inside:** apply the final normalization and vocabulary projection to the last position after each block, then softmax (a logit lens). Intermediate projections are probes, not emitted answers. The last row uses the unmodified model’s actual logits.
+
+To rerun, use a separate checkout and the optional Python lab environment. `uv run --group llm python src/tiny_footprint_labs/inside_ai.py` downloads the pinned model (about 1.2 GB), runs on CPU and **replaces** `research/inside-ai.json`. No sampling, chat template, fine-tuning or remote inference. The [producer](./src/tiny_footprint_labs/inside_ai.py) records software versions and token IDs. Compare token IDs and probabilities with tolerances, not file hashes, across library versions and hardware. `uv run --group llm pytest tests/tiny_footprint_labs/test_inside_ai.py` checks the receipt and the intervention on a tiny local model.
+
+The [GPT-2 X-Ray study](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/) is separate. Compare `P1` (attention rankings) with `P2` and `P3` (three head interventions) in its [pinned report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/47e6ee0e03f1bccc7904ff99d6914bda8ef7a2bd/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json). Neither example measures a closed model.
+
+## Shared-state studies
+
 The [paper](./library/papers/frontier-world-model-fractisi/index.html) compares three policies on scripted tasks. The World Model Expedition’s `P_e9.rhymeBatch` is a separate storage comparison. Reading a saved result is not a rerun of either experiment.
 
 ## 1. Check the saved World Model Expedition batch offline
