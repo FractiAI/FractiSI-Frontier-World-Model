@@ -1,12 +1,12 @@
 // Editorial art only. Never replace a paper's figures or the Test Drive diagrams.
 const prints = {
   world: 'Three satellites orbit one shared globe.',
-  workstation: 'A mission control team works at separate consoles around one glowing globe.',
+  workstation: 'Pru Mendez and Daniel Ari Friedman stand before consoles and one glowing globe.',
   memory: 'An orange ribbon winds around a reel-to-reel memory bank.',
   signal: 'Two radio dishes communicate with an orbiting satellite.',
   geometry: 'Geometric solids in orbit above a vermilion horizon.',
   lab: 'A microscope surrounded by tiny orbiting worlds.',
-  lens: 'An observer studies a field of planets through a telescope.',
+  lens: 'Pru Mendez studies a field of planets through a telescope.',
   rhyme: 'Three boomerang shapes trace the flight of a rocket.',
 };
 
