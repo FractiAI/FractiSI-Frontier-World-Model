@@ -1,5 +1,5 @@
-# Paper: Does rhyme awareness see inside GPT-2 where current tools miss?
+# Paper: Can FractiSI reveal what is happening inside AI models?
 
-A sealed comparison of role matching, word overlap, and causal forecasts on paraphrased GPT-2 prompts.
+FSI-INSIDE-001 sealed GPT-2 forecasts, conventional comparisons, and reloaded weight edits, plus a bounded Qwen3-4B probe.
 
 [Open the paper](index.html). Document ID: `WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13`.

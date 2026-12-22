@@ -14,7 +14,7 @@ We’re pre-revenue and looking for **Player Three**, an **executive rainmaker**
 
 ## Check the evidence without installing anything
 
-- **Model interpretability:** [Qwen3 layer measurements](./research/inside-ai.json) · [GPT-2 rhyme study](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/). Role matching found 12 of 12 paraphrase sources, against 6 for word overlap. The matched causal map scored 0.572, and the lexical decoy scored 0.655. Neither experiment explains a closed model.
+- **Model interpretability:** [Qwen3 layer measurements](./research/inside-ai.json) · [GPT-2 rhyme study](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/). A policy-mean forecast beat a flat mean on unseen countries. Hidden-feature tests, sealed predictions, and weight edits did not give FractiSI a further gain. Neither experiment explains a closed model.
 - **Research visitors:** [Benchmark results and claim ledger](./docs/benchmarks/RESULTS.md) · [Saved data](./output/data/README.md) · [Reproduction guide](./REPRODUCE.md)
 - **Agents:** [Agent guide](https://fractisi.vercel.app/agents/) · [Research index (JSON)](https://fractisi.vercel.app/research/index.json) · [Repository instructions](./AGENTS.md)
 

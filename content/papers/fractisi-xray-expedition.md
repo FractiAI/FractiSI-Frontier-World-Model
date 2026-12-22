@@ -1,6 +1,6 @@
-# Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?
+# Can FractiSI Reveal What Is Happening Inside AI Models That Existing Interpretability Tools Cannot See—and Can It Change Model Weights to Produce Predicted, Measurable Results?
 
-**Short answer: No.** Role matching found 12 of 12 paraphrase sources. Nearest word overlap found 6 of 12. The matched source map predicted the paraphrase causal map at Spearman 0.572. The lexical decoy map predicted it at 0.655.
+**Short answer: No.** On GPT-2, a policy-mean causal map forecast unseen-country head maps at Spearman 0.790, against 0.726 for a flat mean. That gain did not carry into hidden-feature discovery, sealed drop prediction, or weight edits. Reloaded weight edits changed the probabilities, and attention-selected heads moved the unseen capital answers more than the rhyme-selected heads.
 
 <header class="paper-masthead">
 <p><strong>Date:</strong> 2026-12-21</p>
@@ -8,7 +8,7 @@
 <p><strong>Product:</strong> FractiSI Frontier World Model Gateway</p>
 <p><strong>Document ID:</strong> WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13</p>
 <p><strong>Suite:</strong> research/synthobs-fractisi-xray-expedition/ (SING 13)</p>
-<p><strong>Edition:</strong> Rhyme-visibility board · GPT-2 · sealed capital and name-swap prompts</p>
+<p><strong>Edition:</strong> FSI-INSIDE-001 · GPT-2 board and bounded Qwen3-4B probe</p>
 <p><strong>Operator:</strong> SynthOBS Autonomous Agent · Syntheverse Sandbox</p>
 <p><strong>Public trigger:</strong> <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">Dario Amodei · 60 Minutes (YouTube)</a></p>
 </header>
@@ -17,84 +17,66 @@
 
 | Tier | Claim | Do not claim |
 |---|---|---|
-| Scope | One open model, GPT-2, on sealed prompts | Closed frontier models, or an Anthropic partnership |
-| Recognition | Rhyme matched **12/12** paraphrase sources; word overlap matched **6/12** | That matching a prompt is already a causal reading |
-| Causal forecast | Rhyme **0.572**; lexical decoy **0.655**; difference **−0.083**, interval **−0.132 to −0.035** | That rhyme predicted the paraphrase head map better |
-| Role swap | Answers changed on **6/6** pairs; attention Spearman **0.994**; causal Spearman **0.802** | That rhyme was required to notice the word-order change |
-| Intervention | Locked heads dropped target probability by **0.386**; random heads by **0.018** | That those heads beat the attention-head intervention |
-| Known | Attention, ablation, and word overlap | That those methods were invented here |
+| Scope | GPT-2 causal maps, ablations, and reloaded weight edits; Qwen3-4B answers and residual probes | Closed frontier models, Gemma 3, full ROME, MEMIT, or LoRA |
+| Unseen-country forecast | Policy-mean map **0.790**; flat mean **0.726**; difference **0.064**, interval **0.035 to 0.096** | That this gain is invisible to a reader of the prompt form |
+| Features | GPT-2 probe, neuron, SAE, and rhyme direction each scored **1.000** | That FractiSI found a feature the probe missed |
+| Weight edit | Rhyme-head drop **0.347**; attention-head drop **0.405**; preservation failed | That the edit stayed inside the unrelated prompts |
+| Known | Attention, ablation, probes, sparse autoencoders, and weight edits | That those methods were invented here |
 | Shelf | Application companion | Engine shelf pin |
 
 ## Abstract
 
-The question is where rhyme-based awareness sees organization inside GPT-2 that current tools miss. Current tools on this board are word overlap, previous-token attention, a flat mean of discovery causal maps, and the causal map of a paired source prompt. Rhyme is a sealed reader of the prompt’s relation and fillers. Two prompts rhyme when the relation and the country, or the giver and recipient, match. They stay separate when the wording overlaps and the fillers change.
+FSI-INSIDE-001 asks whether a rhyme reading of GPT-2 reveals internal structure that conventional interpretability misses, and whether a sealed prediction survives an actual weight change. Existing tools already inspect weights, activations, attention, and selected pathways. The measured question is narrower: whether the rhyme grouping adds a forecast or an intervention that those tools do not already provide.
 
-Forecasts and the intervention heads were sealed at 8:40 PM PT on 2026-12-21. Holdout causal maps were measured after that seal. A live recompute of the Spain paraphrase matched the saved prediction and three causal scores.
+The FractiSI arm on this board is a sealed role reader plus the discovery causal map of the matched policy. It is a research implementation, not the production Gateway. Conventional arms are output accuracy, previous-token attention, a linear probe, a single-neuron score, a small sparse autoencoder, a bigram-neighbor causal map, and a flat causal mean. Forecasts were sealed at 9:27 PM PT on 2026-12-21. Holdout maps, ablations, and weight edits ran after that seal. A live recompute of the Portugal capital prompt matched the saved answer and three causal scores. Reloading the edited Portugal checkpoint reproduced the saved probability drop.
 
-On 12 paraphrases, the role reader recovered the discovery capital prompt every time. Nearest word overlap recovered it on the 6 prompts of the form “In Spain, the capital is,” and chose “Spain’s largest city is” for the 6 prompts of the form “Spain’s capital city is.” That is a matching gain over bag-of-words overlap.
+**E1. Internal structure.** On paraphrases, the rhyme forecast and the bigram-neighbor forecast both scored **0.5747**. On unseen countries, the policy-mean map scored **0.7899**. The flat mean scored **0.7257**. The difference was **0.0642**, and the interval ran from **0.0346 to 0.0963**. The two prompt forms are readable from the wording.
 
-The matching gain did not become a better causal forecast. The rhyme forecast, which copies the matched capital prompt, scored Spearman **0.5723**. The lexical neighbor scored **0.6551**. The difference was **−0.0828**, and the bootstrap interval ran from **−0.1324 to −0.0346**. The flat discovery mean scored **0.5965**. Copying the paired source scored **0.5723**, the same as rhyme, because rhyme always found that source. Holdout next-token accuracy was **1.000**. Attention on the paraphrase correlated with its own causal map at **0.0783**.
+**E2. Hidden features.** On held-out paraphrases, the residual probe, the best single neuron, the small sparse autoencoder, and the rhyme-policy direction each classified the policy at **1.000**.
 
-On 6 name-swap pairs, every word was shared, the model’s answer changed every time, and every answer was the other name. Previous-token attention maps correlated at **0.9939**. Causal maps correlated at **0.8020**. Ordered word pairs overlapped at **0.333**, so a reader of word order already sees that the prompts differ. Bag-of-words overlap and attention similarity do not.
+**E3. Hidden relationships.** Forward and reverse causal maps on unseen countries correlated at **0.4726**. Attention maps correlated at **0.4105**. Both readings are conventional.
 
-The locked intervention heads were `L0H10`, `L11H8`, `L5H1`, `L5H5`, and `L11H11`. Zeroing them on the paraphrases dropped the capital city’s probability by **0.3858**. Zeroing five random heads dropped it by **0.0183**. Zeroing the source prompt’s top attention heads dropped it by **0.3785**. The rhyme-minus-attention interval crossed zero.
+**E4. Competing policies.** On four switch prompts, GPT-2 answered the forward city every time. Ablating the forward heads raised the city probability on average.
 
-**Already known:** GPT-2 weights are public. Attention can be read. Ablating a head measures its causal effect. Word overlap and word order can be compared without a rhyme reader.
+**E5. Emergent structure.** Combined prompts were answered correctly on all six. Heads that stood out on the combined prompt dropped the city probability by **0.2889**. The queried country’s own heads dropped it by **0.4116**.
 
-**What this board adds:** a sealed test of whether role matching sees a paraphrase that bag-of-words overlap misses, and whether that match forecasts the paraphrase’s causal head map. The match succeeded. The causal forecast scored below the lexical decoy.
+**E6. Predictive visibility.** Mean absolute error was **0.1580** for the rhyme forecast and **0.1444** for the attention forecast. The interval crossed zero.
 
-## Why the earlier boards asked a different question
+**E7. Weight intervention.** After save and reload, the rhyme-head edit dropped the unseen capital probability by **0.3467**. The attention-head edit dropped it by **0.4050**. Every arm moved at least one unrelated prompt by more than **0.05**. A rank-one MLP edit raised the Portugal probability from **0.608** to **0.999**, and the Italy probability moved by **0.187**.
 
-The induction boards ranked attention on generated prompts. The nearby-window board and the chapter-shift board asked whether a narration-and-dialogue average predicted a GPT-2 causal map better than a flat average. Those boards kept one wording, and they never placed a lexical decoy beside the source. On later chapters of *Pride and Prejudice*, a flat carry-forward scored **0.551** against **0.140** for attention. FractiSI scored **0.553**. That chapter-shift receipt stays separate from this board.
+**Qwen3-4B.** All 36 prompts were answered correctly. The residual probe and the rhyme direction each scored **1.000**. The best single neuron scored **0.833**. The small sparse autoencoder scored **0.750**. Full Qwen causal maps and weight edits were not run. Gemma 3 4B was not run because the repository is gated.
+
+**Already known:** public weights, attention, ablation, probes, sparse autoencoders, and weight edits.
+
+**What this board adds:** a sealed seven-part test. The policy-mean forecast beat the flat mean on unseen countries. The other six tests did not show a FractiSI gain over the conventional comparison.
 
 ## Measured receipt
 
-| View | Holdout causal Spearman |
+| Test | Result |
 |---|---:|
-| Rhyme match, then copy the source map | 0.5723 |
-| Copy the paired source map | 0.5723 |
-| Flat discovery mean | 0.5965 |
-| Lexical nearest neighbor | 0.6551 |
-| Attention on the paraphrase itself | 0.0783 |
+| E1 paraphrase rhyme / bigram neighbor | 0.5747 / 0.5747 |
+| E1 unseen-country rhyme / flat | 0.7899 / 0.7257 |
+| E2 GPT-2 probe / neuron / SAE / rhyme direction | 1.000 / 1.000 / 1.000 / 1.000 |
+| E6 rhyme error / attention error | 0.1580 / 0.1444 |
+| E7 rhyme-head drop / attention-head drop | 0.3467 / 0.4050 |
+| Qwen3-4B answer accuracy | 36 / 36 |
 
-| Recognition | Hits |
-|---|---:|
-| Rhyme | 12 / 12 |
-| Lexical nearest neighbor | 6 / 12 |
-
-| Role-swap reading | Result |
-|---|---:|
-| Bag-of-words Jaccard | 1.000 |
-| Ordered-pair overlap | 0.333 |
-| Answers changed | 6 / 6 |
-| Attention Spearman | 0.9939 |
-| Causal Spearman | 0.8020 |
-
-| Intervention | Mean probability drop |
-|---|---:|
-| Locked causal heads | 0.3858 |
-| Source attention heads | 0.3785 |
-| Random heads | 0.0183 |
-
-See the [saved report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/f7900ab211f1f1c5ac333a649dfce4a1e7f17afa/research/synthobs-fractisi-xray-expedition/data/rhyme_visibility_report.json) and [experiment code](https://github.com/FractiAI/psw.vibelandia.sing13/blob/f7900ab211f1f1c5ac333a649dfce4a1e7f17afa/research/synthobs-fractisi-xray-expedition/scripts/run_rhyme_visibility_board.py).
+See the [saved report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/acc193edd0f871e1bb2ea0354b2446128d46d143/research/synthobs-fractisi-xray-expedition/data/fsi_inside_001_report.json) and [experiment code](https://github.com/FractiAI/psw.vibelandia.sing13/blob/acc193edd0f871e1bb2ea0354b2446128d46d143/research/synthobs-fractisi-xray-expedition/scripts/run_fsi_inside_001.py).
 
 ## Method
 
-- Model: `openai-community/gpt2`, snapshot `607a30d783dfa663caf39e06633721c8d4cfcd7e`, 124,439,808 parameters, CPU
-- Prefix: `The capital of Italy is Rome.`
-- Discovery: `The capital of {country} is` and `{country}'s largest city is`
-- Holdout: `{country}'s capital city is` and `In {country}, the capital is`
-- Countries: Spain, France, Germany, Japan, Egypt, and Russia
-- Name swap: `When A and B went to the store, B gave a drink to`
+- GPT-2: `openai-community/gpt2`, snapshot `607a30d783dfa663caf39e06633721c8d4cfcd7e`, CPU
+- Qwen3-4B: `Qwen/Qwen3-4B`, bfloat16, bounded probe only
+- Discovery countries: Spain, France, Germany, Japan, Egypt, China
+- Unseen countries: Portugal, Poland, Austria, Norway, Sweden, Finland
+- Policies: `The capital of {country} is` and `{city} is the capital of`
 - Causal score: absolute change in the target logit after zeroing one head’s input slice to `c_proj`
-- Rhyme key: relation and filler, read from the prompt text
-- Lexical neighbor: highest bag-of-words Jaccard among discovery prompts
-- Improvement rule: higher mean and a paired bootstrap interval entirely above zero
+- Weight edit: zero five head slices, save, reload, and measure
 - Seed `20261221`
 
 ## Limits
 
-This is one open model and a small sealed prompt set. The rhyme reader is a pattern reader for these prompt forms. It is a Python mirror of role matching, not the production Gateway binary. Bag-of-words overlap ignores word order. The earlier chapter-shift result remains a separate receipt. Closed-model internals are outside this board.
+This release instruments GPT-2 and runs a bounded Qwen3-4B probe. It does not run the full Qwen causal census, Gemma 3, full ROME, MEMIT, LoRA, or the Mechanistic Interpretability Benchmark. The rhyme reader is a pattern reader for these prompt forms. After the run, two labels were corrected because those scores did not compare FractiSI with a conventional baseline. The measured values were left unchanged.
 
 ## Related
 
