@@ -106,23 +106,44 @@
       "limits": "Checks on published constants and spectra do not establish a universal scaling law."
     },
     {
+      "id": "fractisi-visibility-suite",
+      "slug": "fractisi-visibility-suite",
+      "docId": "WP-SYNTHOBS-FRACTISI-VISIBILITY-SUITE-2026-12-22",
+      "title": "Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?",
+      "date": "2026-12-22",
+      "url": "https://fractisi.vercel.app/library/papers/fractisi-visibility-suite/",
+      "summary": "On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored.",
+      "evidenceKind": "model-experiment",
+      "limits": "Qwen3-4B visibility suite on one open model. The screen drops a case when the model cannot do the task or when a readout already recovers the fact. Not a result about closed frontier models.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · visibility suite",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/d570c80973c5d4e7f170eba9020889677ed43169/research/synthobs-fractisi-visibility-suite/data/visibility_suite_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/eligibleCases",
+          "/positiveControl/inputDayProbeHoldout",
+          "/fewShot/queryProbeHoldout"
+        ]
+      }
+    },
+    {
       "id": "fractisi-xray-expedition",
       "slug": "fractisi-xray-expedition",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
-      "title": "Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?",
-      "date": "2026-12-21",
+      "title": "Can FractiSI See Inside an Open Model Where Current Tools Miss the Fact?",
+      "date": "2026-12-22",
       "url": "https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/",
-      "summary": "Role matching found 12 of 12 paraphrase sources, against 6 for word overlap. The matched causal map scored 0.572, and the lexical decoy scored 0.655.",
+      "summary": "On Qwen3-4B, a linear probe already recovered the weekday and the few-shot task. No screened case remained for a fractal visibility score.",
       "evidenceKind": "model-experiment",
-      "limits": "Sealed GPT-2 capital paraphrases and name-swap prompts. Role matching is a pattern reader for these forms. Not a result about closed frontier models.",
+      "limits": "Qwen3-4B weekday and few-shot residuals on one open model. The screen drops a case when a current tool already recovers the fact. Not a result about closed frontier models.",
       "primaryEvidence": {
-        "label": "GPT-2 · rhyme matching and causal transfer on paraphrased prompts",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/f7900ab211f1f1c5ac333a649dfce4a1e7f17afa/research/synthobs-fractisi-xray-expedition/data/rhyme_visibility_report.json",
+        "label": "Qwen3-4B · current-tool screen",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/44f4177a86c93d100c948b85c9513bf340220b8a/research/synthobs-fractisi-xray-expedition/data/fractal_visibility_report.json",
         "jsonPointers": [
-          "/recognition",
-          "/transfer",
-          "/differentiation",
-          "/intervention"
+          "/shortAnswer",
+          "/eligibleCases",
+          "/weekday/inputDayProbeHoldout",
+          "/icl/bestQueryProbeHoldout"
         ]
       }
     },

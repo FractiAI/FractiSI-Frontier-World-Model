@@ -1,5 +1,5 @@
-# Paper: Does rhyme awareness see inside GPT-2 where current tools miss?
+# Paper: Can FractiSI see inside an open model where current tools miss the fact?
 
-A sealed comparison of role matching, word overlap, and causal forecasts on paraphrased GPT-2 prompts.
+Qwen3-4B weekday and few-shot residuals, screened against a linear probe and the logit lens.
 
 [Open the paper](index.html). Document ID: `WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13`.

@@ -1,21 +1,21 @@
 <section data-brief="birds-eye">
-<p>Today’s tools for looking inside GPT-2 include word overlap, attention, and ablation. This board asks where a rhyme reading sees an organization those tools miss. Rhyme here means the same relation and the same fillers across different wording. The weights are official GPT-2. The prompts are sealed capital questions and name swaps.</p>
-<p>The public background is a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The measured question here is narrower: whether role matching finds a paraphrase that word overlap misses, and whether that match forecasts the paraphrase’s causal head map.</p>
+<p>A visibility test is useful only when the current tools miss a known fact. On Qwen3-4B, the weekday and the few-shot task were already readable by a linear probe or the logit lens. No screened case remained for a fractal score.</p>
+<p>The public background is a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The measured question here is whether FractiSI can see inside this open model where the current tools miss the fact.</p>
 </section>
 <section data-brief="synthesis">
-<p>Each capital prompt starts with “The capital of Italy is Rome.” Discovery uses “The capital of Spain is” and the decoy “Spain’s largest city is.” Holdout uses “Spain’s capital city is” and “In Spain, the capital is.” Forecasts and five intervention heads were sealed before the holdout heads were zeroed. The rhyme forecast copies the matched discovery capital map. The lexical forecast copies the discovery prompt with the most shared words.</p>
+<p>The screen used the public Qwen3-4B weights, one thread, thinking off, and greedy generation. The current tools were the logit lens, attention, a one-dimensional linear probe, and a single-site causal patch or layer skip. A circular probe was scored beside them. The receipt was sealed at 8:33 AM PT on 2026-12-22, before the public write-up.</p>
 </section>
 <section data-brief="insights">
-<div data-signal="experimental"><p>Role matching found the capital source on 12 of 12 paraphrases. Nearest word overlap found it on 6 of 12. The rhyme forecast scored Spearman 0.572 on the paraphrase causal map. The lexical decoy scored 0.655. The difference was −0.083, and the interval ran from −0.132 to −0.035. The flat discovery mean scored 0.597. Attention on the paraphrase correlated with its causal map at 0.078.</p></div>
-<div data-signal="fact"><p>On 6 name-swap pairs, bag-of-words overlap was 1 and the model’s answer changed every time. Attention maps correlated at 0.994. Causal maps correlated at 0.802. Ordered word pairs overlapped at 0.333, so word order already shows that the prompts differ. Locked causal heads dropped the city probability by 0.386, random heads by 0.018, and attention heads by 0.379. The difference between the causal heads and the attention heads crossed zero.</p></div>
-<div data-signal="interpretation"><p>Rhyme matching recovered the paraphrase source that bag-of-words overlap missed. That match scored below the lexical decoy on the causal forecast. Attention maps barely moved on the name swaps, and word order already marked those prompts as different.</p></div>
+<div data-signal="experimental"><p>The weekday prompt answered 23 of 49 items correctly. Holdout durations of five, six, and seven days answered 5 of 21. A linear probe recovered the input day on all 21 holdout prompts. The final lens named the day the model then wrote on all 21 holdout prompts.</p></div>
+<div data-signal="fact"><p>The few-shot uppercase and repeat prompts were answered correctly on all 8 holdout items. A linear probe at the query position recovered the task on the holdout. Eligible cases: 0. The fractal holdout was not scored.</p></div>
+<div data-signal="interpretation"><p>A low weekday accuracy does not hide the input day. The current tools already recovered the screened facts. FractiSI did not get a visibility test that those tools had failed.</p></div>
 </section>
 <section data-brief="implications">
-<p>Public GPT-2 weights, readable attention, head ablation, and word comparison are established methods. This board adds a sealed paraphrase test with a lexical decoy. A new reading has to beat the match and the forecast already available.</p>
-<p>The same sealed paraphrase test still has to be run on another open model before the result can travel.</p>
+<p>Circular weekday features on other models, linear probes, logit lenses, and the few-shot probe result are established. This screen adds the gate: a fractal score waits until the current tools miss the fact on the same weights. On this model, the screened facts did not pass that gate.</p>
+<p>The earlier GPT-2 head-map board and the higher-behavior prediction board remain separate receipts. Predicting an answer is a different question from seeing a fact inside the model.</p>
 </section>
 <section data-brief="orientation">
-<p>The paper lists the recognition hits, the forecast scores, the role-swap maps, and the intervention drops. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer, not a single attention head.</p>
+<p>The paper lists the layer scores and the drop reasons. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer.</p>
 <p><a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
 </section>
-<p class="honesty">GPT-2 only. Sealed prompts. Role matching beat bag-of-words overlap. The rhyme causal forecast scored below the lexical decoy. The interview is background, not an endorsement or partnership.</p>
+<p class="honesty">Qwen3-4B weekday and few-shot residuals. The input-day probe holdout was 1.0. The few-shot query probe holdout was 1.0. Eligible cases: 0. The interview is background, not an endorsement or partnership.</p>
