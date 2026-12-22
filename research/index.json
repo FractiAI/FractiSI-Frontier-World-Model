@@ -109,20 +109,19 @@
       "id": "fractisi-xray-expedition",
       "slug": "fractisi-xray-expedition",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
-      "title": "Can FractiSI Reveal What Is Happening Inside AI Models That Existing Interpretability Tools Cannot See—and Can It Change Model Weights to Produce Predicted, Measurable Results?",
+      "title": "Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?",
       "date": "2026-12-21",
       "url": "https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/",
-      "summary": "A policy-mean forecast beat a flat mean on unseen countries. Hidden-feature tests, sealed predictions, and weight edits did not give FractiSI a further gain.",
+      "summary": "Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI did not predict that performed behavior better than a nearest-prompt reader.",
       "evidenceKind": "model-experiment",
-      "limits": "GPT-2 causal maps and reloaded weight edits, plus a bounded Qwen3-4B probe. Role matching is a pattern reader for these forms. Not a result about closed frontier models.",
+      "limits": "Qwen3-4B generated answers on short country tasks. The relation reader is a pattern reader for these prompt forms. Not a result about closed frontier models.",
       "primaryEvidence": {
-        "label": "GPT-2 · FSI-INSIDE-001 visibility and weight-intervention board",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/acc193edd0f871e1bb2ea0354b2446128d46d143/research/synthobs-fractisi-xray-expedition/data/fsi_inside_001_report.json",
+        "label": "Qwen3-4B · higher-behavior board",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/546038106650ec2f355c7ed20f5f52f8e80db105/research/synthobs-fractisi-xray-expedition/data/higher_behavior_report.json",
         "jsonPointers": [
-          "/experiments/e1_internal_structure",
-          "/experiments/e6_predictive_visibility",
-          "/experiments/e7_weight_intervention",
-          "/wins"
+          "/holdoutObedience",
+          "/predictionAccuracy",
+          "/fractisiMinusBestConventional"
         ]
       }
     },

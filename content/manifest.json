@@ -122,8 +122,8 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Can FractiSI Reveal What Is Happening Inside AI Models That Existing Interpretability Tools Cannot See—and Can It Change Model Weights to Produce Predicted, Measurable Results?",
-      "dek": "NO. A policy-mean forecast beat a flat mean on unseen countries. Hidden-feature tests, sealed predictions, and weight edits did not give FractiSI a further gain.",
+      "title": "Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?",
+      "dek": "NO. Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI did not predict that performed behavior better than a nearest-prompt reader.",
       "date": "2026-12-21",
       "label": "FractiSI X-Ray Expedition",
       "actions": [
@@ -142,7 +142,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/fractisi-xray-expedition/\">X-Ray Expedition</a> · <a href=\"https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k\">60 Minutes</a>",
       "answerHead": "Short answer: No.",
-      "answerBody": " A policy-mean forecast beat a flat mean on unseen countries. Hidden-feature tests, sealed predictions, and weight edits did not give FractiSI a further gain. This is GPT-2 plus a bounded Qwen3-4B probe, not a closed frontier system."
+      "answerBody": " Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI did not predict that performed behavior better than a nearest-prompt reader. This is one open model, not a closed frontier system."
     },
     {
       "slug": "lewm-fractisi-shared-world",
@@ -814,17 +814,17 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Can FractiSI Reveal What Is Happening Inside AI Models That Existing Interpretability Tools Cannot See—and Can It Change Model Weights to Produce Predicted, Measurable Results?",
+      "title": "Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?",
       "group": "Product papers",
       "evidenceKind": "model-experiment",
-      "limits": "GPT-2 causal maps and reloaded weight edits, plus a bounded Qwen3-4B probe. Role matching is a pattern reader for these forms. Not a result about closed frontier models.",
+      "limits": "Qwen3-4B generated answers on short country tasks. The relation reader is a pattern reader for these prompt forms. Not a result about closed frontier models.",
       "primaryEvidence": {
-        "label": "GPT-2 · FSI-INSIDE-001 visibility and weight-intervention board",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/acc193edd0f871e1bb2ea0354b2446128d46d143/research/synthobs-fractisi-xray-expedition/data/fsi_inside_001_report.json",
-        "jsonPointers": ["/experiments/e1_internal_structure", "/experiments/e6_predictive_visibility", "/experiments/e7_weight_intervention", "/wins"]
+        "label": "Qwen3-4B · higher-behavior board",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/546038106650ec2f355c7ed20f5f52f8e80db105/research/synthobs-fractisi-xray-expedition/data/higher_behavior_report.json",
+        "jsonPointers": ["/holdoutObedience", "/predictionAccuracy", "/fractisiMinusBestConventional"]
       },
-      "summary": "A policy-mean forecast beat a flat mean on unseen countries. Hidden-feature tests, sealed predictions, and weight edits did not give FractiSI a further gain.",
-      "dek": "NO. The policy-mean forecast beat the flat mean. The sealed predictions and the weight edits did not beat the conventional comparisons.",
+      "summary": "Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI did not predict that performed behavior better than a nearest-prompt reader.",
+      "dek": "NO. The model followed some instructions and refused others. FractiSI did not predict the performed behavior better than a nearest-prompt reader.",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
       "source": "md",
       "date": "2026-12-21"

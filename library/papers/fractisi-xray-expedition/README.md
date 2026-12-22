@@ -1,5 +1,5 @@
-# Paper: Can FractiSI reveal what is happening inside AI models?
+# Paper: Can FractiSI predict the higher behavior an open model actually performs?
 
-FSI-INSIDE-001 sealed GPT-2 forecasts, conventional comparisons, and reloaded weight edits, plus a bounded Qwen3-4B probe.
+Qwen3-4B generated answers on corrections, worksheet conflicts, language and currency switches, and rules.
 
 [Open the paper](index.html). Document ID: `WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13`.

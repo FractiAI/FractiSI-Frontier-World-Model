@@ -1,21 +1,21 @@
 <section data-brief="birds-eye">
-<p>Existing interpretability tools already inspect weights, activations, attention, and selected pathways. FSI-INSIDE-001 asks whether a rhyme reading adds internal visibility those tools miss, and whether a sealed prediction survives a real weight change. The GPT-2 board uses official weights. A bounded Qwen3-4B probe records answers and residual features.</p>
-<p>The public background is a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The measured question here is narrower: whether rhyme grouping forecasts or changes GPT-2 better than attention, probes, sparse autoencoders, and neighbor maps.</p>
+<p>A head map can show which GPT-2 pathway moved a city probability. It does not show whether the model followed a correction, kept a stored fact, or changed the kind of answer after a new instruction. This board asks Qwen3-4B to do those higher behaviors and then scores the answer it actually generated.</p>
+<p>The public background is a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The measured question here is whether FractiSI predicts the performed behavior better than reading the prompt.</p>
 </section>
 <section data-brief="synthesis">
-<p>Discovery used six countries. Holdout paraphrases reused those countries with new wording. Six other countries were unseen. One policy asks for the capital. The other asks which country a city is the capital of. Forecasts were sealed before holdout maps, ablations, and weight edits. Each weight edit was saved and reloaded before measurement.</p>
+<p>Discovery used Spain, France, Germany, and Italy. Holdout paraphrases reused those countries with new wording. Unseen countries were Portugal, Poland, Austria, and Norway. Forecasts of the held-out behavior were sealed before those generations ran. Three saved answers were generated again and matched the receipt.</p>
 </section>
 <section data-brief="insights">
-<div data-signal="experimental"><p>On unseen countries, the policy-mean causal map scored Spearman 0.790, and the flat mean scored 0.726. The interval ran from 0.035 to 0.096. On paraphrases, the rhyme forecast tied the bigram neighbor at 0.575. On GPT-2 held-out paraphrases, the probe, the best neuron, the small sparse autoencoder, and the rhyme direction each classified the policy at 1.000.</p></div>
-<div data-signal="fact"><p>The sealed rhyme prediction missed the holdout drop by 0.158 on average. The attention prediction missed it by 0.144. After reload, rhyme-selected heads dropped the unseen capital probability by 0.347, and attention-selected heads dropped it by 0.405. Every edit moved an unrelated prompt past the preservation limit. Qwen3-4B answered all 36 prompts correctly. Its probe scored 1.000, its best neuron 0.833, and its small sparse autoencoder 0.750.</p></div>
-<div data-signal="interpretation"><p>The policy-mean forecast beat the flat mean on unseen countries. The prompt form is readable from the wording. Hidden-feature tests, sealed predictions, and reloaded weight edits did not give the rhyme arm a further gain over the conventional comparison.</p></div>
+<div data-signal="experimental"><p>Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. Capital, language, currency, country, and explicit-correction prompts were performed on every holdout item. Worksheet prompts were performed on none of 12. The model kept the usual capital.</p></div>
+<div data-signal="fact"><p>FractiSI predicted the performed behavior on 0.742 of the holdout prompts. The residual probe scored 0.725. A nearest-prompt reader scored 0.758. The difference between FractiSI and that reader was -0.017, and the interval ran from -0.050 to 0.017.</p></div>
+<div data-signal="interpretation"><p>The model’s obedience depends on the wording. Predicting the behavior it actually performed did not give FractiSI a gain over the nearest-prompt reader.</p></div>
 </section>
 <section data-brief="implications">
-<p>Public weights, attention, ablation, probes, sparse autoencoders, and weight edits are established methods. This board adds a sealed test of whether rhyme grouping improves the forecast or the intervention. A new reading has to beat the tools already available.</p>
-<p>Full Qwen causal maps, Gemma 3, and full ROME or MEMIT edits still have to be run before the result can travel.</p>
+<p>Public weights, prompt reading, nearest-example matching, and residual probes are established methods. This board adds a sealed test of generated higher behavior. A new reading has to predict the answer the model gives, including when the model ignores the instruction.</p>
+<p>The earlier GPT-2 head-map board remains a separate mechanical receipt.</p>
 </section>
 <section data-brief="orientation">
-<p>The paper lists the seven receipts. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer, not a single attention head.</p>
+<p>The paper lists the family counts. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer.</p>
 <p><a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
 </section>
-<p class="honesty">GPT-2 board and bounded Qwen3-4B probe. The policy-mean forecast beat the flat mean. The sealed predictions and the weight edits did not beat the conventional comparisons. The interview is background, not an endorsement or partnership.</p>
+<p class="honesty">Qwen3-4B generated answers on short country tasks. Holdout obedience was 98 of 120. FractiSI scored 0.742, and the nearest-prompt reader scored 0.758. The interview is background, not an endorsement or partnership.</p>

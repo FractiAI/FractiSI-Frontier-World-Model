@@ -1,5 +1,5 @@
-# Executive brief: Can FractiSI reveal what is happening inside AI models?
+# Executive brief: Can FractiSI predict the higher behavior an open model actually performs?
 
-FSI-INSIDE-001 sealed GPT-2 forecasts, conventional comparisons, and reloaded weight edits, plus a bounded Qwen3-4B probe.
+Qwen3-4B generated answers on corrections, worksheet conflicts, language and currency switches, and rules.
 
 [Open the executive brief](index.html). [Read the supporting paper](../../library/papers/fractisi-xray-expedition/index.html).
