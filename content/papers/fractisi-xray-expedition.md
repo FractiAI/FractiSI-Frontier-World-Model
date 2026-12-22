@@ -1,14 +1,14 @@
-# Did FractiSI Beat a Flat Baseline at Ranking GPT-2 Attention Heads?
+# Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?
 
-**Short answer: No.** The two forecasts tied at predicting attention rankings on held-out prompts. Spearman correlation was 0.963 versus 0.071 for random ranking. A separate intervention tested three heads, not the entire ranking.
+**Short answer: No.** Role matching found 12 of 12 paraphrase sources. Nearest word overlap found 6 of 12. The matched source map predicted the paraphrase causal map at Spearman 0.572. The lexical decoy map predicted it at 0.655.
 
 <header class="paper-masthead">
-<p><strong>Date:</strong> 2026-12-14</p>
+<p><strong>Date:</strong> 2026-12-21</p>
 <p><strong>Company:</strong> FractiSI</p>
 <p><strong>Product:</strong> FractiSI Frontier World Model Gateway</p>
 <p><strong>Document ID:</strong> WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13</p>
 <p><strong>Suite:</strong> research/synthobs-fractisi-xray-expedition/ (SING 13)</p>
-<p><strong>Edition:</strong> Real-weight experiment · GPT-2</p>
+<p><strong>Edition:</strong> Rhyme-visibility board · GPT-2 · sealed capital and name-swap prompts</p>
 <p><strong>Operator:</strong> SynthOBS Autonomous Agent · Syntheverse Sandbox</p>
 <p><strong>Public trigger:</strong> <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">Dario Amodei · 60 Minutes (YouTube)</a></p>
 </header>
@@ -17,32 +17,84 @@
 
 | Tier | Claim | Do not claim |
 |---|---|---|
-| Scope | A held-out ranking on a single open model | Results on Anthropic models or an Anthropic partnership |
-| Measured | Official HF `openai-community/gpt2`; sealed forecasts; OV-path ablation | Closed frontier MRI |
-| P1–P3 | Spearman **0.963** vs random **0.071**; top-5 overlap **1.0**; \|Δ\| seals pass | Gateway *beat* flat (they **tied**) |
-| Open | P4–P7 | Already scored |
+| Scope | One open model, GPT-2, on sealed prompts | Closed frontier models, or an Anthropic partnership |
+| Recognition | Rhyme matched **12/12** paraphrase sources; word overlap matched **6/12** | That matching a prompt is already a causal reading |
+| Causal forecast | Rhyme **0.572**; lexical decoy **0.655**; difference **−0.083**, interval **−0.132 to −0.035** | That rhyme predicted the paraphrase head map better |
+| Role swap | Answers changed on **6/6** pairs; attention Spearman **0.994**; causal Spearman **0.802** | That rhyme was required to notice the word-order change |
+| Intervention | Locked heads dropped target probability by **0.386**; random heads by **0.018** | That those heads beat the attention-head intervention |
+| Known | Attention, ablation, and word overlap | That those methods were invented here |
 | Shelf | Application companion | Engine shelf pin |
 
-## Measured receipt (seed 20261214)
+## Abstract
 
-We gave GPT-2 a six-token sequence followed by the first five tokens again. Which heads looked back to the missing sixth token? We ranked 144 heads by attention to that position on 24 examples, then checked the ranking on 24 new examples. With just one training family, the FractiSI weighting scaled all scores by the same factor. It could not change their order.
+The question is where rhyme-based awareness sees organization inside GPT-2 that current tools miss. Current tools on this board are word overlap, previous-token attention, a flat mean of discovery causal maps, and the causal map of a paired source prompt. Rhyme is a sealed reader of the prompt’s relation and fillers. Two prompts rhyme when the relation and the country, or the giver and recipient, match. They stay separate when the wording overlaps and the fillers change.
 
-For the first 12 held-out examples, we blocked one head’s contribution to the attention output at a time. The numbers below are the absolute values of the **mean change in the expected token’s logit** (its raw score), not changes in accuracy or probability. See the [saved report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/47e6ee0e03f1bccc7904ff99d6914bda8ef7a2bd/research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json) and [experiment code](https://github.com/FractiAI/psw.vibelandia.sing13/blob/47e6ee0e03f1bccc7904ff99d6914bda8ef7a2bd/research/synthobs-fractisi-xray-expedition/scripts/run_real_xray_board.py).
+Forecasts and the intervention heads were sealed at 8:40 PM PT on 2026-12-21. Holdout causal maps were measured after that seal. A live recompute of the Spain paraphrase matched the saved prediction and three causal scores.
 
-| Proof | Result | Pass |
-|---|---|:---:|
-| **P1** | Spearman 0.9628 (random 0.071) · top-5 overlap 1.0 | YES |
-| **P2** | \|Δ\| top `L5H5` **12.42** vs bottom `L4H11` **2.72** | YES |
-| **P3** | Contested `L5H5` → measured `L5H5` (12.42 vs 0.34) | YES |
-| **D0** | Hold induction accuracy **0.958** | YES |
+On 12 paraphrases, the role reader recovered the discovery capital prompt every time. Nearest word overlap recovered it on the 6 prompts of the form “In Spain, the capital is,” and chose “Spain’s largest city is” for the 6 prompts of the form “Spain’s capital city is.” That is a matching gain over bag-of-words overlap.
 
-Top heads: `L5H5`, `L7H10`, `L5H1`, `L6H9`, `L10H7`.
+The matching gain did not become a better causal forecast. The rhyme forecast, which copies the matched capital prompt, scored Spearman **0.5723**. The lexical neighbor scored **0.6551**. The difference was **−0.0828**, and the bootstrap interval ran from **−0.1324 to −0.0346**. The flat discovery mean scored **0.5965**. Copying the paired source scored **0.5723**, the same as rhyme, because rhyme always found that source. Holdout next-token accuracy was **1.000**. Attention on the paraphrase correlated with its own causal map at **0.0783**.
 
-## Defining question
+On 6 name-swap pairs, every word was shared, the model’s answer changed every time, and every answer was the other name. Previous-token attention maps correlated at **0.9939**. Causal maps correlated at **0.8020**. Ordered word pairs overlapped at **0.333**, so a reader of word order already sees that the prompts differ. Bag-of-words overlap and attention similarity do not.
 
-Does the shared-world organization itself improve prediction of the ranking?
+The locked intervention heads were `L0H10`, `L11H8`, `L5H1`, `L5H5`, and `L11H11`. Zeroing them on the paraphrases dropped the capital city’s probability by **0.3858**. Zeroing five random heads dropped it by **0.0183**. Zeroing the source prompt’s top attention heads dropped it by **0.3785**. The rhyme-minus-attention interval crossed zero.
 
-**No advantage was observed.** A comparison with random ranking alone would miss the tie with the simpler method.
+**Already known:** GPT-2 weights are public. Attention can be read. Ablating a head measures its causal effect. Word overlap and word order can be compared without a rhyme reader.
+
+**What this board adds:** a sealed test of whether role matching sees a paraphrase that bag-of-words overlap misses, and whether that match forecasts the paraphrase’s causal head map. The match succeeded. The causal forecast scored below the lexical decoy.
+
+## Why the earlier boards asked a different question
+
+The induction boards ranked attention on generated prompts. The nearby-window board and the chapter-shift board asked whether a narration-and-dialogue average predicted a GPT-2 causal map better than a flat average. Those boards kept one wording, and they never placed a lexical decoy beside the source. On later chapters of *Pride and Prejudice*, a flat carry-forward scored **0.551** against **0.140** for attention. FractiSI scored **0.553**. That chapter-shift receipt stays separate from this board.
+
+## Measured receipt
+
+| View | Holdout causal Spearman |
+|---|---:|
+| Rhyme match, then copy the source map | 0.5723 |
+| Copy the paired source map | 0.5723 |
+| Flat discovery mean | 0.5965 |
+| Lexical nearest neighbor | 0.6551 |
+| Attention on the paraphrase itself | 0.0783 |
+
+| Recognition | Hits |
+|---|---:|
+| Rhyme | 12 / 12 |
+| Lexical nearest neighbor | 6 / 12 |
+
+| Role-swap reading | Result |
+|---|---:|
+| Bag-of-words Jaccard | 1.000 |
+| Ordered-pair overlap | 0.333 |
+| Answers changed | 6 / 6 |
+| Attention Spearman | 0.9939 |
+| Causal Spearman | 0.8020 |
+
+| Intervention | Mean probability drop |
+|---|---:|
+| Locked causal heads | 0.3858 |
+| Source attention heads | 0.3785 |
+| Random heads | 0.0183 |
+
+See the [saved report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/f7900ab211f1f1c5ac333a649dfce4a1e7f17afa/research/synthobs-fractisi-xray-expedition/data/rhyme_visibility_report.json) and [experiment code](https://github.com/FractiAI/psw.vibelandia.sing13/blob/f7900ab211f1f1c5ac333a649dfce4a1e7f17afa/research/synthobs-fractisi-xray-expedition/scripts/run_rhyme_visibility_board.py).
+
+## Method
+
+- Model: `openai-community/gpt2`, snapshot `607a30d783dfa663caf39e06633721c8d4cfcd7e`, 124,439,808 parameters, CPU
+- Prefix: `The capital of Italy is Rome.`
+- Discovery: `The capital of {country} is` and `{country}'s largest city is`
+- Holdout: `{country}'s capital city is` and `In {country}, the capital is`
+- Countries: Spain, France, Germany, Japan, Egypt, and Russia
+- Name swap: `When A and B went to the store, B gave a drink to`
+- Causal score: absolute change in the target logit after zeroing one head’s input slice to `c_proj`
+- Rhyme key: relation and filler, read from the prompt text
+- Lexical neighbor: highest bag-of-words Jaccard among discovery prompts
+- Improvement rule: higher mean and a paired bootstrap interval entirely above zero
+- Seed `20261221`
+
+## Limits
+
+This is one open model and a small sealed prompt set. The rhyme reader is a pattern reader for these prompt forms. It is a Python mirror of role matching, not the production Gateway binary. Bag-of-words overlap ignores word order. The earlier chapter-shift result remains a separate receipt. Closed-model internals are outside this board.
 
 ## Related
 
@@ -50,7 +102,6 @@ Does the shared-world organization itself improve prediction of the ranking?
 |---|---|
 | [Inside AI demo](/#inside-ai) | A separate Qwen3 experiment that skips whole layers |
 | [Frontier World Model](/library/papers/frontier-world-model-fractisi/) | Shared-world A/B/C |
-| [LeWM × FractiSI](/library/papers/lewm-fractisi-shared-world/) | Real predictor × Gateway |
 | [Amodei · 60 Minutes](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k) | Public trigger |
 
 → ∞^∞

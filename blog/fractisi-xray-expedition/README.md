@@ -1,5 +1,5 @@
-# Executive brief: GPT-2 attention-head ranking
+# Executive brief: Does rhyme awareness see inside GPT-2 where current tools miss?
 
-A held-out ranking comparison against a flat baseline and random ordering.
+A sealed comparison of role matching, word overlap, and causal forecasts on paraphrased GPT-2 prompts.
 
 [Open the executive brief](index.html). [Read the supporting paper](../../library/papers/fractisi-xray-expedition/index.html).
