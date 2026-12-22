@@ -106,6 +106,27 @@
       "limits": "Checks on published constants and spectra do not establish a universal scaling law."
     },
     {
+      "id": "fractisi-visibility-suite",
+      "slug": "fractisi-visibility-suite",
+      "docId": "WP-SYNTHOBS-FRACTISI-VISIBILITY-SUITE-2026-12-22",
+      "title": "Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?",
+      "date": "2026-12-22",
+      "url": "https://fractisi.vercel.app/library/papers/fractisi-visibility-suite/",
+      "summary": "On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored.",
+      "evidenceKind": "model-experiment",
+      "limits": "Qwen3-4B visibility suite on one open model. The screen drops a case when the model cannot do the task or when a readout already recovers the fact. Not a result about closed frontier models.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · visibility suite",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/d570c80973c5d4e7f170eba9020889677ed43169/research/synthobs-fractisi-visibility-suite/data/visibility_suite_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/eligibleCases",
+          "/positiveControl/inputDayProbeHoldout",
+          "/fewShot/queryProbeHoldout"
+        ]
+      }
+    },
+    {
       "id": "fractisi-xray-expedition",
       "slug": "fractisi-xray-expedition",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",

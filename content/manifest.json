@@ -121,6 +121,30 @@
       "answerBody": " The study uses published values to check relationships across scales, including the roughly 0.782 MeV released in free neutron beta decay. These are calculations, not new measurements."
     },
     {
+      "slug": "fractisi-visibility-suite",
+      "title": "Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?",
+      "dek": "NO. On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored.",
+      "date": "2026-12-22",
+      "label": "FractiSI Visibility Suite",
+      "actions": [
+        {
+          "href": "/library/papers/fractisi-visibility-suite/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k",
+          "text": "60 Minutes · Amodei"
+        },
+        {
+          "href": "/blog/fractisi-xray-expedition/",
+          "text": "Earlier screen"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fractisi-visibility-suite/\">Visibility Suite</a> · <a href=\"https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k\">60 Minutes</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored. This is one open model, not a closed frontier system."
+    },
+    {
       "slug": "fractisi-xray-expedition",
       "title": "Can FractiSI See Inside an Open Model Where Current Tools Miss the Fact?",
       "dek": "NO. On Qwen3-4B, a linear probe already recovered the weekday and the few-shot task. No screened case remained for a fractal visibility score.",
@@ -811,6 +835,23 @@
       "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
       "source": "md",
       "date": "2026-12-14"
+    },
+    {
+      "slug": "fractisi-visibility-suite",
+      "title": "Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?",
+      "group": "Product papers",
+      "evidenceKind": "model-experiment",
+      "limits": "Qwen3-4B visibility suite on one open model. The screen drops a case when the model cannot do the task or when a readout already recovers the fact. Not a result about closed frontier models.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · visibility suite",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/d570c80973c5d4e7f170eba9020889677ed43169/research/synthobs-fractisi-visibility-suite/data/visibility_suite_report.json",
+        "jsonPointers": ["/shortAnswer", "/eligibleCases", "/positiveControl/inputDayProbeHoldout", "/fewShot/queryProbeHoldout"]
+      },
+      "summary": "On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored.",
+      "dek": "NO. The capability gate and the readout screen left no eligible case. The fractal intervention was not scored.",
+      "docId": "WP-SYNTHOBS-FRACTISI-VISIBILITY-SUITE-2026-12-22",
+      "source": "md",
+      "date": "2026-12-22"
     },
     {
       "slug": "fractisi-xray-expedition",
