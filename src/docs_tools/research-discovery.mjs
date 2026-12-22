@@ -115,7 +115,7 @@ export function discoveryFiles(site, index, blog) {
 ## Start here
 
 - [Inside AI demo](${links.demo}): [Qwen3-0.6B-Base traces](${links.traces}) from three prompts. Compare the unmodified next token with single-layer skips and logit-lens projections. Recorded measurements, not live inference or private reasoning.
-- [Qwen3-4B behavior study](${site}/library/papers/fractisi-xray-expedition/): The model followed the asked behavior on 98 of 120 held-out prompts. FractiSI did not predict that performed behavior better than a nearest-prompt reader.
+- [Qwen3-4B current-tool screen](${site}/library/papers/fractisi-xray-expedition/): A linear probe already recovered the weekday and the few-shot task. No screened case remained for a fractal visibility score.
 - [Agent guide](${links.agents})
 - [Research index (JSON)](${indexUrl}): Paper IDs, canonical URLs, evidence kinds, limits and primary data where available.
 - [Research overview](${links.research})

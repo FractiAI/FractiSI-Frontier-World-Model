@@ -1,5 +1,5 @@
-# Can FractiSI predict the higher behavior an open model actually performs?
+# Can FractiSI see inside an open model where current tools miss the fact?
 
 Edit the [source](../../content/blog/fractisi-xray-expedition.html) and [manifest](../../content/manifest.json), then run `npm run build:site` from the repository root. The build replaces `index.html`.
 
-Report the generated-behavior board. If FractiSI does not beat the conventional prediction, say so.
+Report the current-tool screen. If a current tool already recovers the fact, say so.

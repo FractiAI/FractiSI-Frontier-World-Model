@@ -37,7 +37,7 @@ test('both views map each layer to its measured readout for all country choices'
   assert.equal(percent(1e-7), '<0.05%');
 });
 
-test('research agents can find the demo and distinguish it from the GPT-2 paper', () => {
+test('research agents can find the demo and distinguish it from the Qwen3-4B screen', () => {
   const { links, papers } = JSON.parse(read('research/index.json'));
   assert.equal(links.demo, 'https://fractisi.vercel.app/#inside-ai');
   assert.equal(links.traces, 'https://fractisi.vercel.app/research/inside-ai.json');
@@ -45,7 +45,7 @@ test('research agents can find the demo and distinguish it from the GPT-2 paper'
   assert.ok(guide.includes(links.demo) && guide.includes(links.traces));
   const xray = papers.find((p) => p.slug === 'fractisi-xray-expedition');
   assert.match(xray.primaryEvidence.url, /\/[0-9a-f]{40}\/research\/synthobs-fractisi-xray-expedition\//);
-  assert.match(xray.summary, /98 of 120 held-out prompts/);
-  assert.match(xray.limits, /Qwen3-4B generated answers/);
+  assert.match(xray.summary, /linear probe already recovered the weekday/);
+  assert.match(xray.limits, /Qwen3-4B weekday and few-shot residuals/);
   assert.ok(guide.includes(xray.primaryEvidence.url));
 });

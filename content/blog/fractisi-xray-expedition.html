@@ -1,21 +1,21 @@
 <section data-brief="birds-eye">
-<p>A head map can show which GPT-2 pathway moved a city probability. It does not show whether the model followed a correction, kept a stored fact, or changed the kind of answer after a new instruction. This board asks Qwen3-4B to do those higher behaviors and then scores the answer it actually generated.</p>
-<p>The public background is a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The measured question here is whether FractiSI predicts the performed behavior better than reading the prompt.</p>
+<p>A visibility test is useful only when the current tools miss a known fact. On Qwen3-4B, the weekday and the few-shot task were already readable by a linear probe or the logit lens. No screened case remained for a fractal score.</p>
+<p>The public background is a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The measured question here is whether FractiSI can see inside this open model where the current tools miss the fact.</p>
 </section>
 <section data-brief="synthesis">
-<p>Discovery used Spain, France, Germany, and Italy. Holdout paraphrases reused those countries with new wording. Unseen countries were Portugal, Poland, Austria, and Norway. Forecasts of the held-out behavior were sealed before those generations ran. Three saved answers were generated again and matched the receipt.</p>
+<p>The screen used the public Qwen3-4B weights, one thread, thinking off, and greedy generation. The current tools were the logit lens, attention, a one-dimensional linear probe, and a single-site causal patch or layer skip. A circular probe was scored beside them. The receipt was sealed at 8:33 AM PT on 2026-12-22, before the public write-up.</p>
 </section>
 <section data-brief="insights">
-<div data-signal="experimental"><p>Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. Capital, language, currency, country, and explicit-correction prompts were performed on every holdout item. Worksheet prompts were performed on none of 12. The model kept the usual capital.</p></div>
-<div data-signal="fact"><p>FractiSI predicted the performed behavior on 0.742 of the holdout prompts. The residual probe scored 0.725. A nearest-prompt reader scored 0.758. The difference between FractiSI and that reader was -0.017, and the interval ran from -0.050 to 0.017.</p></div>
-<div data-signal="interpretation"><p>The model’s obedience depends on the wording. Predicting the behavior it actually performed did not give FractiSI a gain over the nearest-prompt reader.</p></div>
+<div data-signal="experimental"><p>The weekday prompt answered 23 of 49 items correctly. Holdout durations of five, six, and seven days answered 5 of 21. A linear probe recovered the input day on all 21 holdout prompts. The final lens named the day the model then wrote on all 21 holdout prompts.</p></div>
+<div data-signal="fact"><p>The few-shot uppercase and repeat prompts were answered correctly on all 8 holdout items. A linear probe at the query position recovered the task on the holdout. Eligible cases: 0. The fractal holdout was not scored.</p></div>
+<div data-signal="interpretation"><p>A low weekday accuracy does not hide the input day. The current tools already recovered the screened facts. FractiSI did not get a visibility test that those tools had failed.</p></div>
 </section>
 <section data-brief="implications">
-<p>Public weights, prompt reading, nearest-example matching, and residual probes are established methods. This board adds a sealed test of generated higher behavior. A new reading has to predict the answer the model gives, including when the model ignores the instruction.</p>
-<p>The earlier GPT-2 head-map board remains a separate mechanical receipt.</p>
+<p>Circular weekday features on other models, linear probes, logit lenses, and the few-shot probe result are established. This screen adds the gate: a fractal score waits until the current tools miss the fact on the same weights. On this model, the screened facts did not pass that gate.</p>
+<p>The earlier GPT-2 head-map board and the higher-behavior prediction board remain separate receipts. Predicting an answer is a different question from seeing a fact inside the model.</p>
 </section>
 <section data-brief="orientation">
-<p>The paper lists the family counts. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer.</p>
+<p>The paper lists the layer scores and the drop reasons. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer.</p>
 <p><a href="/library/papers/fractisi-xray-expedition/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/frontier-world-model/">Frontier World Model</a></p>
 </section>
-<p class="honesty">Qwen3-4B generated answers on short country tasks. Holdout obedience was 98 of 120. FractiSI scored 0.742, and the nearest-prompt reader scored 0.758. The interview is background, not an endorsement or partnership.</p>
+<p class="honesty">Qwen3-4B weekday and few-shot residuals. The input-day probe holdout was 1.0. The few-shot query probe holdout was 1.0. Eligible cases: 0. The interview is background, not an endorsement or partnership.</p>

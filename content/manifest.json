@@ -122,9 +122,9 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?",
-      "dek": "NO. Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI did not predict that performed behavior better than a nearest-prompt reader.",
-      "date": "2026-12-21",
+      "title": "Can FractiSI See Inside an Open Model Where Current Tools Miss the Fact?",
+      "dek": "NO. On Qwen3-4B, a linear probe already recovered the weekday and the few-shot task. No screened case remained for a fractal visibility score.",
+      "date": "2026-12-22",
       "label": "FractiSI X-Ray Expedition",
       "actions": [
         {
@@ -142,7 +142,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/fractisi-xray-expedition/\">X-Ray Expedition</a> · <a href=\"https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k\">60 Minutes</a>",
       "answerHead": "Short answer: No.",
-      "answerBody": " Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI did not predict that performed behavior better than a nearest-prompt reader. This is one open model, not a closed frontier system."
+      "answerBody": " On Qwen3-4B, a linear probe already recovered the weekday and the few-shot task. No screened case remained for a fractal visibility score. This is one open model, not a closed frontier system."
     },
     {
       "slug": "lewm-fractisi-shared-world",
@@ -814,20 +814,20 @@
     },
     {
       "slug": "fractisi-xray-expedition",
-      "title": "Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?",
+      "title": "Can FractiSI See Inside an Open Model Where Current Tools Miss the Fact?",
       "group": "Product papers",
       "evidenceKind": "model-experiment",
-      "limits": "Qwen3-4B generated answers on short country tasks. The relation reader is a pattern reader for these prompt forms. Not a result about closed frontier models.",
+      "limits": "Qwen3-4B weekday and few-shot residuals on one open model. The screen drops a case when a current tool already recovers the fact. Not a result about closed frontier models.",
       "primaryEvidence": {
-        "label": "Qwen3-4B · higher-behavior board",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/546038106650ec2f355c7ed20f5f52f8e80db105/research/synthobs-fractisi-xray-expedition/data/higher_behavior_report.json",
-        "jsonPointers": ["/holdoutObedience", "/predictionAccuracy", "/fractisiMinusBestConventional"]
+        "label": "Qwen3-4B · current-tool screen",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/44f4177a86c93d100c948b85c9513bf340220b8a/research/synthobs-fractisi-xray-expedition/data/fractal_visibility_report.json",
+        "jsonPointers": ["/shortAnswer", "/eligibleCases", "/weekday/inputDayProbeHoldout", "/icl/bestQueryProbeHoldout"]
       },
-      "summary": "Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI did not predict that performed behavior better than a nearest-prompt reader.",
-      "dek": "NO. The model followed some instructions and refused others. FractiSI did not predict the performed behavior better than a nearest-prompt reader.",
+      "summary": "On Qwen3-4B, a linear probe already recovered the weekday and the few-shot task. No screened case remained for a fractal visibility score.",
+      "dek": "NO. The current tools already recovered the screened facts. The fractal holdout was not scored.",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
       "source": "md",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
       "slug": "lewm-fractisi-shared-world",

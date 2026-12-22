@@ -15,7 +15,7 @@ The highest-ranked next token changes from ` Rome` to ` Milan`. Both probabiliti
 
 To rerun, use a separate checkout and the optional Python lab environment. `uv run --group llm python src/tiny_footprint_labs/inside_ai.py` downloads the pinned model (about 1.2 GB), runs on CPU and **replaces** `research/inside-ai.json`. No sampling, chat template, fine-tuning or remote inference. The [producer](./src/tiny_footprint_labs/inside_ai.py) records software versions and token IDs. Compare token IDs and probabilities with tolerances, not file hashes, across library versions and hardware. `uv run --group llm pytest tests/tiny_footprint_labs/test_inside_ai.py` checks the receipt and the intervention on a tiny local model.
 
-The [Qwen3-4B behavior study](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/) is separate. Compare `predictionAccuracy` and `holdoutObedience` in its [pinned report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/546038106650ec2f355c7ed20f5f52f8e80db105/research/synthobs-fractisi-xray-expedition/data/higher_behavior_report.json). Neither example measures a closed model.
+The [Qwen3-4B current-tool screen](https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/) is separate. Compare `shortAnswer`, `eligibleCases`, and `weekday.inputDayProbeHoldout` in its [pinned report](https://github.com/FractiAI/psw.vibelandia.sing13/blob/44f4177a86c93d100c948b85c9513bf340220b8a/research/synthobs-fractisi-xray-expedition/data/fractal_visibility_report.json). Neither example measures a closed model.
 
 ## Shared-state studies
 
