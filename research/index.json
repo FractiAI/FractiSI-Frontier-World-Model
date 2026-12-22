@@ -109,20 +109,20 @@
       "id": "fractisi-xray-expedition",
       "slug": "fractisi-xray-expedition",
       "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
-      "title": "Can We See GPT-2 Head Effects Beyond Today's Attention View?",
+      "title": "Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?",
       "date": "2026-12-21",
       "url": "https://fractisi.vercel.app/library/papers/fractisi-xray-expedition/",
-      "summary": "On later Pride and Prejudice chapters, a causal map from earlier chapters scored 0.551 against 0.140 for attention. FractiSI scored 0.553 and did not beat that carry-forward.",
+      "summary": "Role matching found 12 of 12 paraphrase sources, against 6 for word overlap. The matched causal map scored 0.572, and the lexical decoy scored 0.655.",
       "evidenceKind": "model-experiment",
-      "limits": "Chapter-shift causal maps on 32 later windows of Pride and Prejudice, after forecasts were sealed from 32 opening windows. Not a result about closed frontier models.",
+      "limits": "Sealed GPT-2 capital paraphrases and name-swap prompts. Role matching is a pattern reader for these forms. Not a result about closed frontier models.",
       "primaryEvidence": {
-        "label": "GPT-2 · visibility beyond attention on later book chapters",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/00aeb2e25110bb47e170c42fde40e96218b091d6/research/synthobs-fractisi-xray-expedition/data/visibility_report.json",
+        "label": "GPT-2 · rhyme matching and causal transfer on paraphrased prompts",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/f7900ab211f1f1c5ac333a649dfce4a1e7f17afa/research/synthobs-fractisi-xray-expedition/data/rhyme_visibility_report.json",
         "jsonPointers": [
-          "/today",
-          "/forecast",
-          "/reconstruction",
-          "/where"
+          "/recognition",
+          "/transfer",
+          "/differentiation",
+          "/intervention"
         ]
       }
     },
