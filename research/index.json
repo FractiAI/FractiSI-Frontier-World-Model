@@ -21,6 +21,17 @@
   },
   "papers": [
     {
+      "id": "fsi-inside-ai-001",
+      "slug": "fsi-inside-ai-001",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-001-2026-12-22",
+      "title": "Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?",
+      "date": "2026-12-22",
+      "url": "https://fractisi.vercel.app/library/papers/fsi-inside-ai-001/",
+      "summary": "The first GPT-2 ranking scored 0.9628 and tied the flat forecast. Later boards did not beat the comparison. The new expedition is filed as a hypothesis.",
+      "evidenceKind": "model-experiment",
+      "limits": "Saved GPT-2 receipts reread, not rerun. Fractal X-Ray and Experiments 1 through 8 are not run. Not a result about closed frontier models."
+    },
+    {
       "id": "frontier-world-model-fractisi",
       "slug": "frontier-world-model-fractisi",
       "docId": "WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10",

@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "fsi-inside-ai-001",
+      "title": "Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?",
+      "dek": "NO. The first GPT-2 ranking scored 0.9628 and tied the flat forecast. Later boards did not beat the comparison.",
+      "date": "2026-12-22",
+      "label": "FSI-INSIDE-AI-001",
+      "actions": [
+        {
+          "href": "/library/papers/fsi-inside-ai-001/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/library/papers/fractisi-xray-expedition/",
+          "text": "Earlier GPT-2 rhyme board"
+        },
+        {
+          "href": "/#inside-ai",
+          "text": "Qwen3 demo"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fsi-inside-ai-001/\">FSI-INSIDE-AI-001</a> · <a href=\"/library/papers/fractisi-xray-expedition/\">GPT-2 rhyme board</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " On the GPT-2 boards already measured, FractiSI did not beat the matched baseline. The new expedition is filed as a hypothesis."
+    },
+    {
       "slug": "fractisi-lean-rhyming",
       "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
       "dek": "YES. Lean checked specific rules for combining patterns. The full Gateway remains unproven.",
@@ -730,6 +754,18 @@
     }
   ],
   "papers": [
+    {
+      "slug": "fsi-inside-ai-001",
+      "title": "Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?",
+      "group": "Lead · Frontier World Model",
+      "summary": "The first GPT-2 ranking scored 0.9628 and tied the flat forecast. Later boards did not beat the comparison. The new expedition is filed as a hypothesis.",
+      "evidenceKind": "model-experiment",
+      "limits": "Saved GPT-2 receipts reread, not rerun. Fractal X-Ray and Experiments 1 through 8 are not run. Not a result about closed frontier models.",
+      "dek": "NO. FractiSI did not beat the matched baseline on the GPT-2 boards already measured.",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-001-2026-12-22",
+      "source": "md",
+      "date": "2026-12-22"
+    },
     {
       "slug": "frontier-world-model-fractisi",
       "title": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
