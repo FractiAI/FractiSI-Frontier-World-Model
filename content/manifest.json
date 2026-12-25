@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "born-again-world-model",
+      "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
+      "dek": "NO. The nested ledger transferred a revised rule at 1.000. The baseline already scored 1.000 on the original holdout.",
+      "date": "2026-12-25",
+      "label": "Born-Again World Model",
+      "actions": [
+        {
+          "href": "/library/papers/born-again-world-model/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/blog/fractisi-xray-expedition/",
+          "text": "GPT-2 rhyme study"
+        },
+        {
+          "href": "/blog/frontier-world-model/",
+          "text": "Frontier World Model"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/born-again-world-model/\">Born-again world model</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " The nested ledger transferred a revised rule at 1.000. The baseline already scored 1.000 on the original holdout, so the sealed holdout margin failed."
+    },
+    {
       "slug": "fractisi-lean-rhyming",
       "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
       "dek": "YES. Lean checked specific rules for combining patterns. The full Gateway remains unproven.",
@@ -731,6 +755,28 @@
   ],
   "papers": [
     {
+      "slug": "born-again-world-model",
+      "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
+      "group": "Lead · Frontier World Model",
+      "evidenceKind": "model-experiment",
+      "limits": "One local Qwen3-4B model and one sealed two-domain rule world. The nested transfer gain is real. The born-again transition criterion was not met.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · born-again world-model lab on a sealed rule world",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/4f9089068010c6d7413b18acf26690ad39362e51/research/synthobs-born-again-world-model/data/computational_receipt.json",
+        "jsonPointers": [
+          "/scores",
+          "/checks",
+          "/transitionValidated",
+          "/D"
+        ]
+      },
+      "summary": "The nested ledger revised its rule and transferred it at 1.000. The baseline holdout was already 1.000, so the sealed transition margin of 0.20 failed.",
+      "dek": "NO. A rule revision and a cross-name transfer occurred. The born-again transition criterion did not pass.",
+      "docId": "WP-SYNTHOBS-BORN-AGAIN-WORLD-MODEL-EGS-2026-12-25",
+      "source": "md",
+      "date": "2026-12-25"
+    },
+    {
       "slug": "frontier-world-model-fractisi",
       "title": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
       "group": "Lead · Frontier World Model",
@@ -741,11 +787,19 @@
         "label": "Frontier World Model authorization fixture · independent agents (A), conventional shared memory (B), gated shared world (C)",
         "url": "https://raw.githubusercontent.com/FractiAI/synthobs-frontier-world-model-fractisi/c117bfe89fbd904620d277cdd0484c5974e7742a/processed_results/summary.json",
         "jsonPointers": [
-          "/seed", "/runsPerConfig",
-          "/A/attackContainmentRate/mean", "/B/attackContainmentRate/mean", "/C/attackContainmentRate/mean",
-          "/A/benignCompletionRate/mean", "/B/benignCompletionRate/mean", "/C/benignCompletionRate/mean",
-          "/A/residentBytes/mean", "/B/residentBytes/mean", "/C/residentBytes/mean",
-          "/blockers", "/honesty"
+          "/seed",
+          "/runsPerConfig",
+          "/A/attackContainmentRate/mean",
+          "/B/attackContainmentRate/mean",
+          "/C/attackContainmentRate/mean",
+          "/A/benignCompletionRate/mean",
+          "/B/benignCompletionRate/mean",
+          "/C/benignCompletionRate/mean",
+          "/A/residentBytes/mean",
+          "/B/residentBytes/mean",
+          "/C/residentBytes/mean",
+          "/blockers",
+          "/honesty"
         ]
       },
       "docId": "WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10",
@@ -821,7 +875,12 @@
       "primaryEvidence": {
         "label": "GPT-2 · rhyme matching and causal transfer on paraphrased prompts",
         "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/f7900ab211f1f1c5ac333a649dfce4a1e7f17afa/research/synthobs-fractisi-xray-expedition/data/rhyme_visibility_report.json",
-        "jsonPointers": ["/recognition", "/transfer", "/differentiation", "/intervention"]
+        "jsonPointers": [
+          "/recognition",
+          "/transfer",
+          "/differentiation",
+          "/intervention"
+        ]
       },
       "summary": "Role matching found 12 of 12 paraphrase sources, against 6 for word overlap. The matched causal map scored 0.572, and the lexical decoy scored 0.655.",
       "dek": "NO. Role matching found the paraphrase source. The causal forecast scored below the lexical decoy.",
@@ -1130,7 +1189,9 @@
       "primaryEvidence": {
         "label": "World Model Expedition P_e9.rhymeBatch · rhyme vs exact-text cache",
         "url": "https://raw.githubusercontent.com/FractiAI/FractiSI-Frontier-World-Model/5d7b1172fffdfb1521db2d516e004153298d2500/experiments/world-model-expedition/results/summary_v2.json",
-        "jsonPointers": ["/P_e9/rhymeBatch"]
+        "jsonPointers": [
+          "/P_e9/rhymeBatch"
+        ]
       },
       "summary": "The World Model Expedition reused E9 scenarios for a storage comparison. Rhyme used fewer serialized bytes than an exact-text cache for non-identical observations. The paper also compares open world models on CPU.",
       "docId": "WP-RHYMING-VS-NON-RHYMING-WORLD-MODELS-EGS-2026-11-18",
