@@ -62,6 +62,7 @@ const NAV = [
   ['/#inside-ai', 'Inside AI demo'],
   ['/research/', 'Research'],
   ['/library/', 'Library'],
+  ['/blog/', 'News'],
   ['/agents/', 'Agent guide'],
   ['/test-drive/', 'Test Drive'],
   ['/grand-story/', 'Grand Story'],
