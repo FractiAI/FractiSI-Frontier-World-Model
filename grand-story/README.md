@@ -13,3 +13,5 @@ Static voyage page served at `/grand-story/`. Player Two’s nested companion li
 | [`player-two/`](player-two/README.md) | Nested Player Two companion |
 
 Read the two chapters in the order above. These are Player One’s narrative, not research results. Link new chapters from `#chapters`, the adjacent chapters and the sitemap in `src/docs_tools/research-discovery.mjs`.
+
+The Borikén chapter is titled “When worlds collide.” Guests are invited, at `#guest-players`, to become Player Ones of their own stories and to nest those Grand Stories here. Pru remains Player One of this voyage.

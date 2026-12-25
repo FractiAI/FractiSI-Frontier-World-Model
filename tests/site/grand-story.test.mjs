@@ -25,6 +25,18 @@ test('both chapters are discoverable and readers can move between them without s
   }
 });
 
+test('the Grand Story names the collision and invites guests to nest their own stories', () => {
+  assert.match(story, /<h2>When worlds collide — Columbus, Ponce, Convergence<\/h2>/);
+  assert.match(story, /what happens when worlds collide/);
+  assert.doesNotMatch(story, /worlds meet/i);
+  assert.match(story, /id="guest-players"/);
+  assert.match(story, /Guests are welcome to become Player Ones of their own stories/);
+  assert.match(story, /nest your Grand Story here with ours/);
+  assert.match(story, /Goldilocks and Net Zero/);
+  assert.match(story, /vast, disparate, latent patterns long overlooked until now/);
+  assert.match(story, /mailto:valetpru@gmail.com\?subject=Nest%20a%20Grand%20Story/);
+});
+
 test('the threshold is a proposition and the crossing is a story about embodied awareness', () => {
   assert.match(launch, /It is an observation to investigate through measurable evidence/);
   assert.match(launch, /Can intelligence reach critical velocity and architectural altitude before achieving AGI/);
