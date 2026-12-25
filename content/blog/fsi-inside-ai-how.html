@@ -1,0 +1,22 @@
+<section data-brief="birds-eye">
+<p>A two-step question asks for an answer that depends on a bridge fact. The measured question here is whether today's tools can show how Qwen3-4B reaches that answer, and whether FractiSI shows a how those tools miss. On 12 held-out bridge questions, the sealed how did not appear. FractiSI did not add one.</p>
+<p>A person checking a model's answer at work or at school can already see the words it writes. Seeing the written answer is not the same as seeing the path that produced it. This board required three receipts together: a correct full-prompt answer, both passages needed, and a last-token reading in which the bridge title leads before the answer leads.</p>
+</section>
+<section data-brief="synthesis">
+<p>The questions came from a sealed Hotpot bridge subset. Current tools on this board were the model's greedy answer, removal of each passage, and a logit lens that reads an intermediate state through the model's output predictor. An attention pass was planned. It did not complete, so attention is not part of the result.</p>
+<p>The sealed bar was stricter than any one of those readings. A correct answer alone did not count. A lens order alone did not count. Both passages had to matter, and the bridge had to lead before the answer.</p>
+</section>
+<section data-brief="insights">
+<div data-signal="experimental"><p>The model answered 9 of 12 holdout questions correctly. Both passage removals broke a correct answer on 1 of 12 items. The lens showed the bridge before the answer on 8 of 12 items. No item met the passage checks and the lens order together, so current tools showed the sealed how on 0 of 12 items.</p></div>
+<div data-signal="fact"><p>FractiSI two-phase scoring marked 9 of 12 items, and the handoff layer was 25 on every item. The rate of a how that current tools missed was 0 of 12. On 4 of 12 items, the answer was correct, removing the bridge passage broke it, and the lens showed the bridge before the answer. That partial reading is not the sealed how. A later attention pass did not change the sealed score.</p></div>
+<div data-signal="interpretation"><p>A correct answer and a suggestive lens order can travel with an incomplete how. The sealed rule kept those pieces from counting as the full path. FractiSI matched the answer rate and did not reveal a path the other readings had missed.</p></div>
+</section>
+<section data-brief="implications">
+<p>The useful result is the gap between a finished answer and a finished how. On this small holdout, the model often wrote the right city or name while the passage test failed the sealed requirement. A reader who stops at the answer will overread what the internal readings showed.</p>
+<p>The holdout is 12 questions, so the rates are exploratory. The sealed run did not measure attention. A later attention pass did not change the sealed how score. The result is about this open model and this sealed rule.</p>
+</section>
+<section data-brief="orientation">
+<p>The paper keeps the three sealed conditions and the partial cases separate. The earlier visibility suite asked a different question: whether a known fact remained hidden after today's tools looked first.</p>
+<p><a href="/library/papers/fsi-inside-ai-how/">Two-step how paper</a> · <a href="/blog/fractisi-visibility-suite/">Visibility suite</a> · <a href="/library/">Paper library</a></p>
+</section>
+<p class="honesty">Qwen3-4B, 12 held-out bridge questions. Current-tool how rate 0 of 12. FractiSI did not show a how those tools missed. Attention was not measured.</p>

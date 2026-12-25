@@ -1,0 +1,22 @@
+<section data-brief="birds-eye">
+<p>GPT-2 and Qwen3-4B can both repeat a short answer. The first map of which layers cause that repeated answer stayed inside each model and did not travel from GPT-2 to Qwen. The corrected map did travel. Wiping the earlier answer token after each layer gave a curve both models keep. Relative depth carried the GPT-2 curve to the Qwen holdout curve at 0.746. A current tool made that carry. FractiSI did not beat it.</p>
+<p>The first failure was useful. Each model kept its own curve. GPT-2 holdout stability was high, and Qwen holdout stability was high. The miss was the carry between models, not a failure to measure either model alone.</p>
+</section>
+<section data-brief="synthesis">
+<p>The first map zeroed the last-token state. Cross-model scores were negative for two current comparisons, and FractiSI scored 0.136. None of those carries cleared the sealed line.</p>
+<p>The repair changed the intervention. Instead of wiping the last token, the corrected map wipes the earlier answer token after each layer. That is the token the repeated sentence is copying. Relative depth then compared the two curves by layer position rather than by raw layer number.</p>
+</section>
+<section data-brief="insights">
+<div data-signal="experimental"><p>On the corrected map, relative depth carried the GPT-2 discovery curve to the Qwen holdout curve at Spearman 0.746. The sealed line was 0.50. The carry cleared that line.</p></div>
+<div data-signal="fact"><p>The first map's cross-model scores were CKA -0.245, relative depth -0.691, and FractiSI 0.136. Mean half-drop layers differed by model: GPT-2 layer 5 and Qwen layer 26. On one lookup check, blocking GPT-2 layer 5 from reading the earlier answer dropped the logit by 9.89. The same kind of block on Qwen layer 23 changed the logit by -1.125.</p></div>
+<div data-signal="interpretation"><p>The corrected carry is a current-tool result. Relative depth did the transfer. The hidden layer-18 country rank recovered on 0 of 12, and the two-hop miss prediction stayed under the sealed line. Those two facts were not corrected on this board.</p></div>
+</section>
+<section data-brief="implications">
+<p>A failed transfer can come from the wrong intervention rather than from a missing FractiSI reader. Changing which token is wiped changed whether the curve could travel. The later success still belongs to the current-tool comparison.</p>
+<p>The board uses two open models and a small set of repeated sentences. It does not show the same carry on a closed model.</p>
+</section>
+<section data-brief="orientation">
+<p>The paper keeps the first miss and the corrected carry in the same record. The earlier GPT-2 rhyme story is a different board: matching improved, and the causal forecast scored below the lexical decoy.</p>
+<p><a href="/library/papers/fsi-inside-ai-copy-cause/">Corrected causal-map paper</a> · <a href="/blog/fractisi-xray-expedition/">GPT-2 rhyme story</a> · <a href="/library/">Paper library</a></p>
+</section>
+<p class="honesty">GPT-2 and Qwen3-4B. The corrected map traveled at Spearman 0.746 by relative depth. FractiSI did not beat that current-tool carry. Two unseen facts stayed unanswered.</p>

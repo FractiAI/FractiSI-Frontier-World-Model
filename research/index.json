@@ -42,6 +42,163 @@
       }
     },
     {
+      "id": "fsi-inside-ai-copy-cause",
+      "slug": "fsi-inside-ai-copy-cause",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-COPY-CAUSE-2026-12-23",
+      "title": "Can a Corrected Causal Map of the Repeated Answer Travel from GPT-2 to Qwen?",
+      "date": "2026-12-24",
+      "url": "https://fractisi.vercel.app/library/papers/fsi-inside-ai-copy-cause/",
+      "summary": "The corrected map traveled by relative depth at Spearman 0.746. A current tool made that carry. The first last-token map did not travel.",
+      "evidenceKind": "model-experiment",
+      "limits": "GPT-2 and Qwen3-4B on repeated-sentence prompts. The corrected carry is a current-tool result. Two unseen facts stayed unanswered.",
+      "primaryEvidence": {
+        "label": "GPT-2 and Qwen3-4B · corrected causal-map holdout",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/ef201b389c5dd310bfa7c86fe6a7f080a9eeb553/research/synthobs-fsi-inside-ai-xray-gap/data/copy_cause_holdout.json",
+        "jsonPointers": [
+          "/relativeDepthSpearman",
+          "/currentToolAnswered",
+          "/answerLine"
+        ]
+      }
+    },
+    {
+      "id": "fsi-inside-ai-octaves",
+      "slug": "fsi-inside-ai-octaves",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-OCTAVES-2026-12-23",
+      "title": "Did FractiSI See More Inside Qwen3-4B Than Current Tools on the First Eleven Octave Questions?",
+      "date": "2026-12-23",
+      "url": "https://fractisi.vercel.app/library/papers/fsi-inside-ai-octaves/",
+      "summary": "Current tools answered all 11 octave questions. FractiSI did not beat them. Holdout capital hit rate was 1.0.",
+      "evidenceKind": "model-experiment",
+      "limits": "One open model and 11 sealed questions. Octave names are catalog labels. Not a closed-model result.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · octave questions 01 through 11",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/600530a801d988042104471fb11f86d5764d8c76/research/synthobs-fsi-inside-ai-octaves/data/octave_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/answeredCount",
+          "/fractisiAddCount",
+          "/capabilityHoldoutHitRate"
+        ]
+      }
+    },
+    {
+      "id": "fsi-inside-ai-charter-run",
+      "slug": "fsi-inside-ai-charter-run",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-CHARTER-RUN-2026-12-23",
+      "title": "Did FractiSI Beat the Matched Baselines on the Inside AI Charter Tests?",
+      "date": "2026-12-23",
+      "url": "https://fractisi.vercel.app/library/papers/fsi-inside-ai-charter-run/",
+      "summary": "Qwen3-4B answered every holdout capital. FractiSI did not beat the matched baselines on the sealed visibility rule.",
+      "evidenceKind": "model-experiment",
+      "limits": "Qwen3-4B, 12 holdout countries, and the named baseline stack. GPT-2 holdout capital hit rate was 0.0, so GPT-2 was not the primary test.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · Fractal X-Ray and Experiments 1 through 8",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/b956a4337cda681c41fad77a6f6c7b0a60889622/research/synthobs-fsi-inside-ai-charter/data/charter_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/visibilityDifference",
+          "/capability/holdoutDirectHitRate",
+          "/fractalXray/holdoutGap/fractisi"
+        ]
+      }
+    },
+    {
+      "id": "fsi-inside-ai-xray-org",
+      "slug": "fsi-inside-ai-xray-org",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-XRAY-ORG-2026-12-23",
+      "title": "Did the Organizational Reader Beat Activation Matching on the Binding Cases?",
+      "date": "2026-12-23",
+      "url": "https://fractisi.vercel.app/library/papers/fsi-inside-ai-xray-org/",
+      "summary": "The organizational reader and activation matching both predicted layers 19-24. Shuffle recurrence stayed high.",
+      "evidenceKind": "model-experiment",
+      "limits": "One open model and one binding format. A high recurrence after a cross-case shuffle is not a case-specific organization.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · organizational X-ray on binding cases",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/0d9e93b9ed7a5bef1581ed701f616004b4f33c17/research/synthobs-fsi-inside-ai-xray/data/xray_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/predictedBands",
+          "/holdoutRelationalRecurrence/fractisi",
+          "/shuffleRecurrence"
+        ]
+      }
+    },
+    {
+      "id": "fsi-inside-ai-multidim",
+      "slug": "fsi-inside-ai-multidim",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-MULTIDIM-2026-12-23",
+      "title": "Can Current Tools See Four Written Bindings as One Joint State?",
+      "date": "2026-12-23",
+      "url": "https://fractisi.vercel.app/library/papers/fsi-inside-ai-multidim/",
+      "summary": "Current tools saw the selected binding. The sealed shared-state probe did not show the four written bindings as one joint state.",
+      "evidenceKind": "model-experiment",
+      "limits": "One open model and one binding format. The later city-token follow-up does not change the sealed rates.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · four-binding board",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/60d44c4f0061c8f1f9ae88d8089496b0625bc34e/research/synthobs-fsi-inside-ai-multidim/data/multidim_report.json",
+        "jsonPointers": [
+          "/rates/answerAccuracy",
+          "/rates/swap",
+          "/currentToolsSee/selectedBinding",
+          "/fractisiAddsVisibility"
+        ]
+      }
+    },
+    {
+      "id": "fsi-inside-ai-how",
+      "slug": "fsi-inside-ai-how",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-HOW-2026-12-23",
+      "title": "Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?",
+      "date": "2026-12-23",
+      "url": "https://fractisi.vercel.app/library/papers/fsi-inside-ai-how/",
+      "summary": "Current tools showed the sealed two-step how on 0 of 12 holdout questions. FractiSI did not show a how those tools missed.",
+      "evidenceKind": "model-experiment",
+      "limits": "Qwen3-4B on 12 held-out bridge questions. The sealed how rate is exploratory. Not a closed-model result.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · two-step how board",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/4009cd6070e8104c881d1614a4460d9f49a25277/research/synthobs-fsi-inside-ai-how/data/how_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/holdoutCurrentToolsHowRate",
+          "/holdoutFractisiOnlyRate",
+          "/holdoutAnswerAccuracy"
+        ]
+      }
+    },
+    {
+      "id": "fractisi-visibility-suite",
+      "slug": "fractisi-visibility-suite",
+      "docId": "WP-SYNTHOBS-FRACTISI-VISIBILITY-SUITE-2026-12-22",
+      "title": "Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?",
+      "date": "2026-12-22",
+      "url": "https://fractisi.vercel.app/library/papers/fractisi-visibility-suite/",
+      "summary": "On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored.",
+      "evidenceKind": "model-experiment",
+      "limits": "Qwen3-4B visibility suite on one open model. The screen drops a case when the model cannot do the task or when a readout already recovers the fact. Not a result about closed frontier models.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · visibility suite",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/d570c80973c5d4e7f170eba9020889677ed43169/research/synthobs-fractisi-visibility-suite/data/visibility_suite_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/eligibleCases",
+          "/positiveControl/inputDayProbeHoldout",
+          "/fewShot/queryProbeHoldout"
+        ]
+      }
+    },
+    {
+      "id": "fsi-inside-ai-001",
+      "slug": "fsi-inside-ai-001",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-001-2026-12-22",
+      "title": "Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?",
+      "date": "2026-12-22",
+      "url": "https://fractisi.vercel.app/library/papers/fsi-inside-ai-001/",
+      "summary": "The first GPT-2 ranking scored 0.9628 and tied the flat forecast. Later boards did not beat the comparison. The new expedition was filed as a hypothesis.",
+      "evidenceKind": "model-experiment",
+      "limits": "Saved GPT-2 receipts reread, not rerun, on 22 December. The later charter-run paper reports Fractal X-Ray and Experiments 1 through 8. Not a result about closed frontier models."
+    },
+    {
       "id": "frontier-world-model-fractisi",
       "slug": "frontier-world-model-fractisi",
       "docId": "WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10",
