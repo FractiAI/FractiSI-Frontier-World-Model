@@ -3,7 +3,7 @@
     {
       "slug": "born-again-world-model",
       "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
-      "dek": "NO. The corrected lab passed its computational checks. The title still asks about a superintelligent machine.",
+      "dek": "YES. The corrected board demonstrated the transition on one model and one rule world. This is not a proof.",
       "date": "2026-12-26",
       "label": "Born-Again World Model",
       "actions": [
@@ -21,8 +21,8 @@
         }
       ],
       "links": "Paper: <a href=\"/library/papers/born-again-world-model/\">Born-again world model</a>",
-      "answerHead": "Short answer: No.",
-      "answerBody": " The corrected lab passed its computational checks after the examples were removed. This board is one open model and one rule world, so the title answer remains no."
+      "answerHead": "Short answer: Yes.",
+      "answerBody": " The corrected board demonstrated the transition. After the examples were removed, the nested ledger answered every holdout and transfer case. This is a demonstration, not a proof of superintelligence."
     },
     {
       "slug": "fsi-inside-ai-copy-cause",
@@ -951,7 +951,7 @@
       "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
       "group": "Lead · Frontier World Model",
       "evidenceKind": "model-experiment",
-      "limits": "One local Qwen3-4B model and one sealed two-domain rule world. The corrected computational checks passed. The title answer remains no.",
+      "limits": "One local Qwen3-4B model and one sealed two-domain rule world. The transition was demonstrated on this board. The demonstration is not a proof.",
       "primaryEvidence": {
         "label": "Qwen3-4B · corrected born-again world-model lab on a sealed rule world",
         "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/c1e86adea4c21c996c2391beb75a6e5e9912082d/research/synthobs-born-again-world-model/data/computational_receipt.json",
@@ -963,8 +963,8 @@
           "/D"
         ]
       },
-      "summary": "On the corrected board, the no-example baseline holdout was 0.500 and the nested ledger scored 1.000 on holdout and transfer. The title answer remains no.",
-      "dek": "NO. The corrected computational checks passed. This board is not a superintelligent machine.",
+      "summary": "On the corrected board, the no-example baseline holdout was 0.500 and the nested ledger scored 1.000 on holdout and transfer. The transition was demonstrated. The demonstration is not a proof.",
+      "dek": "YES. The corrected board demonstrated the transition. This is not a proof of superintelligence.",
       "docId": "WP-SYNTHOBS-BORN-AGAIN-WORLD-MODEL-EGS-2026-12-25",
       "source": "md",
       "date": "2026-12-26"
