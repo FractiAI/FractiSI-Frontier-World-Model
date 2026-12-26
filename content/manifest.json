@@ -3,8 +3,8 @@
     {
       "slug": "born-again-world-model",
       "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
-      "dek": "NO. The nested ledger transferred a revised rule at 1.000. The baseline already scored 1.000 on the original holdout.",
-      "date": "2026-12-25",
+      "dek": "NO. The corrected lab passed its computational checks. The title still asks about a superintelligent machine.",
+      "date": "2026-12-26",
       "label": "Born-Again World Model",
       "actions": [
         {
@@ -22,7 +22,7 @@
       ],
       "links": "Paper: <a href=\"/library/papers/born-again-world-model/\">Born-again world model</a>",
       "answerHead": "Short answer: No.",
-      "answerBody": " The nested ledger transferred a revised rule at 1.000. The baseline already scored 1.000 on the original holdout, so the sealed holdout margin failed."
+      "answerBody": " The corrected lab passed its computational checks after the examples were removed. This board is one open model and one rule world, so the title answer remains no."
     },
     {
       "slug": "fsi-inside-ai-copy-cause",
@@ -951,22 +951,23 @@
       "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
       "group": "Lead · Frontier World Model",
       "evidenceKind": "model-experiment",
-      "limits": "One local Qwen3-4B model and one sealed two-domain rule world. The nested transfer gain is real. The born-again transition criterion was not met.",
+      "limits": "One local Qwen3-4B model and one sealed two-domain rule world. The corrected computational checks passed. The title answer remains no.",
       "primaryEvidence": {
-        "label": "Qwen3-4B · born-again world-model lab on a sealed rule world",
-        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/4f9089068010c6d7413b18acf26690ad39362e51/research/synthobs-born-again-world-model/data/computational_receipt.json",
+        "label": "Qwen3-4B · corrected born-again world-model lab on a sealed rule world",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/c1e86adea4c21c996c2391beb75a6e5e9912082d/research/synthobs-born-again-world-model/data/computational_receipt.json",
         "jsonPointers": [
           "/scores",
           "/checks",
-          "/transitionValidated",
+          "/computationalCriterionPassed",
+          "/titleAnswer",
           "/D"
         ]
       },
-      "summary": "The nested ledger revised its rule and transferred it at 1.000. The baseline holdout was already 1.000, so the sealed transition margin of 0.20 failed.",
-      "dek": "NO. A rule revision and a cross-name transfer occurred. The born-again transition criterion did not pass.",
+      "summary": "On the corrected board, the no-example baseline holdout was 0.500 and the nested ledger scored 1.000 on holdout and transfer. The title answer remains no.",
+      "dek": "NO. The corrected computational checks passed. This board is not a superintelligent machine.",
       "docId": "WP-SYNTHOBS-BORN-AGAIN-WORLD-MODEL-EGS-2026-12-25",
       "source": "md",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     {
       "slug": "fsi-inside-ai-copy-cause",
