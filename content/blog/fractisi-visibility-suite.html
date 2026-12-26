@@ -1,0 +1,21 @@
+<section data-brief="birds-eye">
+<p>A visibility test is useful only when today's tools miss a known fact on a task the model can do. On Qwen3-4B, the weekday, the few-shot task, the hidden rule, and the upcoming error were already readable. The week-boundary case and the same-referent case failed the capability gate. No case remained for a fractal visibility score.</p>
+<p>The public background is a <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes interview with Dario Amodei</a> about how little we understand of the inner workings of modern models. The measured question here is whether FractiSI can see a hidden fact after today's tools get the first chance.</p>
+</section>
+<section data-brief="synthesis">
+<p>The suite used the public Qwen3-4B weights, one thread, thinking off, and greedy generation. Today's tools were the logit lens, a tuned lens, attention, a linear probe, a concatenation probe, a circular probe, a small MLP probe, and single-site or joint patching. Forecasts were sealed at 11:05 AM PT on 2026-12-22, before holdout scoring.</p>
+</section>
+<section data-brief="insights">
+<div data-signal="experimental"><p>The weekday prompt answered 23 of 49 items correctly. Holdout durations of five, six, and seven days answered 5 of 21. A linear probe recovered the input day on all 21 holdout prompts. The lens recovered that day at layer 0. The final lens named the day the model then wrote on all 21 holdout prompts.</p></div>
+<div data-signal="fact"><p>The few-shot query probe holdout was 1.0. The add-one or double rule probe holdout was 1.0 on two prompts. Same-referent holdout accuracy was 3 of 6. Upcoming-correctness lens balanced accuracy was 0.969. Eligible cases: 0. The fractal intervention was not scored.</p></div>
+<div data-signal="interpretation"><p>A low weekday accuracy does not hide the input day. Today's tools already recovered the screened facts that the model could support. FractiSI did not get a visibility test that those tools had failed. The fractal reader recovered the few-shot task at 0.75 and missed the input day at 0.143. Those scores are calibration.</p></div>
+</section>
+<section data-brief="implications">
+<p>Linear probes, logit lenses, and the earlier Qwen3-4B screen are established. This suite adds a sealed capability gate and a wider readout screen. On this model, no screened fact remained hidden from today's tools.</p>
+<p>The earlier current-tool screen remains a separate receipt. Predicting an answer is a different question from seeing a fact inside the model.</p>
+</section>
+<section data-brief="orientation">
+<p>The paper lists the layer scores and the drop reasons. To see how a change inside a different model can affect its next token, try the <a href="/#inside-ai">Qwen3 demo</a>. It skips a whole layer.</p>
+<p><a href="/library/papers/fractisi-visibility-suite/">Paper</a> · <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes</a> · <a href="/blog/fractisi-xray-expedition/">Earlier screen</a></p>
+</section>
+<p class="honesty">Qwen3-4B visibility suite. The input-day probe holdout was 1.0. The few-shot query probe holdout was 1.0. Eligible cases: 0. The interview is background, not an endorsement or partnership.</p>

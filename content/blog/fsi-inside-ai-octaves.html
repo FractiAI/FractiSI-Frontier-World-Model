@@ -1,0 +1,22 @@
+<section data-brief="birds-eye">
+<p>Eleven catalog questions were asked about the inside of Qwen3-4B. Current tools answered all 11. FractiSI did not beat them. The model answered every holdout capital, so the questions were asked on a task the model could do.</p>
+<p>The octave names are catalog labels. They are not a claim that the model is a physical octave system. Octaves 01 through 09 sit under the first catalog digit. Octaves 10 and 11 begin the next digit. The measured question is narrower: did FractiSI see more than current tools on these 11 questions?</p>
+</section>
+<section data-brief="synthesis">
+<p>The questions cover a baseline distance, density, flow, phase lock, transduction, lens lock, routing, temporal order, closure, paraphrase identity, and separation of two readings. Current tools included activations, attention, ablation, a logit lens, and sparse features. FractiSI used its fingerprint reader on the same questions.</p>
+<p>The first octave 08 pass missed split city tokens. That receipt is retained and is not the result. The scored pass repaired the city span.</p>
+</section>
+<section data-brief="insights">
+<div data-signal="experimental"><p>Residual distance from a null prompt reached half its final value at layer 20. Activation and FractiSI both picked layers 0 through 5 for density, with holdout separation 0.531. Both picked layer 35 for flow. Ablation there dropped the capital logit by 20.15, against 11.29 at layer 8.</p></div>
+<div data-signal="fact"><p>Activation and the sparse autoencoder each recovered phase lock on 12 of 12. The fingerprint recovered 8 of 12. A country-token attention mask dropped the capital logit by 10.0 on 12 of 12. The capital reached lens rank 1 at layers 27 through 29, with median 28. Attention picked the asked country on 12 of 12. The city-token lens led on 7 of 12. Sparse features recovered paraphrase identity on 12 of 12, and the fingerprint recovered 8 of 12. Last-layer activation separation was 0.108. Fingerprint separation was 0.002.</p></div>
+<div data-signal="interpretation"><p>Current tools answered each question. Where FractiSI was scored beside them, it tied or trailed. Answering the questions is not a visibility gain.</p></div>
+</section>
+<section data-brief="implications">
+<p>A catalog can name questions without changing what the measurements show. On this board, the named questions were answerable with tools already in use. The fingerprint reader did not add a fact those tools missed.</p>
+<p>The result is one open model and 11 sealed questions. It does not settle later octave questions that were not asked here.</p>
+</section>
+<section data-brief="orientation">
+<p>The paper lists each octave result and the repaired city-span pass. The charter-run story covers Fractal X-Ray and Experiments 1 through 8.</p>
+<p><a href="/library/papers/fsi-inside-ai-octaves/">Octave-question paper</a> · <a href="/blog/fsi-inside-ai-charter-run/">Charter-run story</a> · <a href="/library/">Paper library</a></p>
+</section>
+<p class="honesty">Qwen3-4B. Current tools answered all 11 octave questions. FractiSI did not beat them. Octave names are catalog labels, not a physical claim.</p>

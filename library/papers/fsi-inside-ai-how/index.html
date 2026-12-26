@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer? · FractiSI</title>
+  <meta name="description" content="NO. Current tools did not show the sealed two-step how. FractiSI did not add one.">
+  <meta property="og:title" content="Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?">
+  <meta property="og:description" content="NO. Current tools did not show the sealed two-step how. FractiSI did not add one.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://fractisi.vercel.app/library/papers/fsi-inside-ai-how/">
+  <link rel="canonical" href="https://fractisi.vercel.app/library/papers/fsi-inside-ai-how/">
+  <meta name="citation_title" content="Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?">
+  <meta name="citation_technical_report_number" content="WP-SYNTHOBS-FSI-INSIDE-AI-HOW-2026-12-23">
+  <meta name="citation_fulltext_html_url" content="https://fractisi.vercel.app/library/papers/fsi-inside-ai-how/">
+  <meta name="citation_publication_date" content="2026/12/23">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://fractisi.vercel.app/library/papers/fsi-inside-ai-how/#article","url":"https://fractisi.vercel.app/library/papers/fsi-inside-ai-how/","headline":"Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?","identifier":"WP-SYNTHOBS-FSI-INSIDE-AI-HOW-2026-12-23","datePublished":"2026-12-23","description":"Current tools showed the sealed two-step how on 0 of 12 holdout questions. FractiSI did not show a how those tools missed. Qwen3-4B on 12 held-out bridge questions. The sealed how rate is exploratory. Not a closed-model result.","isBasedOn":"https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/4009cd6070e8104c881d1614a4460d9f49a25277/research/synthobs-fsi-inside-ai-how/data/how_report.json"}</script>
+  <link rel="stylesheet" href="/css/site.css?v=60">
+</head>
+<body>
+  <header class="nav">
+    <a class="wordmark" href="/">FractiSI</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#inside-ai">Inside AI demo</a>
+      <a href="/research/">Research</a>
+      <a href="/library/" aria-current="page">Library</a>
+      <a href="/blog/">News</a>
+      <a href="/agents/">Agent guide</a>
+      <a href="/test-drive/">Test Drive</a>
+      <a href="/grand-story/">Grand Story</a>
+      <a href="/company/">Company</a>
+      <a class="button" href="/recruit/">Founding CEO</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="doc-layout">
+      <article class="doc doc-paper">
+        <header class="doc-head">
+          <p class="kicker">Paper · Lead · Frontier World Model</p>
+          <h1>Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?</h1>
+          <p class="answer"><strong>Short answer: No.</strong> On 12 held-out bridge questions, current tools did not show the sealed two-step how. FractiSI did not show a how those tools missed.</p>
+          <dl class="doc-meta">
+            <div><dt>Published</dt><dd>December 23, 2026</dd></div>
+            <div><dt>Type</dt><dd>Research paper</dd></div>
+            <div><dt>Document ID</dt><dd><code>WP-SYNTHOBS-FSI-INSIDE-AI-HOW-2026-12-23</code></dd></div>
+            <div><dt>Reading time</dt><dd>1 min</dd></div>
+          </dl>
+          <div class="doc-actions">
+          <a class="btn-primary" href="/blog/fsi-inside-ai-how/">Read the story</a>
+          <a class="btn-ghost" href="/library/">All papers</a>
+          </div>
+        </header>
+        <img class="editorial-plate" loading="lazy" src="/media/retro-world.webp" width="1280" height="720" alt="Three satellites orbit one shared globe.">
+        <div class="prose">
+<section class="callout" aria-label="Honesty boundary"><h2 id="honesty-boundary">Honesty boundary</h2>
+<div class="table-wrap"><table><thead><tr><th>Tier</th><th>Claim</th><th>Do not claim</th></tr></thead><tbody><tr><td>Scope</td><td>12 held-out Hotpot bridge questions on Qwen3-4B</td><td>A general account of how the model reasons</td></tr><tr><td>Answers</td><td>9 of 12 holdout answers were correct</td><td>That a correct answer is already a visible how</td></tr><tr><td>Current tools</td><td>Sealed how rate 0 of 12</td><td>That every partial cue was absent</td></tr><tr><td>FractiSI</td><td>Two-phase rate 9 of 12, with no how that current tools missed</td><td>A visibility gain</td></tr><tr><td>Holdout</td><td>Small, so the rates are exploratory</td><td>A finished result about closed models</td></tr></tbody></table></div>
+</section>
+<h2 id="abstract">Abstract</h2>
+<p>The sealed how required a correct full-prompt answer, both passages needed, and a last-token lens order in which the bridge title leads before the answer leads. Current tools on this board were greedy answers, passage removal, and the logit lens. An eager attention pass was planned and did not complete.</p>
+<p>Holdout answer accuracy was 0.75. Both passage removals broke a correct answer on 1 of 12 items. The lens showed the bridge before the answer on 8 of 12. No item met both the passage checks and the lens order, so the sealed current-tool how rate was 0 of 12. FractiSI two-phase scoring was 9 of 12, with handoff layer 25 on every item. The FractiSI-only rate was 0 of 12.</p>
+<p>On 4 of 12 items, the answer was correct, removing the bridge passage broke it, and the lens showed the bridge before the answer. That partial reading is not the sealed how. A later eager-attention pass measured attention and did not change the sealed how score.</p>
+<h2 id="limits">Limits</h2>
+<p>The holdout is 12 questions. The sealed run did not measure attention. A later attention pass did not change the sealed how score. This board does not show a private reasoning trace.</p>
+
+        </div>
+        <section class="related" aria-label="Related">
+      <h2>Continue reading</h2>
+      <div class="related-grid">
+        <a class="related-card" href="/blog/fsi-inside-ai-how/"><span class="related-kind">FGC story</span><span class="related-title">Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?</span></a>
+        <a class="related-card" href="/library/papers/born-again-world-model/"><span class="related-kind">Paper</span><span class="related-title">Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?</span></a>
+        <a class="related-card" href="/library/papers/fsi-inside-ai-copy-cause/"><span class="related-kind">Paper</span><span class="related-title">Can a Corrected Causal Map of the Repeated Answer Travel from GPT-2 to Qwen?</span></a>
+      </div>
+    </section>
+      </article>
+      <nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><a href="#honesty-boundary">Honesty boundary</a><a href="#abstract">Abstract</a><a href="#limits">Limits</a></nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="wordmark" href="/">FractiSI</a>
+        <p>FractiSI Frontier World Model<br>Inside AI models and the teams that study them.</p>
+      </div>
+      <nav aria-label="Product">
+        <h2>Product</h2>
+        <a href="/product/">Overview</a>
+        <a href="/product/pricing/">Pricing</a>
+        <a href="/test-drive/">Test Drive</a>
+        <a href="/open/">Access &amp; reuse</a>
+      </nav>
+      <nav aria-label="Research">
+        <h2>Research</h2>
+        <a href="/#inside-ai">Inside AI demo</a>
+        <a href="/research/">Overview</a>
+        <a href="/library/">Library</a>
+        <a href="/blog/">News</a>
+        <a href="/agents/">Research agent guide</a>
+        <a href="/research/index.json">Research index (JSON)</a>
+        <a href="/rhyming-vs-non-rhyming/">Rhyming vs non-rhyming</a>
+      </nav>
+      <nav aria-label="Company">
+        <h2>Company</h2>
+        <a href="/company/">About</a>
+        <a href="/recruit/">Founding CEO · Player Three</a>
+        <a href="/grand-story/">Grand Story</a>
+        <a href="/test-drive/cigar-lounge/">Bach Cigar Lounge</a>
+        <a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model">GitHub</a>
+        <a href="mailto:valetpru@gmail.com?subject=FractiSI%20general%20inquiry">valetpru@gmail.com</a>
+      </nav>
+    </div>
+    <p class="foot-base">FractiAI · Lab results are not production benchmarks.</p>
+  </footer>
+  <aside class="news-ticker" role="region" aria-label="Fractal Goldilocks Channel Newsroom live headlines">
+  <a class="news-ticker-brand" href="/blog/" title="Fractal Goldilocks Channel Newsroom">
+    <span class="news-ticker-brand-mark">FGC</span>
+    <span class="news-ticker-brand-room">Newsroom</span>
+  </a>
+  <span class="news-ticker-live" aria-hidden="true">Live</span>
+  <div class="news-ticker-viewport">
+    <div class="news-ticker-track">
+      <div class="news-ticker-group"><a class="news-ticker-item" href="/blog/born-again-world-model/" title="Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?">Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-copy-cause/" title="Can a Corrected Causal Map of the Repeated Answer Travel from GPT-2 to Qwen?">Can a Corrected Causal Map of the Repeated Answer Travel from GPT-2 to Qwen?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-xray-org/" title="Did the Organizational Reader Beat Activation Matching on the Binding Cases?">Did the Organizational Reader Beat Activation Matching on the Binding Cases?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-octaves/" title="Did FractiSI See More Inside Qwen3-4B Than Current Tools on the First Eleven Octave Questions?">Did FractiSI See More Inside Qwen3-4B Than Current Tools on the First Eleven Octave Questions?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-multidim/" title="Can Current Tools See Four Written Bindings as One Joint State?">Can Current Tools See Four Written Bindings as One Joint State?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-how/" title="Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?">Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-charter-run/" title="Did FractiSI Beat the Matched Baselines on the Inside AI Charter Tests?">Did FractiSI Beat the Matched Baselines on the Inside AI Charter Tests?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-001/" title="Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?">Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fractisi-visibility-suite/" title="Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?">Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fractisi-xray-expedition/" title="Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?">Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/outsider-friction-expedition/" title="Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?">Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/model7-xray-expedition/" title="Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?">Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?</a></div>
+      <div class="news-ticker-group" aria-hidden="true"><a class="news-ticker-item" href="/blog/born-again-world-model/" title="Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?">Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-copy-cause/" title="Can a Corrected Causal Map of the Repeated Answer Travel from GPT-2 to Qwen?">Can a Corrected Causal Map of the Repeated Answer Travel from GPT-2 to Qwen?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-xray-org/" title="Did the Organizational Reader Beat Activation Matching on the Binding Cases?">Did the Organizational Reader Beat Activation Matching on the Binding Cases?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-octaves/" title="Did FractiSI See More Inside Qwen3-4B Than Current Tools on the First Eleven Octave Questions?">Did FractiSI See More Inside Qwen3-4B Than Current Tools on the First Eleven Octave Questions?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-multidim/" title="Can Current Tools See Four Written Bindings as One Joint State?">Can Current Tools See Four Written Bindings as One Joint State?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-how/" title="Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?">Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-charter-run/" title="Did FractiSI Beat the Matched Baselines on the Inside AI Charter Tests?">Did FractiSI Beat the Matched Baselines on the Inside AI Charter Tests?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fsi-inside-ai-001/" title="Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?">Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fractisi-visibility-suite/" title="Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?">Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/fractisi-xray-expedition/" title="Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?">Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/outsider-friction-expedition/" title="Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?">Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined?</a><span class="news-ticker-dot" aria-hidden="true">·</span><a class="news-ticker-item" href="/blog/model7-xray-expedition/" title="Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?">Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?</a></div>
+    </div>
+  </div>
+  <script>
+(function () {
+  try {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var KEY = "fgc-ticker-t0";
+    var PERIOD_MS = 55000;
+    var t0 = sessionStorage.getItem(KEY);
+    if (t0 === null) {
+      t0 = String(Date.now());
+      sessionStorage.setItem(KEY, t0);
+    }
+    var elapsed = (Date.now() - Number(t0)) % PERIOD_MS;
+    if (elapsed < 0) elapsed += PERIOD_MS;
+    var track = document.querySelector('.news-ticker-track');
+    if (track) track.style.animationDelay = (-elapsed / 1000) + 's';
+  } catch (e) { /* private mode or missing sessionStorage — restart is fine */ }
+})();
+</script>
+</aside>
+</body>
+</html>

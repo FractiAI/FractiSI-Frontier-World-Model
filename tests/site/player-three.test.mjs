@@ -11,6 +11,7 @@ test('the CEO invitation and evidence guide are available without running script
     const header = html.match(/<header class="nav">[\s\S]*?<\/header>/)[0];
     assert.match(header, /href="\/recruit\/"[^>]*>Founding CEO</);
     assert.match(header, /href="\/agents\/"/);
+    assert.match(header, /href="\/blog\/">News</);
     assert.match(header, /href="\/#inside-ai">Inside AI demo/);
     assert.ok(header.indexOf('/#inside-ai') < header.indexOf('/test-drive/'));
     for (const href of ['/test-drive/', '/research/']) assert.ok(header.includes(`href="${href}"`));

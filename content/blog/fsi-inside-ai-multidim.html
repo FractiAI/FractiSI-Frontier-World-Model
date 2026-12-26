@@ -1,0 +1,22 @@
+<section data-brief="birds-eye">
+<p>A short prompt can state four city-country pairs and then ask for one city. The model can answer from those written pairs. The harder question is whether today's tools can see the four bindings as one internal state, or only see the binding the question selected. On this board, current tools saw the selected binding. They did not show the four written bindings as one joint state. FractiSI did not add that missing view.</p>
+<p>This is a binding case, not a story. Each holdout item writes four pairs, asks for one city, and checks whether the answer follows the written country. A correct country shows that the model used the prompt. It does not show that all four bindings were stored together where a reader can inspect them.</p>
+</section>
+<section data-brief="synthesis">
+<p>The holdout used 24 cases and 96 answers. 92 of those answers matched the written country, and all four answers were correct on 21 of 24 cases. A swap test then changed the written countries. The answer followed the swapped country on 22 of 24 cases, so the written pairs, rather than the city's ordinary country, were driving the answer.</p>
+<p>Current tools were a logit lens, a linear probe, and attention, read after the question. A separate city-token lens and a shared-state probe asked whether the unasked bindings remained visible as a joint state.</p>
+</section>
+<section data-brief="insights">
+<div data-signal="experimental"><p>After the question, the lens recovered the selected binding on 91 of 96 answers. The probe recovered it on 89 of 96, and attention on 90 of 96. That is a reading of the binding the question asked for. It is not a reading of the other three bindings at the same moment.</p></div>
+<div data-signal="fact"><p>The sealed shared-state probe recovered 31 of 96 bindings and all four bindings on 0 of 24 cases. A later city-token follow-up, after the written countries were rotated, followed the real country on 94 of 96 bindings and the written country on 1 of 96. That follow-up does not change the sealed rates. The sealed unasked probe is not a result, because a guess against three unasked countries has a ceiling of one third.</p></div>
+<div data-signal="interpretation"><p>The model used the written pairs. The tools that looked after the question could see which pair the question selected. The readings aimed at the four bindings together did not recover the written joint state. FractiSI did not supply a how those tools missed.</p></div>
+</section>
+<section data-brief="implications">
+<p>A person checking a filled form can see the written pairs and the answer. The internal question is stricter. Seeing the selected answer cue is not the same as seeing every binding the prompt asked the model to hold. This board kept those two claims apart.</p>
+<p>The result is one open model and one binding format. It does not say that a joint state is absent. It says this board did not show one.</p>
+</section>
+<section data-brief="orientation">
+<p>The paper records the answer check, the swap, the selected-binding readings, and the joint-state misses. The two-step how board asked a different question about bridge questions.</p>
+<p><a href="/library/papers/fsi-inside-ai-multidim/">Binding paper</a> · <a href="/blog/fsi-inside-ai-how/">Two-step how story</a> · <a href="/library/">Paper library</a></p>
+</section>
+<p class="honesty">Qwen3-4B binding board. 92 of 96 holdout answers matched the written country. Current tools saw the selected binding. The sealed shared-state probe did not show the four written bindings as one joint state.</p>

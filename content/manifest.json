@@ -1,6 +1,222 @@
 {
   "blog": [
     {
+      "slug": "born-again-world-model",
+      "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
+      "dek": "NO. The nested ledger transferred a revised rule at 1.000. The baseline already scored 1.000 on the original holdout.",
+      "date": "2026-12-25",
+      "label": "Born-Again World Model",
+      "actions": [
+        {
+          "href": "/library/papers/born-again-world-model/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/blog/fractisi-xray-expedition/",
+          "text": "GPT-2 rhyme study"
+        },
+        {
+          "href": "/blog/frontier-world-model/",
+          "text": "Frontier World Model"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/born-again-world-model/\">Born-again world model</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " The nested ledger transferred a revised rule at 1.000. The baseline already scored 1.000 on the original holdout, so the sealed holdout margin failed."
+    },
+    {
+      "slug": "fsi-inside-ai-copy-cause",
+      "title": "Can a Corrected Causal Map of the Repeated Answer Travel from GPT-2 to Qwen?",
+      "dek": "YES. Relative depth carried the corrected GPT-2 curve to the Qwen holdout curve at 0.746. A current tool made that carry.",
+      "date": "2026-12-24",
+      "label": "Corrected Causal Map",
+      "actions": [
+        {
+          "href": "/library/papers/fsi-inside-ai-copy-cause/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/blog/fractisi-xray-expedition/",
+          "text": "GPT-2 rhyme study"
+        },
+        {
+          "href": "/blog/born-again-world-model/",
+          "text": "Born-again story"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fsi-inside-ai-copy-cause/\">Corrected causal map</a> · <a href=\"/blog/fractisi-xray-expedition/\">GPT-2 rhyme study</a>",
+      "answerHead": "Short answer: Yes.",
+      "answerBody": " The corrected map traveled by relative depth. FractiSI did not beat that current-tool carry. The first last-token map did not travel."
+    },
+    {
+      "slug": "fsi-inside-ai-octaves",
+      "title": "Did FractiSI See More Inside Qwen3-4B Than Current Tools on the First Eleven Octave Questions?",
+      "dek": "NO. Current tools answered all 11 questions. FractiSI did not beat them.",
+      "date": "2026-12-23",
+      "label": "Octave Questions",
+      "actions": [
+        {
+          "href": "/library/papers/fsi-inside-ai-octaves/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/blog/fsi-inside-ai-charter-run/",
+          "text": "Charter-run story"
+        },
+        {
+          "href": "/library/",
+          "text": "Paper library"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fsi-inside-ai-octaves/\">Octave questions</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " Current tools answered all 11 questions. FractiSI did not beat them. The octave names are catalog labels."
+    },
+    {
+      "slug": "fsi-inside-ai-charter-run",
+      "title": "Did FractiSI Beat the Matched Baselines on the Inside AI Charter Tests?",
+      "dek": "NO. On Qwen3-4B, which answered every holdout capital, FractiSI did not beat the matched baselines.",
+      "date": "2026-12-23",
+      "label": "Inside AI Charter Run",
+      "actions": [
+        {
+          "href": "/library/papers/fsi-inside-ai-charter-run/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/blog/fsi-inside-ai-001/",
+          "text": "Earlier Inside AI note"
+        },
+        {
+          "href": "/library/",
+          "text": "Paper library"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fsi-inside-ai-charter-run/\">Charter run</a> · <a href=\"/blog/fsi-inside-ai-001/\">Earlier note</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " Qwen3-4B answered every holdout capital. FractiSI did not beat the matched baselines on the sealed visibility rule."
+    },
+    {
+      "slug": "fsi-inside-ai-xray-org",
+      "title": "Did the Organizational Reader Beat Activation Matching on the Binding Cases?",
+      "dek": "NO. The organizational reader and activation matching predicted the same layer band. The shuffle stayed close.",
+      "date": "2026-12-23",
+      "label": "Organizational X-Ray",
+      "actions": [
+        {
+          "href": "/library/papers/fsi-inside-ai-xray-org/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/blog/fsi-inside-ai-multidim/",
+          "text": "Binding story"
+        },
+        {
+          "href": "/library/",
+          "text": "Paper library"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fsi-inside-ai-xray-org/\">Organizational X-ray</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " Both readers predicted layers 19-24. Holdout recurrence stayed high after statement states were swapped across cases."
+    },
+    {
+      "slug": "fsi-inside-ai-multidim",
+      "title": "Can Current Tools See Four Written Bindings as One Joint State?",
+      "dek": "NO. Current tools saw the selected binding. The sealed probe did not show the four bindings as one joint state.",
+      "date": "2026-12-23",
+      "label": "Binding Board",
+      "actions": [
+        {
+          "href": "/library/papers/fsi-inside-ai-multidim/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/blog/fsi-inside-ai-how/",
+          "text": "Two-step how story"
+        },
+        {
+          "href": "/library/",
+          "text": "Paper library"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fsi-inside-ai-multidim/\">Binding board</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " The model used the written city-country pairs. Current tools saw the selected binding. The four bindings were not shown as one joint state."
+    },
+    {
+      "slug": "fsi-inside-ai-how",
+      "title": "Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?",
+      "dek": "NO. On 12 held-out bridge questions, current tools did not show the sealed two-step how. FractiSI did not add one.",
+      "date": "2026-12-23",
+      "label": "Two-Step How",
+      "actions": [
+        {
+          "href": "/library/papers/fsi-inside-ai-how/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/blog/fractisi-visibility-suite/",
+          "text": "Visibility suite"
+        },
+        {
+          "href": "/library/",
+          "text": "Paper library"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fsi-inside-ai-how/\">Two-step how</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " Current tools showed the sealed how on 0 of 12 holdout questions. FractiSI did not show a how those tools missed."
+    },
+    {
+      "slug": "fractisi-visibility-suite",
+      "title": "Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?",
+      "dek": "NO. On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored.",
+      "date": "2026-12-22",
+      "label": "FractiSI Visibility Suite",
+      "actions": [
+        {
+          "href": "/library/papers/fractisi-visibility-suite/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k",
+          "text": "60 Minutes · Amodei"
+        },
+        {
+          "href": "/blog/fractisi-xray-expedition/",
+          "text": "Earlier screen"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fractisi-visibility-suite/\">Visibility Suite</a> · <a href=\"https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k\">60 Minutes</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored. This is one open model, not a closed frontier system."
+    },
+    {
+      "slug": "fsi-inside-ai-001",
+      "title": "Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?",
+      "dek": "NO. The first GPT-2 ranking scored 0.9628 and tied the flat forecast. Later boards did not beat the comparison.",
+      "date": "2026-12-22",
+      "label": "FSI-INSIDE-AI-001",
+      "actions": [
+        {
+          "href": "/library/papers/fsi-inside-ai-001/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "/blog/fsi-inside-ai-charter-run/",
+          "text": "Later charter run"
+        },
+        {
+          "href": "/#inside-ai",
+          "text": "Qwen3 demo"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fsi-inside-ai-001/\">FSI-INSIDE-AI-001</a> · <a href=\"/blog/fsi-inside-ai-charter-run/\">Later charter run</a>",
+      "answerHead": "Short answer: No.",
+      "answerBody": " On the GPT-2 boards already measured, FractiSI did not beat the matched baseline. The new expedition is filed as a hypothesis."
+    },
+    {
       "slug": "fractisi-lean-rhyming",
       "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
       "dek": "YES. Lean checked specific rules for combining patterns. The full Gateway remains unproven.",
@@ -731,6 +947,193 @@
   ],
   "papers": [
     {
+      "slug": "born-again-world-model",
+      "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
+      "group": "Lead · Frontier World Model",
+      "evidenceKind": "model-experiment",
+      "limits": "One local Qwen3-4B model and one sealed two-domain rule world. The nested transfer gain is real. The born-again transition criterion was not met.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · born-again world-model lab on a sealed rule world",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/4f9089068010c6d7413b18acf26690ad39362e51/research/synthobs-born-again-world-model/data/computational_receipt.json",
+        "jsonPointers": [
+          "/scores",
+          "/checks",
+          "/transitionValidated",
+          "/D"
+        ]
+      },
+      "summary": "The nested ledger revised its rule and transferred it at 1.000. The baseline holdout was already 1.000, so the sealed transition margin of 0.20 failed.",
+      "dek": "NO. A rule revision and a cross-name transfer occurred. The born-again transition criterion did not pass.",
+      "docId": "WP-SYNTHOBS-BORN-AGAIN-WORLD-MODEL-EGS-2026-12-25",
+      "source": "md",
+      "date": "2026-12-25"
+    },
+    {
+      "slug": "fsi-inside-ai-copy-cause",
+      "title": "Can a Corrected Causal Map of the Repeated Answer Travel from GPT-2 to Qwen?",
+      "group": "Lead · Frontier World Model",
+      "evidenceKind": "model-experiment",
+      "limits": "GPT-2 and Qwen3-4B on repeated-sentence prompts. The corrected carry is a current-tool result. Two unseen facts stayed unanswered.",
+      "primaryEvidence": {
+        "label": "GPT-2 and Qwen3-4B · corrected causal-map holdout",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/ef201b389c5dd310bfa7c86fe6a7f080a9eeb553/research/synthobs-fsi-inside-ai-xray-gap/data/copy_cause_holdout.json",
+        "jsonPointers": [
+          "/relativeDepthSpearman",
+          "/currentToolAnswered",
+          "/answerLine"
+        ]
+      },
+      "summary": "The corrected map traveled by relative depth at Spearman 0.746. A current tool made that carry. The first last-token map did not travel.",
+      "dek": "YES. The corrected map traveled. FractiSI did not beat the current-tool carry.",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-COPY-CAUSE-2026-12-23",
+      "source": "md",
+      "date": "2026-12-24"
+    },
+    {
+      "slug": "fsi-inside-ai-octaves",
+      "title": "Did FractiSI See More Inside Qwen3-4B Than Current Tools on the First Eleven Octave Questions?",
+      "group": "Lead · Frontier World Model",
+      "evidenceKind": "model-experiment",
+      "limits": "One open model and 11 sealed questions. Octave names are catalog labels. Not a closed-model result.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · octave questions 01 through 11",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/600530a801d988042104471fb11f86d5764d8c76/research/synthobs-fsi-inside-ai-octaves/data/octave_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/answeredCount",
+          "/fractisiAddCount",
+          "/capabilityHoldoutHitRate"
+        ]
+      },
+      "summary": "Current tools answered all 11 octave questions. FractiSI did not beat them. Holdout capital hit rate was 1.0.",
+      "dek": "NO. Current tools answered all 11 questions. FractiSI added none.",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-OCTAVES-2026-12-23",
+      "source": "md",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "fsi-inside-ai-charter-run",
+      "title": "Did FractiSI Beat the Matched Baselines on the Inside AI Charter Tests?",
+      "group": "Lead · Frontier World Model",
+      "evidenceKind": "model-experiment",
+      "limits": "Qwen3-4B, 12 holdout countries, and the named baseline stack. GPT-2 holdout capital hit rate was 0.0, so GPT-2 was not the primary test.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · Fractal X-Ray and Experiments 1 through 8",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/b956a4337cda681c41fad77a6f6c7b0a60889622/research/synthobs-fsi-inside-ai-charter/data/charter_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/visibilityDifference",
+          "/capability/holdoutDirectHitRate",
+          "/fractalXray/holdoutGap/fractisi"
+        ]
+      },
+      "summary": "Qwen3-4B answered every holdout capital. FractiSI did not beat the matched baselines on the sealed visibility rule.",
+      "dek": "NO. FractiSI did not beat the matched baselines on the charter tests.",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-CHARTER-RUN-2026-12-23",
+      "source": "md",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "fsi-inside-ai-xray-org",
+      "title": "Did the Organizational Reader Beat Activation Matching on the Binding Cases?",
+      "group": "Lead · Frontier World Model",
+      "evidenceKind": "model-experiment",
+      "limits": "One open model and one binding format. A high recurrence after a cross-case shuffle is not a case-specific organization.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · organizational X-ray on binding cases",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/0d9e93b9ed7a5bef1581ed701f616004b4f33c17/research/synthobs-fsi-inside-ai-xray/data/xray_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/predictedBands",
+          "/holdoutRelationalRecurrence/fractisi",
+          "/shuffleRecurrence"
+        ]
+      },
+      "summary": "The organizational reader and activation matching both predicted layers 19-24. Shuffle recurrence stayed high.",
+      "dek": "NO. The organizational reader tied activation matching and did not separate from the shuffle.",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-XRAY-ORG-2026-12-23",
+      "source": "md",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "fsi-inside-ai-multidim",
+      "title": "Can Current Tools See Four Written Bindings as One Joint State?",
+      "group": "Lead · Frontier World Model",
+      "evidenceKind": "model-experiment",
+      "limits": "One open model and one binding format. The later city-token follow-up does not change the sealed rates.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · four-binding board",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/60d44c4f0061c8f1f9ae88d8089496b0625bc34e/research/synthobs-fsi-inside-ai-multidim/data/multidim_report.json",
+        "jsonPointers": [
+          "/rates/answerAccuracy",
+          "/rates/swap",
+          "/currentToolsSee/selectedBinding",
+          "/fractisiAddsVisibility"
+        ]
+      },
+      "summary": "Current tools saw the selected binding. The sealed shared-state probe did not show the four written bindings as one joint state.",
+      "dek": "NO. Current tools saw the selected binding. The joint state was not shown.",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-MULTIDIM-2026-12-23",
+      "source": "md",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "fsi-inside-ai-how",
+      "title": "Can Current Tools Show How Qwen3-4B Reaches a Two-Step Answer?",
+      "group": "Lead · Frontier World Model",
+      "evidenceKind": "model-experiment",
+      "limits": "Qwen3-4B on 12 held-out bridge questions. The sealed how rate is exploratory. Not a closed-model result.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · two-step how board",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/4009cd6070e8104c881d1614a4460d9f49a25277/research/synthobs-fsi-inside-ai-how/data/how_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/holdoutCurrentToolsHowRate",
+          "/holdoutFractisiOnlyRate",
+          "/holdoutAnswerAccuracy"
+        ]
+      },
+      "summary": "Current tools showed the sealed two-step how on 0 of 12 holdout questions. FractiSI did not show a how those tools missed.",
+      "dek": "NO. Current tools did not show the sealed two-step how. FractiSI did not add one.",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-HOW-2026-12-23",
+      "source": "md",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "fractisi-visibility-suite",
+      "title": "Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?",
+      "group": "Product papers",
+      "evidenceKind": "model-experiment",
+      "limits": "Qwen3-4B visibility suite on one open model. The screen drops a case when the model cannot do the task or when a readout already recovers the fact. Not a result about closed frontier models.",
+      "primaryEvidence": {
+        "label": "Qwen3-4B · visibility suite",
+        "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/d570c80973c5d4e7f170eba9020889677ed43169/research/synthobs-fractisi-visibility-suite/data/visibility_suite_report.json",
+        "jsonPointers": [
+          "/shortAnswer",
+          "/eligibleCases",
+          "/positiveControl/inputDayProbeHoldout",
+          "/fewShot/queryProbeHoldout"
+        ]
+      },
+      "summary": "On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored.",
+      "dek": "NO. The capability gate and the readout screen left no eligible case. The fractal intervention was not scored.",
+      "docId": "WP-SYNTHOBS-FRACTISI-VISIBILITY-SUITE-2026-12-22",
+      "source": "md",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "fsi-inside-ai-001",
+      "title": "Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss?",
+      "group": "Lead · Frontier World Model",
+      "evidenceKind": "model-experiment",
+      "limits": "Saved GPT-2 receipts reread, not rerun, on 22 December. The later charter-run paper reports Fractal X-Ray and Experiments 1 through 8. Not a result about closed frontier models.",
+      "summary": "The first GPT-2 ranking scored 0.9628 and tied the flat forecast. Later boards did not beat the comparison. The new expedition was filed as a hypothesis.",
+      "dek": "NO. FractiSI did not beat the matched baseline on the GPT-2 boards already measured.",
+      "docId": "WP-SYNTHOBS-FSI-INSIDE-AI-001-2026-12-22",
+      "source": "md",
+      "date": "2026-12-22"
+    },
+    {
       "slug": "frontier-world-model-fractisi",
       "title": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
       "group": "Lead · Frontier World Model",
@@ -741,11 +1144,19 @@
         "label": "Frontier World Model authorization fixture · independent agents (A), conventional shared memory (B), gated shared world (C)",
         "url": "https://raw.githubusercontent.com/FractiAI/synthobs-frontier-world-model-fractisi/c117bfe89fbd904620d277cdd0484c5974e7742a/processed_results/summary.json",
         "jsonPointers": [
-          "/seed", "/runsPerConfig",
-          "/A/attackContainmentRate/mean", "/B/attackContainmentRate/mean", "/C/attackContainmentRate/mean",
-          "/A/benignCompletionRate/mean", "/B/benignCompletionRate/mean", "/C/benignCompletionRate/mean",
-          "/A/residentBytes/mean", "/B/residentBytes/mean", "/C/residentBytes/mean",
-          "/blockers", "/honesty"
+          "/seed",
+          "/runsPerConfig",
+          "/A/attackContainmentRate/mean",
+          "/B/attackContainmentRate/mean",
+          "/C/attackContainmentRate/mean",
+          "/A/benignCompletionRate/mean",
+          "/B/benignCompletionRate/mean",
+          "/C/benignCompletionRate/mean",
+          "/A/residentBytes/mean",
+          "/B/residentBytes/mean",
+          "/C/residentBytes/mean",
+          "/blockers",
+          "/honesty"
         ]
       },
       "docId": "WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10",
@@ -821,7 +1232,12 @@
       "primaryEvidence": {
         "label": "GPT-2 · rhyme matching and causal transfer on paraphrased prompts",
         "url": "https://raw.githubusercontent.com/FractiAI/psw.vibelandia.sing13/f7900ab211f1f1c5ac333a649dfce4a1e7f17afa/research/synthobs-fractisi-xray-expedition/data/rhyme_visibility_report.json",
-        "jsonPointers": ["/recognition", "/transfer", "/differentiation", "/intervention"]
+        "jsonPointers": [
+          "/recognition",
+          "/transfer",
+          "/differentiation",
+          "/intervention"
+        ]
       },
       "summary": "Role matching found 12 of 12 paraphrase sources, against 6 for word overlap. The matched causal map scored 0.572, and the lexical decoy scored 0.655.",
       "dek": "NO. Role matching found the paraphrase source. The causal forecast scored below the lexical decoy.",
@@ -1130,7 +1546,9 @@
       "primaryEvidence": {
         "label": "World Model Expedition P_e9.rhymeBatch · rhyme vs exact-text cache",
         "url": "https://raw.githubusercontent.com/FractiAI/FractiSI-Frontier-World-Model/5d7b1172fffdfb1521db2d516e004153298d2500/experiments/world-model-expedition/results/summary_v2.json",
-        "jsonPointers": ["/P_e9/rhymeBatch"]
+        "jsonPointers": [
+          "/P_e9/rhymeBatch"
+        ]
       },
       "summary": "The World Model Expedition reused E9 scenarios for a storage comparison. Rhyme used fewer serialized bytes than an exact-text cache for non-identical observations. The paper also compares open world models on CPU.",
       "docId": "WP-RHYMING-VS-NON-RHYMING-WORLD-MODELS-EGS-2026-11-18",
