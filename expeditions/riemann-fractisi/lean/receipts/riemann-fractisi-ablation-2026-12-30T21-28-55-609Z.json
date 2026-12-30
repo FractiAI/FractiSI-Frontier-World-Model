@@ -1,0 +1,413 @@
+{
+  "schema": "fractisi.riemann-expedition.ablation.v1",
+  "label": "riemann-fractisi-matched-ablation",
+  "trialStartedAt": "2026-12-30T21:28:55.609Z",
+  "trialEndedAt": "2026-12-30T21:28:56.191Z",
+  "honesty": {
+    "rhClaimStatus": "OPEN — Riemann hypothesis is not proved in this repository",
+    "whatThisMeasures": "Matched ablation of FractiSI task/claim/contribute/compose/git-integrate + lake build vs sequential no-kit file write + lake build, same frozen Lean payload bytes",
+    "whatThisDoesNotMeasure": [
+      "LLM proof search or model reasoning time",
+      "Mathlib analytic number theory / ζ formalization",
+      "Anthropic ~30h FLT formalization (unlike activity — withdrawn as a speed lead)",
+      "RH"
+    ],
+    "payloadsFrozenBeforeClock": true,
+    "authoringOfPayloadBytes": "pre-authored; identical SHA-256 both arms; written into sandbox inside the clock"
+  },
+  "payloadHashes": {
+    "RiemannExpedition/AgentCritical.lean": "7920f5219b5f4746e5d9cc24d269be49627c51f97a894b3937aedce54cd66d1f",
+    "RiemannExpedition/AgentProportion.lean": "0122853411b8dba30a548644536680dc627d70a46fcc14a18932dfced67bdc0a",
+    "RiemannExpedition/Phase0.lean": "71cf12c1c59d56685a7d8dd125e444126f2068cfca655f9cee285c328f926e4f",
+    "RiemannExpedition/PhaseN.lean": "0ab5844051101fd2426977da3c6d322f27544a71fea93db19391c5047a540469"
+  },
+  "commit": "30a646a7d18f1b82c4c434a3d5867be47040971d",
+  "prep": {
+    "noKitMissingBefore": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "fractisiMissingBefore": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "arms": {
+    "no_kit": {
+      "arm": "no_kit_sequential_write",
+      "startedAt": "2026-12-30T21:28:55.610Z",
+      "endedAt": "2026-12-30T21:28:55.826Z",
+      "durationSeconds": 0.2165,
+      "writeSeconds": 0.000199,
+      "written": [
+        "RiemannExpedition/AgentCritical.lean",
+        "RiemannExpedition/AgentProportion.lean",
+        "RiemannExpedition/Phase0.lean",
+        "RiemannExpedition/PhaseN.lean"
+      ],
+      "tasks": 0,
+      "contributions": 0,
+      "compositions": 0,
+      "agents": 0,
+      "coordination": false,
+      "hardGate": {
+        "ok": false,
+        "scan": {
+          "ok": true,
+          "hits": [],
+          "filesScanned": 10
+        },
+        "build": {
+          "ok": null,
+          "skipped": true,
+          "reason": "skipLake"
+        },
+        "axioms": {
+          "skipped": true,
+          "reason": "not_requested_or_build_failed"
+        },
+        "meaning": "Pass = lake build green AND no sorry / user axiom / native_decide in scanned .lean code (comments/strings stripped; worktrees skipped)"
+      },
+      "ok": false,
+      "sandbox": "/tmp/riemann-ablation-smoke-ysab17/no-kit"
+    },
+    "fractisi": {
+      "arm": "fractisi_coordinated_compose",
+      "startedAt": "2026-12-30T21:28:55.826Z",
+      "endedAt": "2026-12-30T21:28:56.191Z",
+      "durationSeconds": 0.364455,
+      "agents": 4,
+      "agentIds": [
+        "agent_df0dc8d8",
+        "agent_bd971797",
+        "agent_4ce5449d",
+        "agent_a53ee662"
+      ],
+      "tasks": 4,
+      "taskIds": [
+        "task_6af3b774",
+        "task_f3553764",
+        "task_241f5b68",
+        "task_d51a5166"
+      ],
+      "contributions": 4,
+      "contributionIds": [
+        "contrib_f5815461",
+        "contrib_285e60d5",
+        "contrib_e76a8f3c",
+        "contrib_d0c8d454"
+      ],
+      "compositions": 1,
+      "compositionId": "comp_52bd316e",
+      "coordination": true,
+      "platformStatus": {
+        "tasks": {
+          "total": 4,
+          "open": 0,
+          "list": [
+            {
+              "id": "task_6af3b774",
+              "title": "write RiemannExpedition/AgentCritical.lean",
+              "agentId": "agent_df0dc8d8",
+              "paths": [
+                "RiemannExpedition/AgentCritical.lean"
+              ],
+              "dependsOn": [],
+              "status": "done",
+              "createdAt": "2026-12-30T21:28:55.838Z",
+              "updatedAt": "2026-12-30T21:28:55.862Z"
+            },
+            {
+              "id": "task_f3553764",
+              "title": "write RiemannExpedition/AgentProportion.lean",
+              "agentId": "agent_bd971797",
+              "paths": [
+                "RiemannExpedition/AgentProportion.lean"
+              ],
+              "dependsOn": [],
+              "status": "done",
+              "createdAt": "2026-12-30T21:28:55.873Z",
+              "updatedAt": "2026-12-30T21:28:55.898Z"
+            },
+            {
+              "id": "task_241f5b68",
+              "title": "write RiemannExpedition/Phase0.lean",
+              "agentId": "agent_4ce5449d",
+              "paths": [
+                "RiemannExpedition/Phase0.lean"
+              ],
+              "dependsOn": [],
+              "status": "done",
+              "createdAt": "2026-12-30T21:28:55.908Z",
+              "updatedAt": "2026-12-30T21:28:55.931Z"
+            },
+            {
+              "id": "task_d51a5166",
+              "title": "write RiemannExpedition/PhaseN.lean",
+              "agentId": "agent_a53ee662",
+              "paths": [
+                "RiemannExpedition/PhaseN.lean"
+              ],
+              "dependsOn": [],
+              "status": "done",
+              "createdAt": "2026-12-30T21:28:55.941Z",
+              "updatedAt": "2026-12-30T21:28:55.966Z"
+            }
+          ]
+        },
+        "contributions": 4,
+        "compositions": 1,
+        "agents": {
+          "total": 4,
+          "active": 4,
+          "list": [
+            {
+              "id": "agent_df0dc8d8",
+              "name": "lemma-critical",
+              "framework": "expedition",
+              "status": "active",
+              "permissions": [
+                "read",
+                "propose"
+              ],
+              "capacity": 1,
+              "workspace": {
+                "agentId": "agent_df0dc8d8",
+                "kind": "git_worktree",
+                "root": "/tmp/riemann-ablation-smoke-ysab17/fractisi",
+                "label": "fractisi-agent_df0dc8d8",
+                "paths": [],
+                "createdAt": "2026-12-30T21:28:55.828Z",
+                "branch": "fractisi/agent_df0dc8d8",
+                "path": "/tmp/riemann-ablation-smoke-ysab17/fractisi/.fractisi/worktrees/agent_df0dc8d8"
+              },
+              "metadata": {},
+              "registeredAt": "2026-12-30T21:28:55.828Z",
+              "updatedAt": "2026-12-30T21:28:55.838Z"
+            },
+            {
+              "id": "agent_bd971797",
+              "name": "lemma-proportion",
+              "framework": "expedition",
+              "status": "active",
+              "permissions": [
+                "read",
+                "propose"
+              ],
+              "capacity": 1,
+              "workspace": {
+                "agentId": "agent_bd971797",
+                "kind": "git_worktree",
+                "root": "/tmp/riemann-ablation-smoke-ysab17/fractisi",
+                "label": "fractisi-agent_bd971797",
+                "paths": [],
+                "createdAt": "2026-12-30T21:28:55.863Z",
+                "branch": "fractisi/agent_bd971797",
+                "path": "/tmp/riemann-ablation-smoke-ysab17/fractisi/.fractisi/worktrees/agent_bd971797"
+              },
+              "metadata": {},
+              "registeredAt": "2026-12-30T21:28:55.862Z",
+              "updatedAt": "2026-12-30T21:28:55.873Z"
+            },
+            {
+              "id": "agent_4ce5449d",
+              "name": "phase0-composer",
+              "framework": "expedition",
+              "status": "active",
+              "permissions": [
+                "read",
+                "propose"
+              ],
+              "capacity": 1,
+              "workspace": {
+                "agentId": "agent_4ce5449d",
+                "kind": "git_worktree",
+                "root": "/tmp/riemann-ablation-smoke-ysab17/fractisi",
+                "label": "fractisi-agent_4ce5449d",
+                "paths": [],
+                "createdAt": "2026-12-30T21:28:55.898Z",
+                "branch": "fractisi/agent_4ce5449d",
+                "path": "/tmp/riemann-ablation-smoke-ysab17/fractisi/.fractisi/worktrees/agent_4ce5449d"
+              },
+              "metadata": {},
+              "registeredAt": "2026-12-30T21:28:55.898Z",
+              "updatedAt": "2026-12-30T21:28:55.908Z"
+            },
+            {
+              "id": "agent_a53ee662",
+              "name": "phasen-composer",
+              "framework": "expedition",
+              "status": "active",
+              "permissions": [
+                "read",
+                "propose"
+              ],
+              "capacity": 1,
+              "workspace": {
+                "agentId": "agent_a53ee662",
+                "kind": "git_worktree",
+                "root": "/tmp/riemann-ablation-smoke-ysab17/fractisi",
+                "label": "fractisi-agent_a53ee662",
+                "paths": [],
+                "createdAt": "2026-12-30T21:28:55.932Z",
+                "branch": "fractisi/agent_a53ee662",
+                "path": "/tmp/riemann-ablation-smoke-ysab17/fractisi/.fractisi/worktrees/agent_a53ee662"
+              },
+              "metadata": {},
+              "registeredAt": "2026-12-30T21:28:55.931Z",
+              "updatedAt": "2026-12-30T21:28:55.941Z"
+            }
+          ]
+        }
+      },
+      "snapshotCounts": {
+        "tasks": 4,
+        "contributions": 4,
+        "compositions": 1,
+        "agents": 4
+      },
+      "evaluation": {
+        "contributionIds": [
+          "contrib_f5815461",
+          "contrib_285e60d5",
+          "contrib_e76a8f3c",
+          "contrib_d0c8d454"
+        ],
+        "composable": true,
+        "issues": [],
+        "suggestedOrder": [
+          "contrib_f5815461",
+          "contrib_285e60d5",
+          "contrib_e76a8f3c",
+          "contrib_d0c8d454"
+        ]
+      },
+      "integrated": {
+        "ok": true,
+        "sha": "5bdc16d5302ab00ca44b94fc7b8da60142b30ef4",
+        "written": [
+          "RiemannExpedition/AgentCritical.lean",
+          "RiemannExpedition/AgentProportion.lean",
+          "RiemannExpedition/Phase0.lean",
+          "RiemannExpedition/PhaseN.lean"
+        ]
+      },
+      "steps": [
+        {
+          "name": "worktree-lemma-critical",
+          "ok": true,
+          "path": "/tmp/riemann-ablation-smoke-ysab17/fractisi/.fractisi/worktrees/agent_df0dc8d8"
+        },
+        {
+          "name": "apply-lemma-critical",
+          "ok": true,
+          "written": [
+            "RiemannExpedition/AgentCritical.lean"
+          ]
+        },
+        {
+          "name": "worktree-lemma-proportion",
+          "ok": true,
+          "path": "/tmp/riemann-ablation-smoke-ysab17/fractisi/.fractisi/worktrees/agent_bd971797"
+        },
+        {
+          "name": "apply-lemma-proportion",
+          "ok": true,
+          "written": [
+            "RiemannExpedition/AgentProportion.lean"
+          ]
+        },
+        {
+          "name": "worktree-phase0-composer",
+          "ok": true,
+          "path": "/tmp/riemann-ablation-smoke-ysab17/fractisi/.fractisi/worktrees/agent_4ce5449d"
+        },
+        {
+          "name": "apply-phase0-composer",
+          "ok": true,
+          "written": [
+            "RiemannExpedition/Phase0.lean"
+          ]
+        },
+        {
+          "name": "worktree-phasen-composer",
+          "ok": true,
+          "path": "/tmp/riemann-ablation-smoke-ysab17/fractisi/.fractisi/worktrees/agent_a53ee662"
+        },
+        {
+          "name": "apply-phasen-composer",
+          "ok": true,
+          "written": [
+            "RiemannExpedition/PhaseN.lean"
+          ]
+        },
+        {
+          "name": "evaluateCompatibility",
+          "composable": true,
+          "issues": []
+        },
+        {
+          "name": "integrateComposition",
+          "ok": true,
+          "sha": "5bdc16d5302ab00ca44b94fc7b8da60142b30ef4",
+          "written": [
+            "RiemannExpedition/AgentCritical.lean",
+            "RiemannExpedition/AgentProportion.lean",
+            "RiemannExpedition/Phase0.lean",
+            "RiemannExpedition/PhaseN.lean"
+          ]
+        }
+      ],
+      "hardGate": {
+        "ok": false,
+        "scan": {
+          "ok": true,
+          "hits": [],
+          "filesScanned": 10
+        },
+        "build": {
+          "ok": null,
+          "skipped": true,
+          "reason": "skipLake"
+        },
+        "axioms": {
+          "skipped": true,
+          "reason": "not_requested_or_build_failed"
+        },
+        "meaning": "Pass = lake build green AND no sorry / user axiom / native_decide in scanned .lean code (comments/strings stripped; worktrees skipped)"
+      },
+      "ok": false,
+      "sandbox": "/tmp/riemann-ablation-smoke-ysab17/fractisi"
+    }
+  },
+  "comparison": {
+    "bothHardGateOk": false,
+    "noKitSeconds": 0.2165,
+    "fractisiSeconds": 0.364455,
+    "deltaSeconds": 0.147955,
+    "fractisiOverheadRatio": 1.6834,
+    "coordinationEvidence": {
+      "noKit": {
+        "tasks": 0,
+        "contributions": 0,
+        "compositions": 0
+      },
+      "fractisi": {
+        "tasks": 4,
+        "contributions": 4,
+        "compositions": 1,
+        "agents": 4
+      }
+    },
+    "interpretation": "Positive delta means FractiSI coordination path took longer than sequential write for this frozen-payload rebuild. That is an honest kit-overhead / coordination measurement, not a proof-search speedup."
+  },
+  "paths": {
+    "leanRoot": "/tmp/wt-gateway/expeditions/riemann-fractisi/lean",
+    "receipt": "/tmp/wt-gateway/expeditions/riemann-fractisi/lean/receipts/riemann-fractisi-ablation-2026-12-30T21-28-55-609Z.json",
+    "sandboxBase": "/tmp/riemann-ablation-smoke-ysab17"
+  }
+}

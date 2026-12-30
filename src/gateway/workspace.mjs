@@ -51,7 +51,7 @@ export function safePath(root, file) {
 const changeHash = (p) => sha256(canonicalStringify({ base: p.base, files: p.files, summary: p.summary, task: p.taskId }));
 
 function lineDelta(before, after) {
-  const count = (t) => { const m = new Map(); for (const l of t.split('\n')) m.set(l, (m.get(l) || 0) + 1); return m; };
+  const count = (t) => { const m = new Map(); for (const l of t ? t.split('\n') : []) m.set(l, (m.get(l) || 0) + 1); return m; };
   const a = count(before); const b = count(after);
   const extra = (x, y) => [...x].reduce((n, [l, c]) => n + Math.max(0, c - (y.get(l) || 0)), 0);
   return { added: extra(b, a), removed: extra(a, b) };

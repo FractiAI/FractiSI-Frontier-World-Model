@@ -44,5 +44,5 @@ node scripts/gateway.mjs approve prop-2 --by "Your name"
 | `context.mjs` | Context selection and the retrieval comparison |
 | `workspace.mjs` | Stored state, proposals, approval and receipts |
 | `runner.mjs` | Test execution |
-| `sample.mjs` | The sample repository |
+| `sample.mjs`, `sample-files.json` | The sample repository |
 | `render.mjs`, `server.mjs`, `cli.mjs` | Reports, dashboard and commands |

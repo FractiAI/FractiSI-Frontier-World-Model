@@ -56,7 +56,7 @@ function receiptBody(r) {
   const t = r.tests;
   return `<h1>Receipt ${e(r.id)} ${tag(r.status)}</h1><p class="muted">${e(r.repo)} · ${e(r.at)}</p><dl>
 <dt>Task</dt><dd>${e(r.task.objective)}</dd>
-<dt>What was looked at</dt><dd><ul>${r.lookedAt.map((f) => `<li>${code(f.path)} <span class="muted">${e(f.reason)}</span></li>`).join('') || '<li>No matching files</li>'}</ul></dd>
+<dt>Context provided</dt><dd><ul>${r.lookedAt.map((f) => `<li>${code(f.path)} <span class="muted">${e(f.reason)}</span></li>`).join('') || '<li>No matching files</li>'}</ul></dd>
 <dt>Proposal</dt><dd>${e(r.proposal.summary)} <span class="muted">by ${e(r.proposal.author)}</span>${changeList(r.proposal.changes)}</dd>
 <dt>Decision</dt><dd>${e(r.decision.verdict)} by ${e(r.decision.by)} at ${e(r.decision.at)}</dd>
 <dt>Execution</dt><dd>${e(r.origin)}${r.execution?.commit ? `<br>Commit ${code(r.execution.commit.slice(0, 10))} on ${code(r.execution.branch)}${r.execution.kept ? '. Your checked-out branch was not changed.' : '. The branch was removed.'}` : ''}${r.error ? `<br>${e(r.error)}` : ''}</dd>

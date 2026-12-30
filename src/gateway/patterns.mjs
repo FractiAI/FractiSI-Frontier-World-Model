@@ -153,7 +153,7 @@ function shapePatterns(fns, taken) {
       id: idFor('shape', group.map((g) => `${g.path}#${g.name}`).sort().join(',')), kind: 'shape', practice: null,
       title: `Same structure: ${names.slice(0, 3).join(', ')}${names.length > 3 ? ' and others' : ''}`, keywords: [],
       summary: `${group.length} functions in different files follow the same sequence of steps (${low === 1 ? 'identical steps' : `at least ${Math.round(low * 100)}% overlap`}).`,
-      shared: [...common.slice(0, 5).map((c) => `calls ${c}()`), ...traits.map((t) => TRAITS[t].label)],
+      shared: [...common.slice(0, 5).map((c) => `uses ${c}`), ...traits.map((t) => TRAITS[t].label)],
       exemplar: ref(group[0]), members: group.map(ref), differences: differences(group, Object.keys(TRAITS)), unique,
       confidence: group.length >= 3 && low >= 0.85 ? 'medium' : 'low',
     });
