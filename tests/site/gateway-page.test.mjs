@@ -8,6 +8,7 @@ const read = (f) => fs.readFileSync(repoPath(f), 'utf8');
 
 test('the Gateway page is linked and points to the MCP placeholder', () => {
   const page = read('product/gateway/index.html');
+  assert.match(read('index.html'), /href="\/product\/gateway\/"/);
   assert.match(read('product/index.html'), /href="\/product\/gateway\/"/);
   assert.match(page, /href="\/product\/gateway\/mcp\/" data-mcp-link/);
   assert.match(read('product/gateway/mcp/index.html'), /coming soon/i);
