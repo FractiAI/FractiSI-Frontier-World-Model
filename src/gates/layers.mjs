@@ -12,7 +12,7 @@ export const LAYERS = Object.freeze([
   ['core'],
   ['engine', 'labs'],
   ['platform'],
-  ['sdk'],
+  ['sdk', 'gateway'],
   ['experiments', 'expeditions'],
   ['benchmarks', 'workloads'],
   ['analysis'],

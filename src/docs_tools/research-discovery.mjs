@@ -91,7 +91,7 @@ export function discoveryFiles(site, index, blog) {
   const urls = [
     `${site}/`, links.research, links.library, links.agents, links.recruit, indexUrl,
     `${site}/open/`, `${site}/rhyming-vs-non-rhyming/`, `${site}/test-drive/`,
-    `${site}/product/`, `${site}/product/pricing/`, `${site}/company/`,
+    `${site}/product/`, `${site}/product/pricing/`, `${site}/product/gateway/`, `${site}/company/`,
     `${site}/grand-story/`, `${site}/grand-story/player-two/`,
     `${site}/grand-story/critical-velocity/`, `${site}/grand-story/great-divide/`,
     ...papers.map((p) => p.url),

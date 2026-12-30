@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import fs from 'node:fs';
+import path from 'node:path';
+import { commitAll, makeRepo, workspace } from '../fixtures/gateway-fixture.mjs';
+import { parseArgs, runCli } from '../../src/gateway/cli.mjs';
+
+test('CLI walks the whole flow', async (t) => {
+  const { ws, dir } = workspace(t);
+  let text = '';
+  const run = async (...a) => { text = ''; return runCli(a, { workspace: ws, cwd: dir, out: (s) => { text += s; }, err: (s) => { text += s; } }); };
+  assert.equal(await run(), 0);
+  assert.match(text, /FractiSI Gateway/);
+  assert.equal(await run('bogus'), 1);
+  assert.equal(await run('map'), 1);
+  assert.equal(await run('sample'), 0);
+  const pid = ws.repo().patterns[0].id;
+  for (const a of [['repos'], ['use', 'sample'], ['refresh'], ['map'], ['patterns'], ['patterns', '--out', 'r.md'], ['accept', pid], ['dismiss', pid], ['receipts'], ['guided']]) assert.equal(await run(...a), 0, text);
+  const p = ws.repo().proposals[0];
+  assert.equal(await run('review', p.id), 0);
+  assert.equal(await run('approve', p.id), 1);
+  assert.equal(await run('approve', p.id, '--by', 'me'), 0, text);
+  const rid = ws.receipts()[0].id;
+  for (const a of [['receipt', rid], ['receipt', rid, '--out', 'r.html'], ['receipt', rid, '--out', 'r.json'], ['compare'], ['export', '--out', 'all.json'], ['task', 'fix', 'billing', '--json']]) assert.equal(await run(...a), 0, text);
+  const tid = JSON.parse(text).id;
+  assert.ok(fs.existsSync(path.join(dir, 'all.json')));
+  assert.equal(await run('context', tid), 0);
+  fs.writeFileSync(path.join(dir, 'new.txt'), 'x');
+  assert.equal(await run('propose', tid, '--summary', 's', '--file', 'n.js', '--from', 'new.txt'), 0, text);
+  assert.equal(await run('reject', ws.repo().proposals[1].id), 0);
+  assert.equal(await run('disconnect'), 0);
+  makeRepo(path.join(dir, 'own'));
+  assert.equal(await run('connect', 'own'), 0);
+  assert.throws(() => parseArgs(['--out']), /needs a value/);
+});

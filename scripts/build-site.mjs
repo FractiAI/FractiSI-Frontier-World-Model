@@ -637,7 +637,7 @@ function* walk(dir) {
 }
 
 // Keep the decision pages focused. They share a site header but not the moving news rail.
-const ENTRY_PAGES = new Set(['/', '/agents/', '/research/', '/company/', '/recruit/', '/open/', '/product/']);
+const ENTRY_PAGES = new Set(['/', '/agents/', '/research/', '/company/', '/recruit/', '/open/', '/product/', '/product/gateway/', '/product/gateway/mcp/']);
 
 function applyChrome(rel) {
   let html = read(rel);

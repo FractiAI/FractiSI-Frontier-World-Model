@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCP connection · FractiSI Gateway</title>
+  <link rel="canonical" href="https://fractisi.vercel.app/product/gateway/mcp/">
+  <meta property="og:url" content="https://fractisi.vercel.app/product/gateway/mcp/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MCP connection · FractiSI Gateway">
+  <meta property="og:description" content="The MCP connection for FractiSI Gateway is coming soon. See the planned tools and how to use the preview today.">
+  <meta name="description" content="The MCP connection for FractiSI Gateway is coming soon. See the planned tools and how to use the preview today.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="/css/site.css?v=60">
+  <style>
+    .gw { max-width: 58rem; }
+    .gw .cards.three { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+    .gw .steps { counter-reset: s; list-style: none; padding: 0; }
+    .gw .steps li { counter-increment: s; position: relative; padding-left: 2.6rem; margin: 1rem 0; }
+    .gw .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--accent); color: #fff; font-size: .85rem; font-weight: 600; display: grid; place-items: center; }
+    .gw .soon { display: inline-block; font: .7rem var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: .15rem .5rem; border-radius: 99px; background: var(--soft); color: var(--accent); border: 1px solid var(--line-strong); vertical-align: middle; }
+    .gw .demo { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem 1.4rem; box-shadow: var(--shadow); overflow-wrap: anywhere; }
+    .gw .demo h3 { margin: 0; }
+    .gw .demo ul { font-size: .95rem; }
+    .gw .price { font-size: 1.6rem; font-weight: 640; color: var(--ink); margin: 0 0 .5rem; }
+    .gw .card ul { padding-left: 1.1rem; font-size: .95rem; color: var(--ink-2); }
+    .gw .mcp { background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.4rem; margin-top: 2.5rem; }
+    .gw .mcp h2 { margin-top: 0; }
+    .gw td:first-child { white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="wordmark" href="/">FractiSI</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#inside-ai">Inside AI demo</a>
+      <a href="/research/">Research</a>
+      <a href="/library/">Library</a>
+      <a href="/blog/">News</a>
+      <a href="/agents/">Agent guide</a>
+      <a href="/test-drive/">Test Drive</a>
+      <a href="/grand-story/">Grand Story</a>
+      <a href="/company/">Company</a>
+      <a class="button" href="/recruit/">Founding CEO</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <article class="page gw">
+      <p class="kicker"><a href="/product/gateway/">FractiSI Gateway</a> · MCP</p>
+      <h1>MCP connection coming soon</h1>
+      <p class="lede">We're preparing an MCP server so Cursor, Claude Code and other coding agents can work with the Gateway directly. It isn't available yet.</p>
+
+      <h2>Planned tools</h2>
+      <table>
+        <thead><tr><th>Tool</th><th>What your agent could do</th></tr></thead>
+        <tbody>
+          <tr><td><code>get_repo_map</code></td><td>Read files, imports and tests</td></tr>
+          <tr><td><code>list_patterns</code></td><td>List patterns and their differences</td></tr>
+          <tr><td><code>get_context</code></td><td>Fetch the relevant code for a task</td></tr>
+          <tr><td><code>propose_change</code></td><td>Submit a change for your approval</td></tr>
+          <tr><td><code>get_receipt</code></td><td>Read the outcome of a change</td></tr>
+        </tbody>
+      </table>
+      <p>Names may change before release. Approving a change will stay with you, outside the agent's tools.</p>
+
+      <h2>What to do in the meantime</h2>
+      <p>Save the context for a task and give the file to your agent:</p>
+<pre><code>node scripts/gateway.mjs task "Add retry handling to billing" --out context.md</code></pre>
+      <p>Then submit the agent's version of the file for review:</p>
+<pre><code>node scripts/gateway.mjs propose task-1 --summary "Retry invoice loads" \
+  --file src/clients/billing.mjs --from ./billing.new.mjs</code></pre>
+
+      <div class="cta-row">
+        <a class="btn-primary" href="/product/gateway/#start">Try the free preview</a>
+        <a class="btn-ghost" href="mailto:valetpru@gmail.com?subject=FractiSI%20Gateway%20MCP">Email me when MCP is ready</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="wordmark" href="/">FractiSI</a>
+        <p>FractiSI Frontier World Model<br>Inside AI models and the teams that study them.</p>
+      </div>
+      <nav aria-label="Product">
+        <h2>Product</h2>
+        <a href="/product/">Overview</a>
+        <a href="/product/pricing/">Pricing</a>
+        <a href="/test-drive/">Test Drive</a>
+        <a href="/open/">Access &amp; reuse</a>
+      </nav>
+      <nav aria-label="Research">
+        <h2>Research</h2>
+        <a href="/#inside-ai">Inside AI demo</a>
+        <a href="/research/">Overview</a>
+        <a href="/library/">Library</a>
+        <a href="/blog/">News</a>
+        <a href="/agents/">Research agent guide</a>
+        <a href="/research/index.json">Research index (JSON)</a>
+        <a href="/rhyming-vs-non-rhyming/">Rhyming vs non-rhyming</a>
+      </nav>
+      <nav aria-label="Company">
+        <h2>Company</h2>
+        <a href="/company/">About</a>
+        <a href="/recruit/">Founding CEO · Player Three</a>
+        <a href="/grand-story/">Grand Story</a>
+        <a href="/test-drive/cigar-lounge/">Bach Cigar Lounge</a>
+        <a href="https://github.com/FractiAI/FractiSI-Frontier-World-Model">GitHub</a>
+        <a href="mailto:valetpru@gmail.com?subject=FractiSI%20general%20inquiry">valetpru@gmail.com</a>
+      </nav>
+    </div>
+    <p class="foot-base">FractiAI · Lab results are not production benchmarks.</p>
+  </footer>
+</body>
+</html>
