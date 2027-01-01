@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "fsi-alignment-expedition",
+      "title": "Do Human and Artificial Intelligence Exhibit the Same Underlying Alignment Failure Patterns?",
+      "dek": "YES, there is a research basis for comparing the patterns. A shared mechanism is untested, and the FractiSI intervention has not been run.",
+      "date": "2027-01-01",
+      "label": "FSI Alignment Expedition",
+      "actions": [
+        {
+          "href": "/library/papers/fsi-alignment-expedition/",
+          "text": "Read the full paper"
+        },
+        {
+          "href": "https://github.com/FractiAI/synthobs-fsi-alignment-expedition",
+          "text": "Standalone repo"
+        },
+        {
+          "href": "/blog/outsider-friction-expedition/",
+          "text": "Outsider Friction"
+        }
+      ],
+      "links": "Paper: <a href=\"/library/papers/fsi-alignment-expedition/\">Alignment</a> · <a href=\"https://github.com/FractiAI/synthobs-fsi-alignment-expedition\">Standalone</a>",
+      "answerHead": "Short answer: Yes, as a research basis.",
+      "answerBody": " Published studies justify comparing human and AI alignment failures. A common mechanism is untested, and FractiSI has not run its shared-world comparison."
+    },
+    {
       "slug": "born-again-world-model",
       "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
       "dek": "YES. The corrected board demonstrated the transition on one model and one rule world. This is not a proof.",
@@ -946,6 +970,18 @@
     }
   ],
   "papers": [
+    {
+      "slug": "fsi-alignment-expedition",
+      "evidenceKind": "literature-review",
+      "limits": "Homo cooperans headlines were recomputed from the public file. AI experiments were not rerun. The FractiSI intervention was not run. No common mechanism is claimed.",
+      "title": "Do Human and Artificial Intelligence Exhibit the Same Underlying Alignment Failure Patterns?",
+      "group": "Lead · Frontier World Model",
+      "summary": "A literature review and one public-file reanalysis of human cooperation, with AI misalignment results cited from their authors.",
+      "dek": "YES on a research basis for shared structural patterns. The common mechanism and the FractiSI intervention remain untested.",
+      "docId": "WP-SYNTHOBS-FSI-ALIGNMENT-EGS-2027-01-01",
+      "source": "md",
+      "date": "2027-01-01"
+    },
     {
       "slug": "born-again-world-model",
       "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
