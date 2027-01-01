@@ -20,6 +20,7 @@ Mirrors [`src/`](../src/README.md) one to one. See [testing](../docs/development
 | [`manuscript/`](manuscript/README.md) | Tests: `manuscript` |
 | [`pipeline/`](pipeline/README.md) | Tests: `pipeline` |
 | [`reporting/`](reporting/README.md) | Tests: `reporting` |
+| [`gateway/`](gateway/README.md) | Tests: `gateway` |
 | [`sdk/`](sdk/README.md) | Tests: `sdk` |
 | [`share/`](share/README.md) | Tests: `share` |
 | [`tiny_footprint_labs/`](tiny_footprint_labs/README.md) | Tests: `tiny_footprint_labs` |

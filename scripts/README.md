@@ -22,6 +22,7 @@ Thin entry points. Each one parses its arguments, calls one function in [`src/`]
 | [`run_measured_benchmarks.mjs`](run_measured_benchmarks.mjs) | Measure heap and latency on this machine, under output/data/measured/. |
 | [`run_node_tests.mjs`](run_node_tests.mjs) | Find every Node test and hand the list to the built-in runner. |
 | [`run_pipeline.mjs`](run_pipeline.mjs) | Run the pipeline. |
+| [`gateway.mjs`](gateway.mjs) | The FractiSI Gateway preview CLI. |
 | [`run_suite.mjs`](run_suite.mjs) | Run the registered suite on this host, writing output/data/suite/. |
 | [`tiny.mjs`](tiny.mjs) | The `tiny` CLI. |
 | [`validate_render.mjs`](validate_render.mjs) | Run the template's output validator over the rendered project. |
