@@ -21,6 +21,17 @@
   },
   "papers": [
     {
+      "id": "fsi-alignment-expedition",
+      "slug": "fsi-alignment-expedition",
+      "docId": "WP-SYNTHOBS-FSI-ALIGNMENT-EGS-2027-01-01",
+      "title": "Do Human and Artificial Intelligence Exhibit the Same Underlying Alignment Failure Patterns?",
+      "date": "2027-01-01",
+      "url": "https://fractisi.vercel.app/library/papers/fsi-alignment-expedition/",
+      "summary": "A literature review and one public-file reanalysis of human cooperation, with AI misalignment results cited from their authors.",
+      "evidenceKind": "literature-review",
+      "limits": "Homo cooperans headlines were recomputed from the public file. AI experiments were not rerun. The FractiSI intervention was not run. No common mechanism is claimed."
+    },
+    {
       "id": "born-again-world-model",
       "slug": "born-again-world-model",
       "docId": "WP-SYNTHOBS-BORN-AGAIN-WORLD-MODEL-EGS-2026-12-25",
